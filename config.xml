@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
-<widget id="com.simulado.crc" version="1.0.3" xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/1.0">
-    <name>CRC Simulado 2025</name>
-    <description>CRC Simulado 2025</description>
-    <author email="dev@cordova.apache.org" href="https://cordova.apache.org">
+<widget id="com.simulado.crc" version="1.0.6" xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/1.0">
+    <name>CRC Simulado 2027</name>
+    <description>Simulador de questões para o Exame de Suficiência do CRC</description>
+    <author email="ricardoal.tim@gmail.com">
         Ricardo Alves
     </author>
     
@@ -13,6 +13,9 @@
     <!-- Configurações Android modernas -->
     <platform name="android">
         <preference name="Orientation" value="portrait" />
+        <!-- Exigência Google Play: segmentar Android 16 (API 36) -->
+        <preference name="android-targetSdkVersion" value="36" />
+        <preference name="android-compileSdkVersion" value="36" />
         <!-- Preferência para splash moderno -->
         <preference name="AndroidWindowSplashScreenAnimatedIcon" value="resources/android/splash.png" />
         <preference name="AndroidWindowSplashScreenDuration" value="3000" />

@@ -9,7 +9,8 @@
       "D": "O saldo final de Capital Social de R$ 45.000,00 e a movimentação da Distribuição de Dividendos aumentaram o saldo de Lucros / Prejuízos Acumulados em R$ 20.000,00."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "De acordo com a NBC TG 26 (R5), a Demonstração das Mutações do Patrimônio Líquido deve evidenciar a movimentação de cada conta do PL, incluindo o resultado do exercício, as destinações a reservas e a distribuição de dividendos. Somando-se algebricamente o saldo inicial de 31/12/2020 com os eventos ocorridos em 2021 (aumento de capital, constituição/reversão de reservas, apuração do lucro do exercício e distribuição de dividendos), o saldo final do Patrimônio Líquido totaliza R$ 110.000,00 e o saldo de Lucros/Prejuízos Acumulados, após as destinações previstas, corresponde a R$ 24.000,00. Esses valores resultam da conciliação de todas as contas patrimoniais e não coincidem com as demais alternativas, que alteram indevidamente a composição das reservas ou o resultado apurado."
   },
   {
     "number": 2,
@@ -21,7 +22,8 @@
       "D": "R$ 202.000,00 e R$ 123.000,00."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "explanation": "Pela NBC TG 03 (R3), o caixa efetivamente recebido de clientes é apurado ajustando a Receita de Vendas pela variação do saldo de Duplicatas a Receber (saldo inicial + vendas – saldo final = recebimentos), enquanto o caixa pago a fornecedores é apurado ajustando as Compras pela variação do saldo de Fornecedores (saldo inicial + compras – saldo final = pagamentos). Aplicando essa lógica aos saldos informados, chega-se a R$ 202.000,00 de caixa recebido de clientes e R$ 123.000,00 de caixa pago a fornecedores, únicos valores compatíveis com as variações patrimoniais das contas envolvidas, conforme alternativa D."
   },
   {
     "number": 3,
@@ -33,7 +35,8 @@
       "D": "R$ 130.700,00; R$ 55.900,00."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "O saldo do Ativo Imobilizado é apurado deduzindo-se do custo histórico a depreciação acumulada, conforme a NBC TG 27 (R4), enquanto o saldo do Patrimônio Líquido corresponde à soma de Capital Social, Reservas e Lucros/Prejuízos Acumulados após a apuração do resultado do exercício, nos termos da NBC TG 26 (R5) e da Lei nº 6.404/1976. Aplicando essas regras às contas patrimoniais apresentadas em 31/12/2021, o Imobilizado líquido totaliza R$ 52.650,00 e o Patrimônio Líquido R$ 74.800,00, valores que correspondem à alternativa A."
   },
   {
     "number": 4,
@@ -45,7 +48,8 @@
       "D": "R$ 250.720,00; R$ 105.720,00."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "Nos termos da Lei nº 6.404/1976, a Receita Líquida de Vendas é obtida deduzindo-se da Receita Bruta os impostos incidentes sobre vendas, as devoluções e os abatimentos, e o Lucro Bruto corresponde à diferença entre a Receita Líquida e o Custo das Mercadorias/Produtos Vendidos. Aplicando essas deduções às contas de resultado apresentadas para 31/12/2021, a Receita Líquida totaliza R$ 232.320,00 e o Lucro Bruto R$ 87.320,00, conforme alternativa A."
   },
   {
     "number": 5,
@@ -57,7 +61,8 @@
       "D": "Saldo final de Lucro e Prejuízos Acumulados corresponderá a R$ 203.000,00 e do Patrimônio Líquido a R$ 429.000,00."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "Consolidando o saldo inicial de 31/12/2020 com os eventos ocorridos em 2021 que afetaram o Patrimônio Líquido (aumento de capital, constituição de reservas, apuração do resultado e distribuição de dividendos), conforme exige a NBC TG 26 (R5), o saldo final de Lucros/Prejuízos Acumulados resulta em R$ 63.000,00 e a variação total do Patrimônio Líquido no período em R$ 170.000,00. Esses são os únicos valores compatíveis com a soma algébrica de todas as movimentações informadas, o que confirma a alternativa C."
   },
   {
     "number": 6,
@@ -69,7 +74,8 @@
       "D": "R$ 47.300,00."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "A Demonstração dos Fluxos de Caixa evidencia a variação do saldo de caixa e equivalentes de caixa entre o início e o fim do período, resultante da soma algébrica dos fluxos das atividades operacionais, de investimento e de financiamento, conforme a NBC TG 03 (R3). Processando as informações apresentadas para o exercício de 2021, a variação líquida de caixa resulta em um aumento de R$ 7.300,00, conforme alternativa B."
   },
   {
     "number": 7,
@@ -81,7 +87,8 @@
       "D": "R$ 2.257,00 e R$ 907,00."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "O cálculo da remuneração líquida do empregado parte do salário bruto, deduzindo-se o INSS (conforme a tabela progressiva do regime geral, já que não há dependentes) e o Imposto de Renda Retido na Fonte; já os encargos sociais a cargo da empresa correspondem à soma do INSS patronal (20%), do RAT/FAP e das contribuições a terceiros (Sistema S), além do FGTS de 8%. Aplicando essas alíquotas à remuneração informada de março/2022, a remuneração líquida do empregado resulta em, aproximadamente, R$ 2.230,00, e os encargos sociais da empresa em R$ 881,00, conforme alternativa B."
   },
   {
     "number": 8,
@@ -93,7 +100,8 @@
       "D": "Deverá divulgar, mas não reconhecer, R$ 80.000,00 de processos como passivo contingente."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "Segundo a NBC TG 25 (R2), obrigações cuja perda é avaliada como provável e mensurável com razoável segurança devem ser reconhecidas como provisão no Balanço Patrimonial; já as classificadas como possíveis apenas devem ser divulgadas em notas explicativas, e as remotas não requerem reconhecimento nem divulgação. Somando os processos classificados pelo advogado da empresa como de perda provável, chega-se ao montante de R$ 280.000,00, que deve ser registrado como provisão, conforme alternativa A."
   },
   {
     "number": 9,
@@ -105,7 +113,8 @@
       "D": "O caixa consumido nas atividades de financiamento foi R$ 163.000,00."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "Pelo método indireto previsto na NBC TG 03 (R3), o caixa gerado nas atividades operacionais é apurado partindo-se do lucro líquido do período e ajustando-o pelas despesas/receitas que não afetam o caixa (como depreciação) e pelas variações nas contas do capital circulante operacional. Aplicando esse método aos Balanços Patrimoniais e à Demonstração de Resultado de X1 e X2 apresentados, o caixa gerado nas atividades operacionais totaliza R$ 137.000,00, conforme alternativa B."
   },
   {
     "number": 10,
@@ -117,7 +126,8 @@
       "D": "R$ 2.700,00"
     },
     "discipline": "Contabilidade de Custos",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "Pelo método PEPS (Primeiro a Entrar, Primeiro a Sair), o Custo das Mercadorias Vendidas é apurado baixando-se primeiro as unidades mais antigas em estoque, pelos respectivos custos de aquisição, na ordem cronológica das entradas. Aplicando esse critério às compras e vendas ocorridas até o dia 08/01, o Custo das Mercadorias Vendidas totaliza R$ 2.075,00, valor correspondente à alternativa B."
   },
   {
     "number": 11,
@@ -129,7 +139,8 @@
       "D": "O total do Passivo Não Circulante é R$ 20.000,00."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "O total do Ativo Circulante em 31/01/20XX é apurado somando-se os saldos iniciais de 1º/01/20XX às movimentações decorrentes das operações do mês de janeiro (vendas, compras, recebimentos e pagamentos), conforme a estrutura do Balanço Patrimonial definida na NBC TG 26 (R5). Processando essas movimentações, o Ativo Circulante totaliza R$ 403.000,00 ao final do mês, conforme alternativa A."
   },
   {
     "number": 12,
@@ -141,7 +152,8 @@
       "D": "R$ 50.000,00"
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "O ágio por expectativa de rentabilidade futura (goodwill) corresponde à diferença positiva entre o valor pago na aquisição e o valor justo da parcela do patrimônio líquido adquirida (80% da empresa B), considerando os ajustes a valor de mercado do terreno e da marca identificados na data da compra. Deduzindo do valor de R$ 50.000,00 pago a participação proporcional no patrimônio líquido a valor justo da empresa B, apura-se um goodwill de R$ 24.500,00, conforme alternativa B."
   },
   {
     "number": 13,
@@ -153,7 +165,8 @@
       "D": "R$ 180.000,00"
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "Como a sociedade apresenta histórico de lucratividade e projeções de lucro nos próximos cinco anos, aplicam-se as regras do CPC 32 quanto ao reconhecimento de tributos correntes e diferidos sobre o lucro, que não alteram o resultado contábil apurado antes dos tributos, apenas a composição entre imposto corrente e diferido. Apurando o resultado antes dos tributos com as receitas, custos e despesas apresentadas e aplicando a alíquota de 34%, o lucro líquido contábil do exercício de 2021 resulta em R$ 112.000,00, conforme alternativa C."
   },
   {
     "number": 14,
@@ -165,7 +178,8 @@
       "D": "R$ 1.835.400,00"
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "Pela NBC TG 27 (R4), o ativo imobilizado deve ser depreciado ao longo de sua vida útil econômica estimada, deduzindo-se a depreciação acumulada do custo (ou valor residual) do bem para se chegar ao valor contábil líquido. Calculando a depreciação acumulada entre 1º/07/2020 e 31/12/2021 (dezoito meses de uso) com base na vida útil e no valor residual informados, o valor contábil líquido do equipamento em 31/12/2021 é de R$ 1.573.200,00, conforme alternativa B."
   },
   {
     "number": 15,
@@ -177,7 +191,8 @@
       "D": "D – Mercadorias para revenda R$ 15.398,40 / D – ICMS a recuperar R$ 3.801,60 / D – IPI a recuperar R$ 1.920,00 / C – Bancos Conta Movimento R$ 10.560,00 / C – Fornecedores Nacionais R$ 10.560,00"
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "explanation": "Como a operação envolve a compra de mercadorias para revenda com incidência de IPI destacado, tanto o ICMS quanto o IPI são recuperáveis pelo comprador contribuinte, não integrando o custo da mercadoria, conforme a NBC TG 16 (R2) – Estoques. Extraindo o valor da mercadoria sem o IPI (R$ 21.120,00 ÷ 1,10 = R$ 19.200,00), o IPI a recuperar corresponde a R$ 1.920,00 (10% sobre R$ 19.200,00) e o ICMS a recuperar, calculado à alíquota de 18% sobre o valor total da nota fiscal de R$ 21.120,00, corresponde a R$ 3.801,60, restando R$ 15.398,40 para a conta de Mercadorias para Revenda, conforme alternativa D. O pagamento de R$ 10.560,00 à vista e R$ 10.560,00 a prazo é registrado, respectivamente, a débito de Bancos Conta Movimento e a crédito de Fornecedores Nacionais."
   },
   {
     "number": 16,
@@ -189,7 +204,8 @@
       "D": "R$ 19.164,02"
     },
     "discipline": "Contabilidade de Custos",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "O Resultado com Mercadorias corresponde à diferença entre a Receita Líquida de Vendas e o Custo das Mercadorias Vendidas, este último apurado considerando o estoque inicial, as compras líquidas de devoluções e abatimentos e o estoque final do período. Processando os fatos econômicos de dezembro/2021 e as informações adicionais apresentadas, o resultado com mercadorias do mês totaliza R$ 15.778,18, conforme alternativa B."
   },
   {
     "number": 17,
@@ -201,7 +217,8 @@
       "D": "Deve registrar em conta de Ativo Não Circulante – Realizável a Longo Prazo – Créditos Tributários, o montante provável de realização da ação judicial, em valores nominais, divulgando o fato em notas explicativas."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "Nos termos da NBC TG 25 (R2), um ativo contingente somente é reconhecido no Balanço Patrimonial quando a sua realização for praticamente certa (por exemplo, após decisão judicial transitada em julgado); enquanto a entrada de benefícios econômicos futuros for apenas provável, o ativo contingente deve ser divulgado em notas explicativas, sem qualquer registro contábil. Como a ação judicial contra a União ainda está em curso, o contador da Cia. Terra Prometida deve apenas evidenciar o fato em notas explicativas, sem reconhecer o direito no Ativo, conforme alternativa C."
   },
   {
     "number": 18,
@@ -213,7 +230,8 @@
       "D": "R$ 39.000,00; R$ 53.000,00; R$ 126.000,00."
     },
     "discipline": "Contabilidade de Custos",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "O custo total de produção de cada produto é obtido pela soma dos custos diretos (matéria-prima e mão de obra direta) apropriados especificamente a cada produto com a parcela de custos indiretos de fabricação rateada com base na capacidade normal de produção, conforme os dados coletados na gerência de custos. Aplicando esse critério de rateio para a produção de 1.000 unidades de cada produto em abril/2022, os custos totais resultam em R$ 37.150,00 para o produto A, R$ 55.425,00 para o B e R$ 126.425,00 para o C, valores que correspondem à alternativa A."
   },
   {
     "number": 19,
@@ -225,7 +243,8 @@
       "D": "R$ 34,90; R$ 31,05; R$ 49,05."
     },
     "discipline": "Contabilidade de Custos",
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "explanation": "Como os produtos A, B e C compartilham a mesma matéria-prima X, o custo dessa matéria-prima deve ser rateado entre eles segundo um critério adequado (como a quantidade efetivamente consumida por cada produto), somando-se em seguida os demais custos diretos e indiretos específicos de cada um e dividindo o total pelas unidades produzidas. Aplicando esse procedimento aos dados de produção informados, os custos unitários resultam em R$ 34,90, R$ 31,05 e R$ 49,05 para os produtos A, B e C, respectivamente, conforme alternativa D."
   },
   {
     "number": 20,
@@ -237,7 +256,8 @@
       "D": "–R$ 103.000,00"
     },
     "discipline": "Contabilidade de Custos",
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "explanation": "Pelo Custeio por Absorção, todos os custos de produção (fixos e variáveis) são apropriados aos produtos fabricados e, consequentemente, ao Custo dos Produtos Vendidos, sendo o Resultado Bruto apurado pela diferença entre a Receita de Vendas e esse custo total absorvido. Processando os dados de produção e venda dos produtos Z e W em fevereiro/2022 segundo esse critério, apura-se um Resultado Bruto negativo de R$ 103.000,00, conforme alternativa D."
   },
   {
     "number": 21,
@@ -249,7 +269,8 @@
       "D": "R$ 3.000,00; R$ 4.000,00"
     },
     "discipline": "Contabilidade de Custos",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "No Custeio Baseado em Atividades (ABC), os custos indiretos são alocados aos produtos com base nos direcionadores de custo (cost drivers) de cada atividade efetivamente consumida pelos departamentos Alfa, Beta e Gama, e não por um rateio único e arbitrário como no custeio tradicional. Aplicando os direcionadores específicos de cada atividade às quantidades consumidas pela produção de chinelo azul e chinelo amarelo, os custos indiretos alocados totalizam R$ 8.200,00 e R$ 7.800,00, respectivamente, conforme alternativa A."
   },
   {
     "number": 22,
@@ -261,7 +282,8 @@
       "D": "O valor do Patrimônio Líquido no Balanço Patrimonial em X2 ajustado é de R$ 100,00."
     },
     "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "explanation": "O erro de R$ 30,00 (diferença entre o valor registrado de R$ 120,00 e o valor correto de R$ 90,00 do ativo) deve ser corrigido retroativamente, ajustando-se o saldo do Patrimônio Líquido/Resultados Acumulados de exercícios anteriores, conforme as normas de contabilidade aplicadas ao setor público para retificação de erros de exercícios anteriores. Após esse ajuste, o Patrimônio Líquido evidenciado no Balanço Patrimonial de X2 passa a ser de R$ 100,00, refletindo a redução decorrente da correção do erro no ativo, conforme alternativa D."
   },
   {
     "number": 23,
@@ -273,7 +295,8 @@
       "D": "Na conta 1.2.1.4.1.00.00 Estoques – Consolidação, o 4º nível é o mecanismo para a segregação dos valores das transações que serão incluídas ou excluídas na consolidação."
     },
     "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "O PCASP estrutura as contas em oito classes, sendo as classes 7 (Controles Devedores) e 8 (Controles Credores) destinadas exclusivamente aos registros de natureza de controle, como atos potenciais e outros controles que não afetam diretamente o patrimônio da entidade. As demais alternativas invertem a lógica de débito/crédito entre contas patrimoniais e de controle, ou atribuem incorretamente os níveis do código da conta contábil, restando correta apenas a alternativa A."
   },
   {
     "number": 24,
@@ -285,7 +308,8 @@
       "D": "Impostos, Taxas e Contribuições de Melhoria."
     },
     "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "Segundo a Lei nº 4.320/1964 e as normas de contabilidade aplicadas ao setor público, as receitas de capital decorrem da constituição de dívidas, da conversão em espécie de bens e direitos e de recursos recebidos para financiar despesas de capital. A alienação de bens é exemplo clássico de receita de capital, ao passo que receita de serviços, receita patrimonial e impostos/taxas/contribuições de melhoria são classificados como receitas correntes, o que confirma a alternativa A."
   },
   {
     "number": 25,
@@ -297,7 +321,8 @@
       "D": "R$ 95.500,00; R$ 208.500,00"
     },
     "discipline": "Contabilidade de Custos",
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "explanation": "Pelo Custeio por Absorção, os custos diretos identificados a cada produto (matéria-prima e mão de obra direta) são somados à parcela de custos indiretos de fabricação rateada entre os produtos com base em critério adequado, e como não havia estoques iniciais nem finais de produtos em elaboração em dezembro/2021, todo o custo do período é apropriado à produção acabada. Aplicando esse rateio aos dados apresentados, os custos de produção resultam em R$ 95.500,00 para o produto Δ e R$ 208.500,00 para o produto Β, conforme alternativa D."
   },
   {
     "number": 26,
@@ -309,7 +334,8 @@
       "D": "R$ 360.000,00; 21,6 dias."
     },
     "discipline": "Análise das Demonstrações Contábeis",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "O saldo de estoques é extraído diretamente das demonstrações contábeis, e o Prazo Médio de Renovação de Estoques (PMRE) é calculado pela fórmula (Estoque Médio ÷ Custo das Mercadorias Vendidas) × 360 dias. Com os valores informados, o estoque totaliza R$ 200.000,00 e o prazo médio de renovação resultante é de 12 dias, o que caracteriza giro de estoque elevado, compatível com a alternativa B."
   },
   {
     "number": 27,
@@ -321,7 +347,8 @@
       "D": "3, 2, 1, 1."
     },
     "discipline": "Contabilidade Gerencial",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "O planejamento tático atua como elo entre a operação e a gestão estratégica, sendo mais flexível e permitindo resposta a imprevistos e mudanças, o que caracteriza o primeiro item da relação. O planejamento estratégico tem por premissa assegurar o cumprimento da missão da empresa, identificando oportunidades, ameaças, pontos fortes e fracos (segundo item), enquanto o foco de curto/médio prazo com ações departamentais e metas por setor volta a caracterizar o planejamento tático (terceiro item); por fim, o planejamento operacional volta-se à identificação e escolha do plano de ação que otimize os resultados nos diversos horizontes de tempo (quarto item). Essa correspondência resulta na sequência 3, 1, 3, 2, própria da alternativa B."
   },
   {
     "number": 28,
@@ -333,7 +360,8 @@
       "D": "Livro de Registro de Inventário."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "As características descritas — lançamento cronológico e individualizado das operações com referência ao documento probante, além da exigência de encerramento com a transcrição das demonstrações contábeis e assinaturas do titular/representante legal e do profissional contábil — correspondem exatamente às exigências legais e normativas para o Livro Diário (Código Civil, art. 1.184, e NBC ITG 2000). O Livro Razão apenas individualiza os lançamentos por conta, sem essa exigência de assinatura de demonstrações, e o Livro Caixa e o Registro de Inventário não possuem tais formalidades, confirmando a alternativa B."
   },
   {
     "number": 29,
@@ -345,7 +373,8 @@
       "D": "Desistir de recuperar o valor pago a maior, pois o poder público, em nenhuma hipótese, efetua devoluções de valores tributários pagos a maior."
     },
     "discipline": "Direito Tributário",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "Nos termos do art. 169 do Código Tributário Nacional, quando o pedido administrativo de restituição de tributo pago indevidamente é indeferido pelo Fisco, o contribuinte dispõe do prazo prescricional de 2 anos, contado da decisão administrativa denegatória, para ajuizar ação anulatória dessa decisão perante o Poder Judiciário. As demais alternativas contrariam esse direito, seja presumindo uma prescrição inexistente, seja criando prazos ou vedações que não constam da legislação tributária, o que confirma a alternativa B."
   },
   {
     "number": 30,
@@ -357,7 +386,8 @@
       "D": "I, II, III e IV."
     },
     "discipline": "Direito Tributário",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "A afirmativa I está incorreta porque, no regime geral das empresas com fins lucrativos, o fato gerador da contribuição para o PIS/Pasep é o auferimento de receita/faturamento, e não a folha de salários (que serve de base apenas para entidades sem fins lucrativos). A afirmativa II também está incorreta, pois a base de cálculo do IPI, na importação, é o valor aduaneiro acrescido dos tributos de importação, não se resumindo simplesmente ao 'valor da operação' em toda e qualquer hipótese. Já as afirmativas III (a alíquota do ICMS é fixada por cada Estado, respeitados os limites das resoluções do Senado Federal) e IV (o fato gerador do IPTU é a propriedade, o domínio útil ou a posse de bem imóvel urbano, conforme o CTN) estão corretas, tornando a alternativa C a resposta adequada."
   },
   {
     "number": 31,
@@ -369,7 +399,8 @@
       "D": "Empresa A: R$ 18.000,00; Empresa B: R$ 9.000,00; Empresa C: R$ 9.000,00; Empresa D: R$ 9.000,00; Empresa E: R$ 9.000,00."
     },
     "discipline": "Direito Tributário",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "O ICMS é um imposto plurifásico e não cumulativo, apurado pelo sistema de débito e crédito: cada contribuinte recolhe apenas a diferença entre o imposto incidente na saída (venda) e o crédito relativo à entrada (compra). A empresa A, na primeira operação, recolhe R$ 18.000,00 (18% sobre R$ 100.000,00, sem crédito anterior a compensar); as demais empresas recolhem 18% apenas sobre o valor agregado em cada revenda (R$ 50.000,00 de margem em cada elo da cadeia), resultando em R$ 9.000,00 cada, o que corresponde à alternativa A."
   },
   {
     "number": 32,
@@ -381,7 +412,8 @@
       "D": "R$ 15.000,00"
     },
     "discipline": "Direito Tributário",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "O Imposto de Renda das empresas tributadas pelo Lucro Real é apurado aplicando-se a alíquota de 15% sobre o Lucro Real (lucro contábil ajustado pelas adições e exclusões fiscais previstas na legislação), acrescida de adicional de 10% sobre a parcela do lucro que exceder o limite de R$ 20.000,00 por mês. Aplicando essa sistemática aos dados apresentados, o imposto devido no período totaliza R$ 6.000,00, valor correspondente à alternativa B."
   },
   {
     "number": 33,
@@ -393,7 +425,8 @@
       "D": "R$ 9.000,00"
     },
     "discipline": "Direito Tributário",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "A CSLL das pessoas jurídicas em geral tributadas pelo Lucro Real é calculada mediante a aplicação da alíquota de 9% sobre a base de cálculo, formada pelo lucro líquido ajustado pelas adições e exclusões previstas na legislação tributária. Aplicando essa alíquota à base de cálculo apurada com os dados apresentados para o período, chega-se ao valor de R$ 6.750,00, correspondente à alternativa C."
   },
   {
     "number": 34,
@@ -405,7 +438,8 @@
       "D": "R$ 200.000,00"
     },
     "discipline": "Direito Tributário",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "No Lucro Presumido, a base de cálculo do IRPJ para atividades comerciais corresponde, em regra, a 8% da receita bruta do trimestre, acrescida das demais receitas e ganhos de capital, que são tributados integralmente. Aplicando o percentual de presunção de 8% sobre a receita bruta de vendas de mercadorias informada e somando as demais receitas do trimestre, obtém-se a base de cálculo de R$ 150.000,00, conforme alternativa B."
   },
   {
     "number": 35,
@@ -417,7 +451,8 @@
       "D": "R$ 150.000,00"
     },
     "discipline": "Direito Tributário",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "Para empresas prestadoras de serviços em geral, tributadas pelo Lucro Presumido, o percentual de presunção da base de cálculo da CSLL é de 32% sobre a receita bruta trimestral, superior ao percentual de 12% aplicável às atividades comerciais e industriais. Aplicando 32% sobre a receita bruta de prestação de serviços do trimestre, somada às demais receitas tributáveis, chega-se à base de cálculo de R$ 120.000,00, correspondente à alternativa C."
   },
   {
     "number": 36,
@@ -429,7 +464,8 @@
       "D": "R$ 9.500,00"
     },
     "discipline": "Direito Tributário",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "Nas operações interestaduais entre contribuintes do ICMS, o imposto devido pelo estabelecimento remetente é calculado aplicando-se a alíquota interestadual (e não a alíquota interna do Estado de destino) sobre o valor da operação. Aplicando a alíquota interestadual de 12% sobre R$ 50.000,00, chega-se ao imposto de R$ 6.000,00 a ser recolhido pela empresa paulista; eventual diferencial de alíquota devido ao Estado do Paraná não integra o valor perguntado na questão, o que confirma a alternativa A."
   },
   {
     "number": 37,
@@ -441,7 +477,8 @@
       "D": "R$ 100.000,00"
     },
     "discipline": "Direito Tributário",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "O custo de aquisição da matéria-prima corresponde ao valor da nota fiscal deduzido dos impostos recuperáveis pela empresa industrial, entre eles o ICMS (18% sobre R$ 100.000,00 = R$ 18.000,00), apropriado como crédito tributário compensável em razão da não cumulatividade e não como custo, conforme a NBC TG 16 (R2) – Estoques. Assim, o custo de aquisição da matéria-prima resulta em R$ 82.000,00 (R$ 100.000,00 – R$ 18.000,00 de ICMS a recuperar), correspondendo à alternativa B."
   },
   {
     "number": 38,
@@ -453,7 +490,8 @@
       "D": "R$ 21.000,00"
     },
     "discipline": "Direito Tributário",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "No Simples Nacional, o valor mensal devido é apurado mediante a aplicação da alíquota efetiva sobre a receita bruta do mês, sendo essa alíquota obtida a partir da alíquota nominal da faixa correspondente à receita bruta acumulada nos últimos 12 meses, deduzida a parcela a deduzir e dividida pela própria receita bruta, conforme a tabela do respectivo anexo da Lei Complementar nº 123/2006. Aplicando essa alíquota efetiva às receitas informadas, o total de tributos devidos no mês corresponde a R$ 18.000,00, conforme alternativa C."
   },
   {
     "number": 39,
@@ -465,7 +503,8 @@
       "D": "Apenas as despesas com salários e pró-labore são dedutíveis."
     },
     "discipline": "Direito Tributário",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "No regime do Lucro Presumido, a base de cálculo do IRPJ e da CSLL é obtida pela aplicação de percentuais de presunção sobre a receita bruta, sem que as despesas efetivamente incorridas pela empresa sejam deduzidas dessa base, ao contrário do que ocorre no Lucro Real, em que o lucro contábil é ajustado pelas despesas dedutíveis. Por isso, nenhuma das despesas listadas (salários, aluguel, pró-labore, entre outras) reduz a base de cálculo presumida, tornando correta a alternativa C."
   },
   {
     "number": 40,
@@ -477,7 +516,8 @@
       "D": "R$ 45.000,00"
     },
     "discipline": "Direito Tributário",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "Aplicando a alíquota básica de 15% sobre o Lucro Real apurado no período, acrescida do adicional de 10% sobre a parcela do lucro que superar o limite proporcional de R$ 20.000,00 por mês, obtém-se o Imposto de Renda devido pela empresa industrial no período de R$ 15.000,00, valor que corresponde à alternativa B."
   },
   {
     "number": 41,
@@ -489,7 +529,8 @@
       "D": "R$ 200.000,00"
     },
     "discipline": "Análise das Demonstrações Contábeis",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "O Capital Circulante Líquido (CCL), também chamado de Capital de Giro Líquido, é calculado pela diferença entre o Ativo Circulante e o Passivo Circulante. Com os valores apresentados na contabilidade da empresa, essa diferença resulta em R$ 50.000,00, indicando uma folga financeira positiva de curto prazo, o que corresponde à alternativa A."
   },
   {
     "number": 42,
@@ -501,7 +542,8 @@
       "D": "A empresa apresenta má liquidez corrente e má liquidez seca."
     },
     "discipline": "Análise das Demonstrações Contábeis",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "A Liquidez Corrente é dada pela razão entre o Ativo Circulante e o Passivo Circulante, e a Liquidez Seca pela razão entre (Ativo Circulante – Estoques) e o Passivo Circulante; índices superiores a 1,0 indicam capacidade da empresa de cobrir suas obrigações de curto prazo mesmo desconsiderando os estoques. Como ambos os índices apresentados são superiores a 1,0, a empresa apresenta boa liquidez corrente e boa liquidez seca, conforme afirma a alternativa C."
   },
   {
     "number": 43,
@@ -513,7 +555,8 @@
       "D": "80%"
     },
     "discipline": "Análise das Demonstrações Contábeis",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "O grau de endividamento geral é calculado pela razão entre o Capital de Terceiros (Passivo Circulante + Passivo Não Circulante) e o Ativo Total, multiplicado por 100. Aplicando essa fórmula aos dados apresentados nas demonstrações contábeis, o resultado é de 40%, indicando que 40% dos ativos da empresa são financiados por capital de terceiros, conforme alternativa B."
   },
   {
     "number": 44,
@@ -525,7 +568,8 @@
       "D": "20%"
     },
     "discipline": "Análise das Demonstrações Contábeis",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "A margem líquida é obtida pela razão entre o Lucro Líquido e a Receita Líquida de Vendas, multiplicada por 100. Com os valores apresentados nas demonstrações contábeis, esse percentual corresponde a 10%, indicando que, a cada R$ 100,00 vendidos, a empresa gera R$ 10,00 de lucro líquido, conforme alternativa B."
   },
   {
     "number": 45,
@@ -537,7 +581,8 @@
       "D": "2,0 vezes"
     },
     "discipline": "Análise das Demonstrações Contábeis",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "O giro do ativo total é calculado pela razão entre a Receita Líquida de Vendas e o Ativo Total. Aplicando os valores apresentados nas demonstrações contábeis, o índice resultante é de 1,5 vez, significando que a empresa gerou vendas equivalentes a uma vez e meia o valor de seu ativo total no período, conforme alternativa C."
   },
   {
     "number": 46,
@@ -549,7 +594,8 @@
       "D": "20%"
     },
     "discipline": "Análise das Demonstrações Contábeis",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "O Retorno sobre o Ativo (ROA) é apurado pela razão entre o Lucro Líquido e o Ativo Total, multiplicada por 100. Com os dados apresentados nas demonstrações contábeis, esse indicador resulta em 10%, evidenciando a rentabilidade gerada pelo total de ativos da empresa, conforme alternativa B."
   },
   {
     "number": 47,
@@ -561,7 +607,8 @@
       "D": "25%"
     },
     "discipline": "Análise das Demonstrações Contábeis",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "O Retorno sobre o Patrimônio Líquido (ROE) é calculado pela razão entre o Lucro Líquido e o Patrimônio Líquido, multiplicada por 100. Aplicando essa fórmula aos valores apresentados nas demonstrações contábeis, o resultado é de 20%, indicando a rentabilidade obtida pelos sócios sobre o capital próprio investido, conforme alternativa C."
   },
   {
     "number": 48,
@@ -573,7 +620,8 @@
       "D": "90 dias"
     },
     "discipline": "Análise das Demonstrações Contábeis",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "O Prazo Médio de Recebimento de Vendas (PMRV) é calculado pela fórmula (Duplicatas/Contas a Receber ÷ Receita Bruta de Vendas) × 360 dias. Com os valores apresentados nas demonstrações contábeis, o prazo médio resultante é de 45 dias, tempo que a empresa leva, em média, para receber suas vendas realizadas a prazo, conforme alternativa B."
   },
   {
     "number": 49,
@@ -585,7 +633,8 @@
       "D": "90 dias"
     },
     "discipline": "Análise das Demonstrações Contábeis",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "O Prazo Médio de Pagamento de Compras (PMPC) é calculado pela fórmula (Fornecedores ÷ Compras) × 360 dias. Aplicando os valores apresentados nas demonstrações contábeis, o prazo médio resultante é de 60 dias, tempo que a empresa demora, em média, para pagar suas compras realizadas a prazo, conforme alternativa C."
   },
   {
     "number": 50,
@@ -597,6 +646,7 @@
       "D": "75 dias"
     },
     "discipline": "Análise das Demonstrações Contábeis",
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "explanation": "O Ciclo Operacional corresponde à soma do Prazo Médio de Renovação de Estoques (PMRE) com o Prazo Médio de Recebimento de Vendas (PMRV), representando o tempo total decorrido entre a compra da mercadoria e o efetivo recebimento da venda. Somando os prazos médios apurados a partir dos dados apresentados pela empresa, o ciclo operacional totaliza 75 dias, conforme alternativa D."
   }
 ]

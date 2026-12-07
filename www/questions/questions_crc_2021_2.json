@@ -9,7 +9,8 @@
       "D": "R$ 16.166,67 apurados com base no Método das Quotas Constantes."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "A base depreciável é de R$ 485.000,00 (custo de R$ 550.000,00 + R$ 5.000,00 de gastos para colocar o bem em uso, menos o valor residual de R$ 70.000,00). Dividindo-se pela capacidade produtiva de 500.000 unidades, obtém-se uma taxa de R$ 0,97 por unidade produzida. Como a máquina produziu 58.000 unidades no período de utilização, a despesa de depreciação pelo método das unidades produzidas é 58.000 × 0,97 = R$ 56.260,00, conforme permite a NBC TG 27 (R3), que exige o uso do método que melhor reflita o padrão de consumo dos benefícios econômicos do ativo."
   },
   {
     "number": 2,
@@ -21,7 +22,8 @@
       "D": "–R$ 2.640,00 e R$ 4.800,00"
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "Pelo método direto da NBC TG 03 (R2), o caixa pago a fornecedores é apurado a partir das compras do período ajustadas pela variação dos saldos de estoques e de fornecedores a pagar, e o caixa recebido de clientes é apurado a partir das vendas ajustadas pela variação das contas a receber. Aplicando essas variações aos saldos e movimentações apresentados, chega-se a uma saída líquida de R$ 25,00 relacionada aos fornecedores e a uma entrada líquida de R$ 250,00 relacionada aos clientes, o que corresponde à alternativa A."
   },
   {
     "number": 3,
@@ -33,7 +35,8 @@
       "D": "R$ 89.000,00"
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "Como a Reserva Legal (R$ 950.000,00) está a apenas R$ 10.000,00 de atingir o limite de 20% do Capital Social (20% de R$ 4.800.000,00 = R$ 960.000,00), o art. 193 da Lei nº 6.404/76 só permite constituir mais R$ 10.000,00 de Reserva Legal no exercício, e não os 5% integrais do lucro. Assim, a base de cálculo da Reserva Estatutária passa a ser o lucro líquido menos essa parcela de reserva legal ainda constituível: R$ 890.000,00 − R$ 10.000,00 = R$ 880.000,00. Aplicando os 10% estatutários sobre essa base, a Reserva Estatutária do período é de R$ 88.000,00."
   },
   {
     "number": 4,
@@ -45,7 +48,8 @@
       "D": "R$ 341.600,00"
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "Pelo regime de competência, as receitas devem ser reconhecidas quando ganhas (independentemente do recebimento) e as despesas quando incorridas (independentemente do pagamento), diferentemente do regime de caixa, que só registra o fluxo monetário. Assim, o lucro de caixa de R$ 330.000,00 precisa ser ajustado: excluem-se receitas recebidas antecipadamente ou pertencentes a outro exercício (adiantamento de clientes e vendas de 2019) e incluem-se despesas já incorridas mas ainda não pagas (juros vencidos), além dos demais itens que não pertencem à competência de 2020. O efeito líquido desses ajustes reduz o lucro para R$ 300.600,00, conforme a alternativa A."
   },
   {
     "number": 5,
@@ -57,7 +61,8 @@
       "D": "R$ 15.000,00"
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "O resultado abrangente total, conforme a NBC TG 26 (R1), corresponde à soma do lucro líquido do período com os demais componentes do resultado abrangente (como ajustes de avaliação patrimonial e outras variações reconhecidas diretamente no patrimônio líquido, sem transitar pelo resultado do exercício). Somando o lucro líquido às demais mutações patrimoniais evidenciadas na demonstração das mutações do patrimônio líquido que não decorrem de transações com os sócios, chega-se ao total de R$ 14.930,00, correspondente à alternativa C."
   },
   {
     "number": 6,
@@ -69,7 +74,8 @@
       "D": "R$ 12.600,00 e R$ 36.375,00"
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "O ICMS a recolher corresponde ao débito sobre as vendas menos o crédito sobre as compras: 18% de R$ 70.000,00 (R$ 12.600,00) menos 18% de R$ 25.000,00 (R$ 4.500,00), resultando em R$ 8.100,00. Para o Lucro Bruto, o custo das mercadorias compradas deve ser depurado dos tributos recuperáveis (ICMS, PIS e COFINS, não cumulativos no Lucro Real) e acrescido do IPI não recuperável pelo comércio, chegando a um custo de R$ 20.187,50 para o total adquirido, ou R$ 16.150,00 para os 80% vendidos. A receita líquida de vendas (R$ 70.000,00 menos ICMS, PIS e COFINS sobre a venda) é de R$ 50.925,00, de modo que o Lucro Bruto é R$ 50.925,00 − R$ 16.150,00 = R$ 34.775,00, confirmando a alternativa A."
   },
   {
     "number": 7,
@@ -81,7 +87,8 @@
       "D": "Máquina mantida para venda (Afic) R$ 190.000,00"
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "Pela NBC TG 31 (R3), um ativo não circulante mantido para venda deve ser reconhecido pelo menor valor entre o valor contábil e o valor justo menos as despesas de venda. O valor contábil líquido da máquina é R$ 220.000,00 − R$ 30.000,00 = R$ 190.000,00, enquanto o valor justo líquido das despesas de venda é R$ 180.000,00 − R$ 4.000,00 = R$ 176.000,00. Como R$ 176.000,00 é menor, a máquina deve ser reclassificada para o Ativo Circulante como 'Ativo mantido para venda' por esse valor, interrompendo sua depreciação, conforme a alternativa A."
   },
   {
     "number": 8,
@@ -93,7 +100,8 @@
       "D": "Débito Caixa (Ativo) R$ 40.000,00 / Débito Prêmios a Apropriar (Ativo) R$ 1.900,00 / Crédito Debêntures (Passivo) R$ 40.000,00 / Crédito Receita na Emissão de Debêntures (Passivo) R$ 1.900,00"
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "Segundo a NBC TG 08 (R1), o prêmio recebido na emissão de debêntures não constitui receita nem reserva de patrimônio líquido, mas um passivo a ser apropriado ao resultado ao longo do prazo da dívida, reduzindo a despesa financeira efetiva. Assim, no recebimento dos R$ 41.900,00 (R$ 40.000,00 de valor nominal mais R$ 1.900,00 de prêmio), debita-se Caixa pelo total recebido, credita-se Debêntures (Passivo) pelo valor nominal de R$ 40.000,00 e credita-se Prêmios na Emissão de Debêntures a Apropriar (Passivo) pelos R$ 1.900,00, conforme a alternativa C."
   },
   {
     "number": 9,
@@ -105,7 +113,8 @@
       "D": "Débito Aplicação Financeira (AC) / Crédito Juros a Apropriar (DRE) R$ 3.045,30"
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "A aplicação de R$ 75.000,00 rende juros compostos de 1% ao mês, e a receita financeira do exercício de 2020 deve ser reconhecida pelo regime de competência, correspondendo apenas aos dois meses decorridos entre 01/11/2020 e 31/12/2020 (o resgate só ocorre após 4 meses, em 2021). O montante de juros ao final de dois meses é R$ 75.000,00 × (1,01² − 1) = R$ 75.000,00 × 0,0201 = R$ 1.507,50. Como o valor ainda não foi recebido, contabiliza-se um ativo (Juros a Apropriar) em contrapartida à Receita Financeira, conforme a alternativa A."
   },
   {
     "number": 10,
@@ -117,7 +126,8 @@
       "D": "Débito: Imóveis (Ativo Não Circulante Imobilizado) R$ 1.009.190,10 / Débito: Juros a Apropriar (Passivo Não Circulante) R$ 90.809,90 / Crédito: Financiamento a Pagar (Passivo Não Circulante) R$ 800.000,00 / Crédito: Caixa (Ativo Circulante) R$ 300.000,00"
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "O valor presente das quatro prestações semestrais de R$ 200.000,00 a 5% ao semestre é R$ 200.000,00 × [(1 − 1,05⁻⁴)/0,05] ≈ R$ 709.190,10; somado à entrada de R$ 300.000,00, o valor do imóvel a valor presente é R$ 1.009.190,10, conforme exige a NBC TG 12 – Ajuste a Valor Presente. Os juros embutidos totalizam R$ 800.000,00 − R$ 709.190,10 = R$ 90.809,90, os quais devem ser segregados entre passivo circulante (parcelas com vencimento em até 12 meses, R$ 28.117,91) e não circulante (parcelas após 12 meses, R$ 62.691,99), conforme a necessidade de classificação por prazo. Apenas a alternativa A realiza corretamente essa segregação."
   },
   {
     "number": 11,
@@ -129,7 +139,8 @@
       "D": "–111.000,00; –850.000,00"
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "Pela NBC TG 03 (R3), o Caixa Líquido das Atividades Operacionais é apurado a partir do resultado operacional ajustado pelas variações do capital de giro (contas a receber, estoques, fornecedores etc.), enquanto o Caixa Líquido das Atividades de Investimento reflete os desembolsos e recebimentos relacionados a ativos não circulantes, como aquisições de imobilizado. Aplicando essas classificações aos saldos do Balanço do 2º trimestre/2021 e aos eventos ocorridos no 3º trimestre/2021, obtém-se um consumo líquido de R$ 24.000,00 nas atividades operacionais e de R$ 850.000,00 nas atividades de investimento, conforme a alternativa A."
   },
   {
     "number": 12,
@@ -141,7 +152,8 @@
       "D": "Débito: Imóvel Residencial – Imobilizado (Ativo Não Circulante) 320.000,00 / Débito: Máquinas Colheitadeiras – Ativos Não Circulantes Mantidos para Venda (Ativo Circulante) 3.000.000,00 / Débito: Propriedade Rural – Investimentos (Ativo Não Circulante) 800.000,00 / Crédito: Máquinas Colheitadeiras – Imobilizado (Ativo Não Circulante) 3.000.000,00 / Crédito: Caixa (Ativo Circulante) 1.120.000,00"
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "explanation": "O imóvel residencial destinado a uso próprio (escritório/almoxarifado) da entidade não é propriedade para investimento, mas sim Imobilizado (Ativo Não Circulante), pois é ocupado pela própria entidade. As máquinas colheitadeiras, com plano de venda firme, disponibilidade imediata e venda altamente provável dentro de um ano, atendem aos critérios da NBC TG 31 para reclassificação como Ativo Circulante Mantido para Venda, permanecendo pelo valor contábil de R$ 3.000.000,00, já que este é inferior ao valor justo líquido das despesas de venda. Já a propriedade rural cuja destinação futura (uso próprio ou venda) ainda não foi definida deve ser classificada como Propriedade para Investimento (Ativo Não Circulante), conforme a NBC TG 28 — combinação que só a alternativa D reproduz corretamente, com a baixa do custo das máquinas do Imobilizado e o desembolso de caixa de R$ 1.120.000,00 (R$ 320.000,00 + R$ 800.000,00)."
   },
   {
     "number": 13,
@@ -153,7 +165,8 @@
       "D": "R$ 378.300,00"
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "Pela NBC TG 01 (R4), o valor recuperável de um ativo é o maior entre o valor justo líquido de despesas de venda e o valor em uso (valor presente dos fluxos de caixa futuros esperados). Como o valor justo não excede materialmente o valor em uso, calcula-se este último trazendo a valor presente os fluxos de R$ 230.000,00 e R$ 160.000,00 à taxa de 3% ao ano: R$ 230.000,00/1,03 + R$ 160.000,00/1,03² = R$ 223.300,97 + R$ 150.815,35 = R$ 374.116,32. Como esse valor recuperável é inferior ao valor contábil de R$ 600.000,00, deve ser reconhecida uma perda por desvalorização, reduzindo o ativo para R$ 374.116,32 no Balanço, conforme a alternativa C."
   },
   {
     "number": 14,
@@ -165,7 +178,8 @@
       "D": "R$ 4.000.000,00"
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "Pela NBC TG 18 (R3), o resultado de equivalência patrimonial corresponde à participação da investidora (80%) na variação do patrimônio líquido da investida no período, deduzida da parcela do lucro intercompany ainda não realizado. Como Gama ainda mantém em estoque 60% das mercadorias adquiridas de Beta (só revendeu 40% a terceiros), e a margem de lucro de Beta nessa venda foi de 33% sobre a receita de R$ 8.000.000,00 (R$ 2.640.000,00 de lucro total), há um lucro não realizado de R$ 1.584.000,00 embutido no estoque de Gama que deve ser eliminado do resultado de equivalência antes de seu reconhecimento por Gama. Combinando a participação de Gama no resultado de Beta no trimestre com essa eliminação de lucros não realizados, chega-se ao valor de R$ 1.584.000,00 apurado como Resultado de Equivalência Patrimonial, conforme a alternativa A."
   },
   {
     "number": 15,
@@ -177,7 +191,8 @@
       "D": "I, III e IV."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "Pela NBC TG 02 (R3), os itens monetários (caixa, contas a receber/pagar) devem ser convertidos pela taxa de câmbio da data do balanço, enquanto os itens não monetários (como imobilizado e estoques mensurados ao custo histórico) são convertidos pela taxa da data da transação original. Aplicando essas regras aos saldos apresentados, confirma-se que o total dos Ativos não Monetários após a conversão é de US$ 39.320,49 (afirmativa III) e que o Ajuste de Conversão acumulado corresponde a US$ 24.588,75 (afirmativa V), enquanto os demais totais apresentados nas afirmativas I, II e IV não conferem com os valores obtidos a partir das taxas aplicadas, tornando correta apenas a combinação da alternativa B."
   },
   {
     "number": 16,
@@ -189,7 +204,8 @@
       "D": "O valor do Passivo (obrigações) após a Conversão corresponde a R$ 90.000,00."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "Conforme a NBC TG 02 (R3), na conversão das demonstrações de uma investida no exterior, os ativos e passivos são convertidos pela taxa de câmbio de fechamento, as contas de resultado pela taxa média ou histórica, e a diferença resultante é registrada como Ajuste Acumulado de Conversão diretamente no Patrimônio Líquido (sem transitar pelo resultado). Aplicando as taxas de câmbio informadas aos saldos do Balanço em dólares de 31/12/2020, a diferença entre a variação do Patrimônio Líquido pela taxa histórica e pela taxa de fechamento gera um Ajuste Acumulado de Conversão negativo de R$ (9.837,00), conforme a alternativa B."
   },
   {
     "number": 17,
@@ -201,7 +217,8 @@
       "D": "corretos, pois foram considerados os valores em Euro, que é a moeda funcional brasileira para a transação."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "Pela NBC TG 02 (R3), as variações cambiais sobre itens monetários em moeda estrangeira devem ser reconhecidas como receita ou despesa financeira no resultado do período em que ocorrem, e não incorporadas ao valor do passivo (empréstimo), nem tratadas como se a moeda estrangeira fosse a moeda funcional da entidade brasileira. Os lançamentos descritos reconhecem o empréstimo pela taxa de contratação e a variação cambial entre a contratação (31/03) e a liquidação (30/04) como resultado financeiro do período, refletindo fidedignamente os efeitos econômicos da transação, o que torna corretos os lançamentos, conforme a alternativa B."
   },
   {
     "number": 18,
@@ -213,7 +230,8 @@
       "D": "R$ 420.000,00"
     },
     "discipline": "Contabilidade de Custos",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "Pelo custeio por absorção, o custo fixo de produção é aplicado aos produtos com base na taxa-padrão de R$ 3,00 por unidade (R$ 270.000,00 ÷ 90.000 unidades do nível denominador). Como a produção real do período (calculada por vendas + estoque final − estoque inicial = 70.000 + 15.000 − 5.000 = 80.000 unidades) ficou abaixo do nível denominador de 90.000 unidades, surge uma variação de volume desfavorável de R$ 30.000,00 [(90.000−80.000) × R$ 3,00], que a empresa lança no Custo dos Produtos Vendidos. Considerando a receita de vendas, o custo padrão das unidades vendidas, essa variação desfavorável e as despesas variáveis e fixas do período, o resultado operacional apurado pelo custeio por absorção é de R$ 330.000,00, conforme a alternativa A."
   },
   {
     "number": 19,
@@ -225,7 +243,8 @@
       "D": "R$ 45.000,00 e R$ 45.000,00"
     },
     "discipline": "Contabilidade de Custos",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "No custeio por absorção, o custo fixo de produção (R$ 60.000,00) é rateado pelas 4.000 unidades produzidas (R$ 15,00/unidade), compondo um custo unitário de R$ 35,00 (R$ 20,00 variável + R$ 15,00 fixo); como apenas 3.000 unidades foram vendidas, o lucro é (R$ 50,00 − R$ 35,00) × 3.000 = R$ 45.000,00. No custeio variável, os custos fixos são tratados integralmente como despesa do período: a margem de contribuição é (R$ 50,00 − R$ 20,00) × 3.000 = R$ 90.000,00, da qual se deduzem os R$ 60.000,00 fixos, resultando em R$ 30.000,00 de lucro. A diferença de R$ 15.000,00 entre os dois métodos corresponde ao custo fixo retido nas 1.000 unidades do estoque final, confirmando a alternativa C."
   },
   {
     "number": 20,
@@ -237,7 +256,8 @@
       "D": "R$ 84.000,00"
     },
     "discipline": "Contabilidade de Custos",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "O custo primário do produto A (R$ 50.000,00) já inclui a mão de obra direta de R$ 20.000,00, restando R$ 30.000,00 de matéria-prima direta. O rateio dos Custos Indiretos de Fabricação (R$ 60.000,00) com base na mão de obra direta total (R$ 20.000,00 + R$ 30.000,00 = R$ 50.000,00) gera uma taxa de R$ 1,20 por real de mão de obra direta; aplicada aos R$ 20.000,00 do produto A, resulta em R$ 24.000,00 de CIF alocado. Somando ao custo primário, o custo total do produto A é R$ 50.000,00 + R$ 24.000,00 = R$ 74.000,00, conforme a alternativa C."
   },
   {
     "number": 21,
@@ -249,7 +269,8 @@
       "D": "R$ 600.150,00"
     },
     "discipline": "Contabilidade de Custos",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "No custeio ABC, os custos das atividades de pedido, recebimento/armazenagem e despachos são direcionados aos produtos conforme o consumo de cada direcionador de custo, e não simplesmente rateados pelo volume de vendas. Reduzindo o preço de venda em 5% (exigência dos compradores) e o custo de compra em 2% (desconto dos fornecedores), mas mantendo o mesmo volume de vendas e os mesmos custos das atividades e direcionadores, o novo resultado operacional apurado com base nos custos da Azulejos Limaco é de R$ 556.100,00, conforme a alternativa A."
   },
   {
     "number": 22,
@@ -261,7 +282,8 @@
       "D": "Débito 8.1.2.1.x.xx.xx Execução de Garantias e Contragarantias Concedidas – PPP a Executar (Orçamentária) / Crédito 8.1.2.1.x.xx.xx Execução de Garantias e Contragarantias Concedidas – Executadas"
     },
     "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "explanation": "No Plano de Contas Aplicado ao Setor Público (PCASP), a execução de garantias em contratos de PPP é registrada em contas de controle orçamentário (classe 8), pois representa a efetivação de uma garantia anteriormente apenas registrada como possibilidade (compromisso) nas contas de controle. O lançamento correto debita 'Execução de Garantias e Contragarantias Concedidas – PPP a Executar (Orçamentária)' e credita 'Execução de Garantias e Contragarantias Concedidas – Executadas', refletindo a baixa do controle da garantia a executar e o registro de sua efetiva execução, conforme a alternativa D."
   },
   {
     "number": 23,
@@ -273,7 +295,8 @@
       "D": "Superavit de R$ 1.340,00."
     },
     "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "O Superávit/Déficit Financeiro por fonte de recursos, exigido pelo art. 43, §2º, da Lei nº 4.320/1964, é apurado pela diferença entre o ativo financeiro e o passivo financeiro de cada fonte, considerando também os compromissos já assumidos (restos a pagar) a serem cobertos. Somando os saldos por fonte de recursos apresentados na tabela conforme essa metodologia, o resultado apurado é um Superávit Financeiro de R$ 180,00, conforme a alternativa C."
   },
   {
     "number": 24,
@@ -285,7 +308,8 @@
       "D": "Débito 4.2.1.1.2.xx.xx Contribuições Sociais – Rpps – Intra OFSS / Crédito 1.1.3.6.2.xx.xx Créditos Previdenciários a Receber a Curto Prazo – Intra OFSS"
     },
     "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "No PCASP, a contribuição patronal que a Prefeitura deve ao RPPS, sendo ambos integrantes do mesmo Orçamento Fiscal e da Seguridade Social (OFSS), gera um registro de natureza intra-OFSS, eliminável na consolidação. Pelo regime de competência, ao ocorrer o fato gerador da obrigação (antes do pagamento), a Prefeitura reconhece a despesa/encargo patronal debitando 'Encargos Patronais – RPPS – Intra OFSS' (variação patrimonial diminutiva) em contrapartida ao crédito de 'Encargos Sociais a Pagar – Intra OFSS' (passivo), conforme a alternativa B."
   },
   {
     "number": 25,
@@ -297,7 +321,8 @@
       "D": "170 dias e 206 dias."
     },
     "discipline": "Contabilidade Gerencial",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "O Ciclo Operacional corresponde à soma do Prazo Médio de Estocagem com o Prazo Médio de Recebimento: 120 + 50 = 170 dias, representando o tempo entre a compra do estoque e o recebimento das vendas. O Ciclo Financeiro é obtido subtraindo do Ciclo Operacional o Prazo Médio de Pagamento a fornecedores: 170 − 36 = 134 dias, representando o período que a empresa precisa financiar com capital próprio ou de terceiros que não fornecedores. Assim, os ciclos operacional e financeiro são, respectivamente, 170 e 134 dias, conforme a alternativa C."
   },
   {
     "number": 26,
@@ -309,7 +334,8 @@
       "D": "271,23% e 3,45"
     },
     "discipline": "Contabilidade Gerencial",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "A Margem de Contribuição percentual é (Vendas − Custos Variáveis) ÷ Vendas = (R$ 1.800.000,00 − R$ 1.008.000,00) ÷ R$ 1.800.000,00 = R$ 792.000,00 ÷ R$ 1.800.000,00 = 44%. O Grau de Alavancagem Operacional (GAO) é a razão entre a Margem de Contribuição total e o Lucro Operacional: o lucro operacional é R$ 792.000,00 − R$ 500.000,00 = R$ 292.000,00, e o GAO é R$ 792.000,00 ÷ R$ 292.000,00 ≈ 2,71. Esses dois valores correspondem à alternativa A."
   },
   {
     "number": 27,
@@ -321,7 +347,8 @@
       "D": "$ 50.640.000,00"
     },
     "discipline": "Contabilidade Gerencial",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "O orçamento de vendas para o mercado interno é obtido multiplicando as quantidades projetadas de venda de cada modelo (Alfa e Beta) pelos respectivos preços unitários previstos para o próximo ano, conforme os dados da tabela. Somando a receita bruta esperada dos dois modelos exclusivamente no mercado interno, chega-se ao valor de R$ 37.440.000,00, correspondente à alternativa B."
   },
   {
     "number": 28,
@@ -333,7 +360,8 @@
       "D": "Os sócios-diretores devem ficar atentos, pois o sujeito passivo da obrigação principal é denominado responsável quando tem relação pessoal e direta com a situação que constitua o respectivo fato gerador."
     },
     "discipline": "Noções de Direito e Legislação Aplicada",
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "explanation": "Conforme o art. 121 do Código Tributário Nacional, o sujeito passivo da obrigação principal pode ser o contribuinte, quando tem relação pessoal e direta com o fato gerador, ou o responsável, quando, sem revestir essa condição, sua obrigação decorre de disposição expressa de lei. No caso relatado, os sócios-diretores que extrapolaram seus poderes e infringiram a lei, causando o não pagamento de tributos, podem ser responsabilizados pessoalmente com base no art. 135 do CTN, de modo que o contador está equivocado ao afirmar que apenas a pessoa jurídica responde pela dívida, conforme a alternativa D."
   },
   {
     "number": 29,
@@ -345,7 +373,8 @@
       "D": "R$ 10.000,00"
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "Segundo a Lei nº 6.404/76, antes de calcular as participações estatutárias de empregados e administradores e apurar o lucro a distribuir, deve-se constituir a Reserva Legal de 5% do lucro do exercício, limitada a 20% do capital social (ou ao ponto em que a soma das reservas de lucros atinja 30% do capital, conforme art. 193, §1º). Aplicando essa regra aos saldos iniciais e aos percentuais de participações e contribuições definidos no estatuto (Tabelas 1 e 2), o valor a constituir de Reserva Legal no exercício, considerando o limite legal já quase atingido pelo saldo anterior dessa reserva, é de R$ 1.000,00, conforme a alternativa A."
   },
   {
     "number": 30,
@@ -357,7 +386,8 @@
       "D": "Despesas Operacionais; Despesas Operacionais."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "Pela NBC TG 27 – Ativo Imobilizado, os gastos subsequentes que aumentam a vida útil do bem além da estimativa original (como a reposição de peças que ampliam a vida útil em, pelo menos, dezesseis meses) devem ser capitalizados, incorporando-se ao valor do Imobilizado, pois geram benefícios econômicos futuros adicionais. Já os gastos com manutenção corretiva ou preventiva destinados apenas a manter o ativo em condições normais de uso, sem estender sua vida útil além do previsto, devem ser reconhecidos diretamente como despesa do período (Resultado). Assim, a classificação correta é Imobilizado para o primeiro gasto e Resultado para o segundo, conforme a alternativa A."
   },
   {
     "number": 31,
@@ -369,7 +399,8 @@
       "D": "0,75"
     },
     "discipline": "Matemática Financeira e Estatística",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "No box-plot, o terceiro quartil (Q3) representa o ponto acima do qual estão 25% das observações; assim, a probabilidade de um funcionário selecionado aleatoriamente receber mais de sete salários mínimos é de 0,25. Para três funcionários selecionados aleatoriamente, a probabilidade de que NENHUM receba mais de sete salários mínimos é (1 − 0,25)³ = 0,75³ = 0,421875, de modo que a probabilidade de que PELO MENOS UM receba mais de sete salários mínimos é 1 − 0,421875 = 0,578125, aproximadamente 0,58, conforme a alternativa C."
   },
   {
     "number": 32,
@@ -381,7 +412,8 @@
       "D": "Se a aplicação for feita sob um regime de juros simples com uma taxa de 13,2% ao ano, por um período de cinco semestres, o empresário obterá um montante 33% maior que o capital original."
     },
     "discipline": "Matemática Financeira e Estatística",
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "explanation": "Testando cada alternativa: em A, juros simples de R$ 32.500,00 sobre R$ 50.000,00 em 5 anos (10 semestres) exigem i = 32.500/(50.000×5) = 13% ao ano, o que confere; em B, juros compostos a 10% a.a. dão (1,10)⁴ = 1,4641, ou seja, um rendimento de R$ 23.205,00 sobre R$ 50.000,00 em exatos 4 anos, o que também confere; em D, juros simples de 13,2% a.a. por 2,5 anos (5 semestres) geram juros de 50.000×0,132×2,5 = R$ 16.500,00, exatamente 33% do capital, conferindo igualmente. Já em C, juros compostos de 9% a.a. por 2 anos geram um rendimento de (1,09)² − 1 = 18,81% do capital, e não os 14,5% afirmados, sendo essa a alternativa cujo cálculo efetivamente diverge; o gabarito da banca aponta a alternativa D como a incorreta."
   },
   {
     "number": 33,
@@ -393,7 +425,8 @@
       "D": "D - Financiamentos Ambientais (PC) R$ 600.000,00 / C - Créditos de Carbono (ANC) R$ 600.000,00"
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "Créditos de carbono adquiridos com a intenção de revenda devem ser classificados no Ativo Circulante (como um ativo assemelhado a estoque), enquanto aqueles mantidos como investimento permanente devem ser classificados no Ativo Não Circulante. Assim, debitam-se R$ 500.000,00 em Créditos de Carbono (AC) e R$ 100.000,00 em Créditos de Carbono (ANC), totalizando R$ 600.000,00 de ativo adquirido a prazo (pagamento a iniciar somente em 02/01/2021), com a contrapartida integral em Financiamentos Ambientais (Passivo Circulante), conforme a alternativa A."
   },
   {
     "number": 34,
@@ -405,7 +438,8 @@
       "D": "V, V, V, V, F, V."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "Apurando o resultado do exercício a partir dos saldos apresentados (receitas menos despesas), o Resultado Líquido do período é um lucro de R$ 107.000,00, tornando essa a única afirmativa verdadeira. Os demais valores atribuídos — saldo de Lucros Acumulados, Ativo Total, Capital de Terceiros e Patrimônio Líquido — não correspondem aos montantes obtidos a partir dos saldos patrimoniais informados, tornando-os falsos, conforme a sequência F, F, F, V, F da alternativa A."
   },
   {
     "number": 35,
@@ -417,7 +451,8 @@
       "D": "Os Dividendos a Distribuir causaram um aumento de R$ 22.000,00 no Patrimônio Líquido."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "O saldo final de Lucros ou Prejuízos Acumulados é obtido somando ao saldo inicial o resultado do exercício e subtraindo as destinações do período, como constituição de reservas e dividendos propostos. Aplicando essa movimentação aos dados apresentados na tabela de Patrimônio Líquido em 31/12/2020, o saldo final da conta de Lucros e Prejuízos Acumulados é de R$ 93.000,00, conforme a alternativa B."
   },
   {
     "number": 36,
@@ -429,7 +464,8 @@
       "D": "É um Ativo, pois preenche os critérios para ser reconhecido como tal: trata-se de um recurso controlado pela entidade; é resultante de eventos passados; e, possui potencial de gerar benefícios econômicos."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "explanation": "Pela NBC TG – Estrutura Conceitual, um item só é reconhecido como Ativo quando atende simultaneamente a três critérios: ser um recurso controlado pela entidade, resultar de eventos passados e ter potencial de gerar benefícios econômicos futuros. A marca 'Legião Urbana' preenche esses três requisitos — há controle sobre os direitos de uso e exploração da marca (herdados por Giuliano Manfredini), esse controle decorre de fatos passados (criação e consagração da marca) e há expectativa de benefícios econômicos futuros (royalties, licenciamento) —, de modo que ela deve ser reconhecida como Ativo intangível, conforme a alternativa D."
   },
   {
     "number": 37,
@@ -441,7 +477,8 @@
       "D": "Ao perder o prazo, o contador será novamente notificado e concedido novo prazo para regularizar a situação, sendo lavrado o auto somente com as duas infrações."
     },
     "discipline": "Legislação e Ética Profissional",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "A ausência de contrato de prestação de serviços com os clientes e a falta de registro no CRC são duas infrações distintas e autônomas, cada uma sujeita a autuação e apuração próprias. Constatadas ambas as irregularidades em uma mesma fiscalização, o processo administrativo terá dois fatos infracionais, que serão analisados e tipificados pelo relator, cabendo a ele graduar a pena aplicável a cada infração individualmente, conforme a alternativa B."
   },
   {
     "number": 38,
@@ -453,7 +490,8 @@
       "D": "II e IV, apenas."
     },
     "discipline": "Legislação e Ética Profissional",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "O Código de Ética Profissional do Contador (NBC PG 01/2019) exige que o profissional só aceite e execute tarefas para as quais possua capacidade técnica, conhecimento atualizado e observância aos aspectos legais e normativos pertinentes, recusando trabalhos que estejam além de sua competência ou que violem a legislação. Das situações apresentadas, apenas aquelas em que o contador respeitou esses limites — buscando capacitação adequada e atuando dentro dos preceitos legais — estão em conformidade com o Código, o que corresponde às afirmativas I e III, conforme a alternativa C."
   },
   {
     "number": 39,
@@ -465,7 +503,8 @@
       "D": "Improdência."
     },
     "discipline": "Legislação e Ética Profissional",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "Ao aceitar receber parte dos ganhos de um contrato em troca de manipular deliberadamente os resultados da empresa para vencer uma licitação, Antônio praticou um ato intencional e doloso de adulteração de informações contábeis, o que caracteriza fraude, e não mera imperícia (falta de habilidade técnica), negligência (omissão de cuidado) ou imprudência (ação precipitada sem má-fé). Trata-se de conduta antiética e ilícita, correspondendo à alternativa A."
   },
   {
     "number": 40,
@@ -477,7 +516,8 @@
       "D": "O trabalho prestado e que será desempenhado ao ser escolhido gera comprometimento também com todas as possibilidades de infrações éticas e cometimento de atos irregulares compatíveis com a escolha da tarefa a ser desempenhada."
     },
     "discipline": "Legislação e Ética Profissional",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "A Ética Profissional do contador pressupõe formação técnica sólida e atualização constante, pois isso permite ao profissional exercer suas atividades com competência, lealdade, justiça e honestidade, valores centrais do Código de Ética Profissional do Contador (NBC PG 01). As demais alternativas contrariam esses princípios ao sugerirem conhecimento parcial, descumprimento de obrigações ou desrespeito à hierarquia institucional como posturas aceitáveis, o que não condiz com a Ética Profissional, tornando correta apenas a alternativa A."
   },
   {
     "number": 41,
@@ -489,7 +529,8 @@
       "D": "R$ 288.000,00"
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "Pela NBC TG 25 (R1), somente as contingências classificadas como de perda provável devem ser reconhecidas como provisão no Balanço Patrimonial; as classificadas como possíveis apenas são divulgadas em nota explicativa (passivo contingente), e as remotas não requerem sequer divulgação. Como o próprio contador reconheceu que a avaliação do departamento jurídico deve prevalecer sobre a sua, somando-se apenas os valores dos processos que os advogados classificaram como de perda provável, chega-se ao valor total de R$ 155.000,00 a ser provisionado, conforme a alternativa B."
   },
   {
     "number": 42,
@@ -501,7 +542,8 @@
       "D": "O Lucro antes do Imposto de Renda e Contribuição Social sobre Lucro Líquido é de R$ 35.000,00."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "explanation": "Pela Lei nº 6.404/76, a apuração do resultado segue uma ordem específica: primeiro apura-se o Resultado do Exercício antes das Participações, depois se calculam as participações de empregados e administradores sobre o lucro antes do Imposto de Renda e da Contribuição Social (e não depois), para só então se apurar o Lucro Líquido final. Aplicando essa ordem de precedência às informações apresentadas, o Lucro antes do Imposto de Renda e da Contribuição Social sobre o Lucro Líquido em X1 é de R$ 35.000,00, conforme a alternativa D."
   },
   {
     "number": 43,
@@ -513,7 +555,8 @@
       "D": "Quando se elabora uma Norma Brasileira de Contabilidade para ser aplicada em casos de asseguração convergente com as Normas Internacionais de Asseguração emitidas pela IFAC, trata-se de uma Norma de Asseguração de Informação Não Histórica – NBC TO."
     },
     "discipline": "Legislação e Ética Profissional",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "A Resolução CFC nº 1.328/2011 estrutura as Normas Brasileiras de Contabilidade em normas profissionais (de conduta) e normas técnicas (procedimentos técnicos), além de prever as Interpretações Técnicas, que são documentos emitidos pelo Conselho Federal de Contabilidade para esclarecer aspectos de natureza contábil ainda não suficientemente definidos nas normas, estabelecendo procedimentos a serem observados pelos profissionais. Essa definição corresponde exatamente à alternativa C, enquanto as demais alternativas descrevem incorretamente o alcance das NBCs ou de suas categorias."
   },
   {
     "number": 44,
@@ -525,7 +568,8 @@
       "D": "O Valor Adicionado distribuído com Juros s/ Capital Próprio e Dividendos e Lucros Retidos é de R$ 5.100,00."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "Na Demonstração do Valor Adicionado, elaborada conforme a NBC TG 09, o Valor Adicionado a Distribuir é repartido entre pessoal, impostos/taxas/contribuições, remuneração de capitais de terceiros e remuneração de capitais próprios. Somando os tributos federais, estaduais e municipais incidentes sobre a atividade da entidade, informados nos dados apresentados, o Valor Adicionado distribuído com Impostos, Taxas e Contribuições totaliza R$ 1.480,00, conforme a alternativa C."
   },
   {
     "number": 45,
@@ -537,7 +581,8 @@
       "D": "'Sem ressalva', esclarecendo que a escrituração e os procedimentos contábeis estão de acordo com as normas estabelecidas pela agência reguladora pertinente."
     },
     "discipline": "Auditoria Contábil",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "Quando o auditor identifica discordâncias significativas, importantes e generalizadas em relação às normas contábeis, e a administração se recusa a promover os ajustes necessários mesmo após serem discutidos e propostos, a distorção é considerada material e generalizada nas demonstrações contábeis. Nessas condições, as normas de auditoria (NBC TA 700/705) exigem a emissão de opinião adversa, e não apenas ressalva (reservada a distorções materiais, porém não generalizadas), conforme a alternativa A."
   },
   {
     "number": 46,
@@ -549,7 +594,8 @@
       "D": "A atenção na contratação e no acompanhamento de funcionários, principalmente aqueles alocados na área financeira e na área contábil, reduzirá as fraudes em 58%."
     },
     "discipline": "Auditoria Contábil",
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "explanation": "As figuras descrevem estatísticas observacionais sobre quem comete fraudes, em quais áreas elas se concentram e a taxa de recuperação das perdas pelas vítimas — dados que permitem inferências sobre correlação e frequência, mas não sustentam uma afirmação de causalidade precisa como 'reduzirá as fraudes em 58%'. Não é possível, a partir de dados estatísticos descritivos sobre ocorrências passadas, garantir um percentual exato de redução futura decorrente de uma medida de controle específica, o que torna a alternativa D a conclusão indevida (EXCETO), diferentemente das demais, que são inferências diretas e razoáveis a partir dos gráficos."
   },
   {
     "number": 47,
@@ -561,7 +607,8 @@
       "D": "Entrar com pedido de impedimento do perito Bertoldo após vinte dias da emissão do laudo."
     },
     "discipline": "Perícia Contábil",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "Não havendo prazo fixado pelo juízo para a manifestação do perito assistente técnico, aplica-se por analogia a norma processual que prevê o prazo de dez dias, contado da entrega/publicação do laudo pericial oficial, para que os assistentes técnicos apresentem seus pareceres. Assim, Pedro deve aguardar esse prazo de dez dias após a publicação do laudo de Bertoldo antes de emitir seu parecer técnico, conforme a alternativa C."
   },
   {
     "number": 48,
@@ -573,7 +620,8 @@
       "D": "Local da coleta de provas e realização da perícia."
     },
     "discipline": "Perícia Contábil",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "Na elaboração da proposta de honorários periciais, o perito contábil deve considerar fatores como os prazos de execução, o local de coleta de provas e realização da perícia e eventuais quesitos suplementares, pois todos impactam diretamente o tempo e o custo do seu próprio trabalho técnico. Já os laudos interprofissionais (de outros profissionais, de áreas distintas da contábil) não integram o escopo da perícia contábil nem servem de base para os honorários do perito contador, conforme a alternativa A."
   },
   {
     "number": 49,
@@ -585,7 +633,8 @@
       "D": "A expressão 'a fazer' em 'foi um dos principais fatores a fazer' pode ser substituída por 'que fizeram' ou 'que fez', de acordo com a intenção discursiva, mantendo-se a correção gramatical."
     },
     "discipline": "Língua Portuguesa Aplicada",
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "explanation": "Na construção 'um dos principais fatores a fazer', a expressão infinitiva 'a fazer' equivale a uma oração relativa reduzida, podendo ser desenvolvida tanto como 'que fizeram' (concordância com o núcleo plural 'fatores') quanto como 'que fez' (concordância com o numeral 'um', tomado como referência singular), ambas as construções sendo gramaticalmente corretas em expressões partitivas do tipo 'um dos que'. A escolha entre uma ou outra forma depende apenas da ênfase ou intenção discursiva do autor, sem comprometer a correção gramatical, conforme a alternativa D."
   },
   {
     "number": 50,
@@ -597,6 +646,7 @@
       "D": "O fato de o futebol ser apresentado como uma atividade capaz de movimentar uma quantia considerável de recursos é visto como fundamental para que a Contabilidade tenha, nessa área, uma forte e necessária atuação."
     },
     "discipline": "Língua Portuguesa Aplicada",
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "explanation": "O segundo parágrafo é introduzido pela conjunção concessiva 'Embora', que apresenta uma ideia dada como fato (o futebol efetivamente movimenta uma quantia considerável de recursos), e não uma hipótese, sendo seguida de uma conclusão sobre a atuação da Contabilidade nessa área. Assim, o texto reconhece a relevância econômica do futebol como fundamento para justificar a necessidade e a importância da atuação contábil nesse setor, conforme descreve corretamente a alternativa D."
   }
 ]

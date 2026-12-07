@@ -1,0 +1,773 @@
+[
+  {
+    "question": "Os dicionários registram os diversos significados de um vocábulo; os dois textos abaixo definem o termo “contabilidade”, segundo, respectivamente, os dicionários de Antônio Houaiss (AH) e de Aurélio Buarque de Hollanda (ABH). (AH) Contabilidade: ciência teórica e prática que estuda os métodos de cálculo e registro da movimentação financeira de uma firma ou empresa. (ABH) Contabilidade: ciência que estuda e interpreta os registros dos fenômenos que afetam o patrimônio de uma entidade (empresa, instituição pública, pessoa física, instituição não lucrativa etc.). Sobre esses textos, assinale a afirmativa correta.",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "As definições começam sempre por uma palavra de conteúdo geral que, nesses casos, é representada pela palavra “ciência”.",
+      "B": "Os termos “teórica e prática” e “cálculo e registro” são construídos com palavras antônimas, ou seja, de significados opostos.",
+      "C": "Os termos entre parênteses da segunda definição mostram todos os tipos de entidades referidas na definição.",
+      "D": "As duas definições mostram o mesmo objetivo da ciência “contabilidade”."
+    },
+    "discipline": "Língua Portuguesa Aplicada",
+    "correctAnswer": "A",
+    "explanation": "Ambas as definições iniciam-se pela palavra “ciência”, um termo de conteúdo geral (hiperônimo) que depois é especificado por orações restritivas. As demais opções não se sustentam: “teórica e prática” e “cálculo e registro” não são antônimos (B); o “etc.” na segunda definição mostra que os parênteses trazem apenas exemplos, não todos os tipos de entidade (C); e os objetivos descritos diferem, pois a AH enfatiza “métodos de cálculo e registro” e a ABH enfatiza “estudar e interpretar” os fenômenos patrimoniais (D)."
+  },
+  {
+    "question": "As frases listadas nas opções a seguir foram reescritas de forma a eliminar-se o “que”, com substituição do verbo por um substantivo semanticamente correlato. Assinale a frase em que a substituição foi feita de forma adequada.",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "Cabral, que descobriu o Brasil, merece homenagens. / Cabral, o criador do Brasil, merece homenagens.",
+      "B": "Caminha, que escreveu a carta, registrou o fato. / Caminha, o redator da carta, registrou o fato.",
+      "C": "As caravelas, que atravessaram o oceano, resistiram a tempestades. / As caravelas, navegadoras do oceano, resistiram a tempestades.",
+      "D": "A descoberta do Brasil, que ocorreu em 1500, ficou na história. / A descoberta do Brasil, ocorrente em 1500, ficou na história."
+    },
+    "discipline": "Língua Portuguesa Aplicada",
+    "correctAnswer": "B",
+    "explanation": "Em “Caminha, o redator da carta”, o substantivo “redator” é semanticamente correlato ao verbo “escreveu”, preservando corretamente o sentido original. Nas demais opções a substituição distorce ou soa artificial: “criador” (A) sugere invenção, não descoberta; “navegadoras” (C) não é o correlato natural de “atravessar”; e “ocorrente” (D) não é uma forma nominal usual e soa estranha em português."
+  },
+  {
+    "question": "A empresa Gama S.A. avalia um projeto com investimento inicial de R$ 300.000,00, a ser realizado na data zero. Estimam-se entradas de caixa ao final de cada ano, conforme segue: • 1º ano: R$ 121.000,00; • 2º ano: R$ 121.000,00; • 3º ano em diante: R$ 146.410,00 por ano. Chama-se payback descontado ao tempo necessário para que a soma dos fluxos de caixa descontados iguale o investimento inicial. Considerando-se uma taxa de desconto de 10% ao ano, o payback do projeto está entre",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "1 ano e 2 anos.",
+      "B": "2 anos e 3 anos.",
+      "C": "3 anos e 4 anos.",
+      "D": "4 anos e 5 anos."
+    },
+    "discipline": "Matemática Financeira",
+    "correctAnswer": "B",
+    "explanation": "Descontando os fluxos a 10% a.a.: ano 1 = 121.000/1,1 = 110.000; ano 2 = 121.000/1,21 = 100.000; ano 3 = 146.410/1,331 = 110.000. Acumulado: após o ano 1, 110.000; após o ano 2, 210.000; após o ano 3, 320.000, que já ultrapassa o investimento de 300.000. Logo, o payback descontado ocorre entre o 2º e o 3º ano."
+  },
+  {
+    "question": "A empresa VGF S.A. tomou um empréstimo bancário de R$ 14.560,00 para financiar a compra de equipamentos. O contrato de empréstimo estabelece que o valor tomado deve ser liquidado por meio de uma série postecipada de 3 pagamentos mensais, iguais e sucessivos. O regime de capitalização adotado é o de juros compostos, à taxa de 20% ao mês. Considerando essas informações, é correto afirmar que o valor das prestações mensais será de",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "R$ 4.853,33.",
+      "B": "R$ 6.400,00.",
+      "C": "R$ 6.912,00.",
+      "D": "R$ 7.280,00."
+    },
+    "discipline": "Matemática Financeira",
+    "correctAnswer": "C",
+    "explanation": "Usando a fórmula do valor presente de uma série uniforme postecipada, PV = PMT × [1-(1+i)^-n]/i, com PV = 14.560, i = 20% a.m. e n = 3: [1-(1,2)^-3]/0,2 = (1-0,5787)/0,2 = 2,1065. Assim, PMT = 14.560 / 2,1065 ≈ R$ 6.912,00."
+  },
+  {
+    "question": "Para o contador que atua no setor público ou na fiscalização de contratos administrativos, o conhecimento da Lei nº 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos), é fundamental para a avaliação da legalidade e conformidade dos gastos públicos. O Art. 5º dessa Lei elenca diversos princípios que devem guiar a atuação das Administrações Públicas diretas, autárquicas e fundacionais da União, dos Estados, do Distrito Federal e dos Municípios. Com base no texto legal, avalie os seguintes princípios: I. Impessoalidade; II. Transparência; III. Racionalidade econômica; IV. Probidade administrativa. Estão expressamente listados no Art. 5º da Lei os princípios",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "I e IV, apenas.",
+      "B": "II e III, apenas.",
+      "C": "I, II e IV, apenas.",
+      "D": "I, II, III e IV."
+    },
+    "discipline": "Direito Administrativo",
+    "correctAnswer": "C",
+    "explanation": "O Art. 5º da Lei nº 14.133/2021 lista expressamente, entre outros, os princípios da impessoalidade, da transparência e da probidade administrativa. O termo “racionalidade econômica” não consta do rol do artigo (a lei fala em “economicidade”), o que exclui a assertiva III e confirma que apenas I, II e IV estão corretas."
+  },
+  {
+    "question": "Um estudante de contabilidade, ao iniciar seus estudos em Direito Tributário, depara-se com o conceito fundamental de tributo. Para uma compreensão precisa, ele busca a definição legal contida no Código Tributário Nacional (Lei nº 5.172/1966). De acordo com esse diploma legal, assinale a opção que define corretamente o tributo.",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "Tributo é toda prestação pecuniária voluntária, em moeda ou cujo valor nela se possa exprimir, que não constitua sanção de ato ilícito, instituída por meio de medida provisória e cobrada mediante atividade administrativa com alguma discricionariedade.",
+      "B": "Tributo é toda sanção de ato ilícito, cobrada compulsoriamente em bens ou serviços, instituída em lei e aplicada com base em decisões discricionárias da administração pública.",
+      "C": "Tributo é toda prestação pecuniária compulsória, em bens ou cujo valor nela se possa exprimir, que não constitua sanção de ato ilícito, instituída por qualquer ato normativo e cobrada mediante atividade administrativa parcialmente vinculada.",
+      "D": "Tributo é toda prestação pecuniária compulsória, em moeda ou cujo valor nela se possa exprimir, que não constitua sanção de ato ilícito, instituída em lei e cobrada mediante atividade administrativa plenamente vinculada."
+    },
+    "discipline": "Direito Tributário",
+    "correctAnswer": "D",
+    "explanation": "O art. 3º do Código Tributário Nacional define tributo exatamente nos termos da alternativa D: prestação pecuniária compulsória, em moeda ou cujo valor nela se possa exprimir, que não constitua sanção de ato ilícito, instituída em lei e cobrada mediante atividade administrativa plenamente vinculada. As demais opções alteram elementos essenciais da definição, como “voluntária”, “sanção de ato ilícito”, “medida provisória” ou “discricionariedade”, que contrariam o texto legal."
+  },
+  {
+    "question": "De acordo com a Lei Complementar nº 123, de 14 de dezembro de 2006, que institui o Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte, os limites de receita bruta anual para fins de enquadramento são informações essenciais para a atuação do contador. Considerando o que a lei estabelece sobre a definição de Microempresa (ME) e Empresa de Pequeno Porte (EPP), assinale a afirmativa correta.",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "Uma Microempresa (ME) aufere, em cada ano-calendário, receita bruta igual ou inferior a R$ 120.000,00, e uma Empresa de Pequeno Porte (EPP) aufere receita bruta superior a R$ 120.000,00 e igual ou inferior a R$ 1.200.000,00.",
+      "B": "Uma Microempresa (ME) aufere, em cada ano-calendário, receita bruta igual ou inferior a R$ 360.000,00, e uma Empresa de Pequeno Porte (EPP) aufere receita bruta superior a R$ 360.000,00 e igual ou inferior a R$ 4.800.000,00.",
+      "C": "Uma Microempresa (ME) aufere, em cada ano-calendário, receita bruta igual ou inferior a R$ 81.000,00, e uma Empresa de Pequeno Porte (EPP) aufere receita bruta superior a R$ 81.000,00 e igual ou inferior a R$ 4.800.000,00.",
+      "D": "Os limites de receita bruta para ME e EPP são fixados anualmente por decreto do Comitê Gestor do Simples Nacional."
+    },
+    "discipline": "Legislação Empresarial e Tributária",
+    "correctAnswer": "B",
+    "explanation": "A Lei Complementar nº 123/2006, com as alterações da LC nº 155/2016, define Microempresa como a que aufere receita bruta anual igual ou inferior a R$ 360.000,00, e Empresa de Pequeno Porte como a que aufere receita bruta superior a esse valor e igual ou inferior a R$ 4.800.000,00. Os demais valores apresentados nas outras opções não correspondem aos limites legais vigentes."
+  },
+  {
+    "question": "Um escritório contábil quer expandir sua clientela com campanha de marketing, mas tem dúvidas sobre publicidade e preços conforme o Código de Ética. Com base na NBC PG 01 – CÓDIGO DE ÉTICA PROFISSIONAL DO CONTADOR, uma prática de divulgação e precificação eticamente correta é",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "prometer redução garantida de tributos sem embasamento técnico.",
+      "B": "comparar preços e criticar concorrentes.",
+      "C": "divulgar clientes e faturamento sem autorização.",
+      "D": "expor conhecimento técnico com artigos e estudos de caso."
+    },
+    "discipline": "Ética Profissional",
+    "correctAnswer": "D",
+    "explanation": "O Código de Ética (NBC PG 01) veda a promessa de resultados sem embasamento técnico, a comparação/crítica a concorrentes e a divulgação de informações de clientes sem autorização. Já a divulgação de conhecimento técnico por meio de artigos e estudos de caso é uma forma legítima de marketing profissional, pois valoriza a capacitação técnica sem ferir a dignidade da profissão nem captar clientela de forma antiética."
+  },
+  {
+    "question": "Durante uma reunião com a diretoria de uma empresa cliente, o contador responsável apresentou os impactos financeiros de um novo contrato. Embora os dados estivessem tecnicamente corretos, os gestores demonstraram dúvidas e certa dificuldade em compreender a apresentação. Nesse cenário, a habilidade profissional que contribuiria para que o contador fosse mais eficaz, de acordo com a NBC PG 100 (R1) - CUMPRIMENTO DO CÓDIGO, DOS PRINCÍPIOS FUNDAMENTAIS E DA ESTRUTURA CONCEITUAL, seria",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "realizar escuta ativa.",
+      "B": "demonstrar clareza na exposição de dados.",
+      "C": "revisar a legislação aplicável.",
+      "D": "ignorar as dúvidas do cliente."
+    },
+    "discipline": "Ética Profissional",
+    "correctAnswer": "B",
+    "explanation": "O caso demonstra que, apesar de tecnicamente corretos, os dados não foram bem compreendidos pela diretoria, indicando falha na comunicação, não na competência técnica. A NBC PG 100 (R1) destaca a habilidade de comunicação, e especificamente a clareza na exposição das informações, como fundamental para que o trabalho técnico seja efetivamente compreendido e utilizado pelos gestores."
+  },
+  {
+    "question": "De acordo com a NBC TG ESTRUTURA CONCEITUAL - ESTRUTURA CONCEITUAL PARA RELATÓRIO FINANCEIRO, as características qualitativas fundamentais são relevância e representação fidedigna, sendo que, para ser representação fidedigna, a representação deve ser completa, neutra e isenta de erros. Uma informação neutra pode",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "ser parcial.",
+      "B": "ser prudente.",
+      "C": "possuir inclinações.",
+      "D": "ser tendenciosa na seleção de informações financeiras."
+    },
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "B",
+    "explanation": "Segundo a Estrutura Conceitual, a neutralidade na representação é apoiada pelo exercício da prudência (conservadorismo), que consiste no exercício de cautela ao fazer julgamentos em condições de incerteza, sem, contudo, ser tendenciosa. Assim, uma informação neutra pode (e deve) ser prudente, ao contrário de ser parcial, tendenciosa ou possuir inclinações, que são características incompatíveis com a neutralidade."
+  },
+  {
+    "question": "De acordo com a NBC TG ESTRUTURA CONCEITUAL - ESTRUTURA CONCEITUAL PARA RELATÓRIO FINANCEIRO, para ajudar os usuários das demonstrações contábeis a identificar e avaliar mudanças e tendências, as demonstrações contábeis",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "são elaboradas com base na forma jurídica, em detrimento da essência das transações.",
+      "B": "restringem a utilização de estimativas a casos em que poderá haver perdas financeiras do usuário.",
+      "C": "incluem, apenas, informações que podem ser compreendidas, também, por usuários com pouco conhecimento das atividades comerciais e econômicas, sem auxílio de consultores.",
+      "D": "fornecem informações comparativas de, pelo menos, um período de relatório anterior."
+    },
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "D",
+    "explanation": "As demonstrações contábeis devem fornecer informações comparativas de, pelo menos, um período anterior, justamente para permitir que os usuários identifiquem tendências e mudanças ao longo do tempo. As demais opções contrariam a Estrutura Conceitual, que privilegia a essência sobre a forma, permite o uso amplo de estimativas e não restringe as informações apenas ao entendimento de usuários leigos."
+  },
+  {
+    "question": "Uma sociedade empresária presta serviços de perícia a terceiros. Em junho de 2024, aconteceram os seguintes fatos: • Compra de material de escritório para pagamento em 60 dias: R$ 5.000,00; • Recebimento antecipado pelos serviços que serão prestados no segundo semestre: R$ 10.000,00; • Reconhecimento do salário de seus empregados, para pagamento em 5 de julho: R$ 12.000,00. Em junho de 2024, o passivo da sociedade empresária aumentou em",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "R$ 15.000,00.",
+      "B": "R$ 17.000,00.",
+      "C": "R$ 22.000,00.",
+      "D": "R$ 27.000,00."
+    },
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "D",
+    "explanation": "A compra de material a prazo gera um passivo (fornecedores) de R$ 5.000,00; o recebimento antecipado de serviços gera um passivo de receita diferida de R$ 10.000,00; e o reconhecimento do salário a pagar em julho gera um passivo de R$ 12.000,00. Somando-se os três valores (5.000 + 10.000 + 12.000), o passivo da sociedade aumentou R$ 27.000,00 em junho de 2024."
+  },
+  {
+    "question": "De acordo com a NBC TG ESTRUTURA CONCEITUAL - ESTRUTURA CONCEITUAL PARA RELATÓRIO FINANCEIRO, com relação às implicações das características qualitativas para a escolha da base de mensuração, avalie as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa. ( ) Utilizar consistentemente as mesmas bases de mensuração para os mesmos itens, seja de período a período, na entidade que reporta ou em um único período para diferentes entidades, prejudica a comparabilidade das demonstrações. ( ) A mudança na base de mensuração pode tornar as demonstrações contábeis menos compreensíveis. Contudo, a mudança pode ser justificada se outros fatores compensarem a redução na compreensibilidade, por exemplo, se a mudança resulta em informações mais relevantes. ( ) A verificação é melhorada utilizando-se bases de mensuração que resultam em avaliações que podem ser independentemente corroboradas diretamente, por exemplo, observando os preços, ou indiretamente, por exemplo, verificando dados de entrada de modelo. As afirmativas são, respectivamente,",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "V – V – V.",
+      "B": "V – V – F.",
+      "C": "V – F – V.",
+      "D": "F – V – V."
+    },
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "D",
+    "explanation": "A Estrutura Conceitual esclarece que usar consistentemente as mesmas bases de mensuração melhora, e não prejudica, a comparabilidade (1ª afirmativa falsa). Já a mudança de base pode reduzir a compreensibilidade, mas se justifica quando gera informação mais relevante (2ª afirmativa verdadeira), e a verificabilidade é reforçada quando as bases permitem corroboração direta ou indireta das avaliações (3ª afirmativa verdadeira). Logo, a sequência é F – V – V."
+  },
+  {
+    "question": "A NBC TG 28 (R4) - PROPRIEDADES PARA INVESTIMENTO trata de definição, classificação e mensuração de propriedades para investimento. Sobre esse item, analise as seguintes afirmativas: I. Propriedade para Investimento é classificada dentro do subgrupo investimento no ativo circulante. II. Propriedade para investimento é um terreno, edifício ou veículo mantido pela entidade para auferir aluguel ou valorização do capital. III. Propriedade para investimento no momento da aquisição deve ser mensurada pelo seu custo. Está correto o que se afirma em",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "II e III, apenas.",
+      "B": "III, apenas.",
+      "C": "I, II e III.",
+      "D": "II, apenas."
+    },
+    "discipline": "Contabilidade Societária",
+    "correctAnswer": "B",
+    "explanation": "Propriedade para investimento é classificada no subgrupo de investimentos do ativo não circulante, e não no ativo circulante (I falsa); compreende terreno ou edifício mantido para auferir aluguel ou valorização de capital, mas não veículos (II falsa); e deve ser mensurada inicialmente pelo custo (III verdadeira). Assim, apenas a afirmativa III está correta."
+  },
+  {
+    "question": "Um ativo individual ou um grupo de ativos mantido para venda são ativos a ser alienados, por venda ou de outra forma, em conjunto como um grupo de ativos em uma só transação, e passivos diretamente associados a esses ativos que serão transferidos na transação. De acordo com a NBC TG 31 (R4) - ATIVO NÃO CIRCULANTE MANTIDO PARA VENDA E OPERAÇÃO DESCONTINUADA, a depreciação do ativo ou grupo de ativos mantidos para venda deve",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "ser parcial, pois o ativo ou grupo de ativos ainda está operando.",
+      "B": "ser mantida até a venda ser concretizada.",
+      "C": "ser interrompida quando o ativo ou grupo de ativos for reclassificado como mantido para venda.",
+      "D": "continuar como estava antes da reclassificação."
+    },
+    "discipline": "Contabilidade Societária",
+    "correctAnswer": "C",
+    "explanation": "Pela NBC TG 31 (R4), a partir do momento em que o ativo (ou grupo de ativos) é classificado como mantido para venda, ele deixa de ser depreciado, pois seu valor contábil passa a ser recuperado essencialmente por meio da venda, e não do uso contínuo. Por isso, a depreciação deve ser interrompida na data da reclassificação, e não mantida ou parcialmente aplicada."
+  },
+  {
+    "question": "De acordo com a NBC TG 01 (R4) - REDUÇÃO AO VALOR RECUPERÁVEL DE ATIVOS, o valor em uso é o valor presente de fluxos de caixa futuros esperados que devem advir de um ativo ou de unidade geradora de caixa. Avalie se os seguintes elementos devem ser refletidos no cálculo do valor em uso do ativo: I. O valor pago na aquisição do ativo. II. As expectativas acerca de possíveis variações no montante ou no período de ocorrência desses fluxos de caixa futuros. III. As estimativas dos fluxos de caixa futuros que a entidade espera obter com esse ativo. IV. O valor do dinheiro no tempo, representado pela atual taxa de juros livre de risco. Estão corretos os elementos",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "I, II e III, apenas.",
+      "B": "I e II, apenas.",
+      "C": "III e IV, apenas.",
+      "D": "II, III e IV, apenas."
+    },
+    "discipline": "Contabilidade Societária",
+    "correctAnswer": "D",
+    "explanation": "O valor em uso corresponde ao valor presente das estimativas de fluxos de caixa futuros esperados do ativo (III), considerando expectativas de variações em montante ou período (II) e descontados pela taxa de juros livre de risco que representa o valor do dinheiro no tempo (IV). O valor pago na aquisição do ativo (I) é um custo histórico e não integra o cálculo do valor em uso, o que torna corretos apenas os elementos II, III e IV."
+  },
+  {
+    "question": "O ágio por expectativa de rentabilidade futura (goodwill) reconhecido em uma combinação de negócios é um ativo que representa benefícios econômicos futuros advindos de outros ativos adquiridos na combinação de negócios que não são identificados individualmente e não são reconhecidos separadamente. De acordo com a NBC TG 04 (R4) - ATIVO INTANGÍVEL e com a NBC TG 15 (R4) - COMBINAÇÃO DE NEGÓCIOS, a empresa adquirente deve reconhecer, na data da aquisição, separadamente do ágio derivado da expectativa de rentabilidade futura (goodwill) apurado em uma combinação de negócios, um ativo intangível da adquirida, independentemente de o ativo ter sido reconhecido pela adquirida antes da aquisição da empresa. A perda por desvalorização reconhecida para o ágio por expectativa de rentabilidade futura (goodwill) não deve ser revertida em período subsequente, pois",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "não pode ser amortizada.",
+      "B": "no plano de contas não há rubrica apropriada.",
+      "C": "gera fluxos de caixa, independentemente de outros ativos ou grupos de ativos.",
+      "D": "é equivalente ao goodwill gerado internamente."
+    },
+    "discipline": "Contabilidade Societária",
+    "correctAnswer": "D",
+    "explanation": "A NBC TG 01 veda a reversão da perda por desvalorização do goodwill porque qualquer aumento posterior em seu valor recuperável tende a refletir goodwill gerado internamente (e não amortizável nem sujeito a reconhecimento contábil), e não uma efetiva reversão da perda registrada sobre o goodwill adquirido. Reconhecer essa reversão equivaleria, na prática, a registrar goodwill gerado internamente, o que é proibido pela NBC TG 04."
+  },
+  {
+    "question": "A Demonstração do Valor Adicionado (DVA) busca evidenciar o valor e a distribuição da riqueza econômica gerada pelas atividades da sociedade empresária, incluindo também o valor adicionado recebido em transferência. A riqueza gerada é evidenciada na distribuição entre o capital (Remuneração de capital próprio e de terceiros), trabalho (Pessoal) e governo (Impostos, taxas e contribuições). Relacione cada item a seguir ao respectivo componente da distribuição da riqueza, conforme disposto na NBC TG 09 (R1) - DEMONSTRAÇÃO DO VALOR ADICIONADO. ( ) Fundo de Garantia por Tempo de Serviços (FGTS) ( ) Aluguéis pagos ( ) Dividendos distribuídos ( ) Contribuição Social sobre o Lucro Líquido (CSLL) 1. Pessoal 2. Impostos, taxas e contribuições 3. Remuneração de capital de terceiros 4. Remuneração de capital próprio A relação correta, na ordem apresentada, é",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "1 – 2 – 3 – 4.",
+      "B": "2 – 3 – 4 – 1.",
+      "C": "2 – 4 – 3 – 1.",
+      "D": "1 – 3 – 4 – 2."
+    },
+    "discipline": "Demonstrações Contábeis",
+    "correctAnswer": "D",
+    "explanation": "Na DVA, o FGTS integra a remuneração do trabalho (Pessoal); os aluguéis pagos remuneram capital de terceiros; os dividendos distribuídos remuneram capital próprio; e a CSLL é um tributo, classificado em impostos, taxas e contribuições. Essa sequência corresponde exatamente a 1 – 3 – 4 – 2."
+  },
+  {
+    "question": "A empresa Delta S.A. adquiriu uma máquina por R$ 350.000,00 em 01/01/2020. No momento da aquisição, a administração de Delta S.A. estimou a vida útil desse ativo em 10 anos e um valor residual de R$ 50.000,00. A máquina estava disponível para uso em 01/01/2020 e a empresa adotou o método de depreciação linear. Em 31/12/2023, a empresa procedeu a uma revisão das suas estimativas, conforme previsto no NBC TG 27 (R4) - ATIVO IMOBILIZADO, e constatou as seguintes informações: • Vida útil remanescente: 9 anos; • Valor Residual: R$ 50.000,00. Com base exclusivamente nas informações apresentadas, o valor da depreciação anual dessa máquina a partir de 01/01/2024 será de",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "R$ 35.000,00.",
+      "B": "R$ 30.000,00.",
+      "C": "R$ 20.000,00.",
+      "D": "R$ 15.000,00."
+    },
+    "discipline": "Contabilidade Societária",
+    "correctAnswer": "C",
+    "explanation": "Depreciação original: (350.000 - 50.000)/10 = 30.000/ano; após 4 anos (2020 a 2023), o valor contábil em 31/12/2023 é 350.000 - 4×30.000 = 230.000. Com a revisão de estimativas (NBC TG 27), a nova depreciação anual passa a ser (230.000 - 50.000)/9 = 180.000/9 = R$ 20.000,00 a partir de 2024."
+  },
+  {
+    "question": "A NBC TG ESTRUTURA CONCEITUAL estabelece os conceitos dos elementos das demonstrações contábeis. Com base nessa norma, avalie as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa. ( ) Ativo é um recurso econômico presente de propriedade da entidade como resultado de eventos passados. ( ) Passivo é uma obrigação futura da entidade de transferir um recurso econômico como resultado de eventos passados. ( ) Receitas são aumentos nos ativos, ou reduções nos passivos, que resultam em aumento no patrimônio líquido, exceto aqueles referentes a contribuições de detentores de direitos sobre o patrimônio. ( ) Despesas são reduções nos ativos, ou aumentos nos passivos, que resultam em reduções no patrimônio líquido, exceto aqueles referentes a distribuições aos detentores de direitos sobre o patrimônio. As afirmativas são, respectivamente,",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "F – F – V – V.",
+      "B": "F – V – F – V.",
+      "C": "V – F – V – F.",
+      "D": "V – V – F – F."
+    },
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "A",
+    "explanation": "Pela Estrutura Conceitual, ativo é um recurso controlado (não “de propriedade”) pela entidade (1ª falsa) e passivo é uma obrigação presente (não “futura”) de transferir recurso econômico (2ª falsa), ambos decorrentes de eventos passados. Já as definições de receitas e despesas apresentadas estão corretas, correspondendo a aumentos/reduções de ativos ou passivos que afetam o patrimônio líquido, excluindo transações com detentores de direitos patrimoniais (3ª e 4ª verdadeiras). Logo, a sequência é F – F – V – V."
+  },
+  {
+    "question": "A empresa Alfa S.A. adquiriu, por R$ 1.300.000,00, no dia 01/01/2025, 80% do capital da empresa Beta S.A., adquirindo nessa data o seu controle. Na data da aquisição: 1. o valor contábil do patrimônio líquido da empresa Beta S.A. era de R$ 1.000.000,00; 2. o valor líquido dos ativos identificáveis e dos passivos da empresa Beta S.A. correspondentes a 100% de seu capital social, mensurados a valor justo, era de R$ 1.500.000,00. Com base exclusivamente nos dados apresentados e na NBC TG 15 (R4) – COMBINAÇÃO DE NEGÓCIOS, avalie as afirmativas abaixo, com relação à contabilização ocorrida na empresa Alfa S.A.: I. Foi registrado um goodwill no valor de R$ 100.000,00. II. Foi registrada uma compra vantajosa no valor de R$ 200.000,00. III. Foi registrado um ágio ou mais-valia dos ativos no valor de R$ 400.000,00. IV. Foi registrado um ágio ou mais-valia dos ativos no valor de R$ 500.000,00. Estão corretas as afirmativas",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "I e III, apenas.",
+      "B": "I e IV, apenas.",
+      "C": "II e III, apenas.",
+      "D": "II e IV, apenas."
+    },
+    "discipline": "Contabilidade Societária",
+    "correctAnswer": "A",
+    "explanation": "O valor justo de 100% dos ativos líquidos de Beta é R$ 1.500.000,00; 80% desse valor equivale a R$ 1.200.000,00. Como Alfa pagou R$ 1.300.000,00, o goodwill é de R$ 100.000,00 (1.300.000 - 1.200.000), confirmando a afirmativa I e afastando a compra vantajosa (II). A mais-valia dos ativos líquidos corresponde à diferença entre o valor justo (1.200.000) e o valor contábil (80% × 1.000.000 = 800.000) da parcela adquirida, ou seja, R$ 400.000,00, confirmando a afirmativa III."
+  },
+  {
+    "question": "Influência significativa é o poder de participar das decisões sobre políticas financeiras e operacionais de uma investida, mas sem que haja o controle individual ou o conjunto dessas políticas. A NBC TG 18 (R4) - INVESTIMENTO EM COLIGADA determina que a existência de influência significativa por investidor geralmente é evidenciada por uma ou mais das seguintes formas, à exceção de uma. Assinale-a.",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "Indicação de funcionários para a investida.",
+      "B": "Operações materiais entre o investidor e a investida.",
+      "C": "Intercâmbio de diretores ou gerentes.",
+      "D": "Fornecimento de informação técnica essencial."
+    },
+    "discipline": "Contabilidade Societária",
+    "correctAnswer": "A",
+    "explanation": "A NBC TG 18 lista como evidências de influência significativa a participação em órgãos de administração, transações materiais entre investidor e investida, intercâmbio de diretores/gerentes e fornecimento de informação técnica essencial. A simples indicação de funcionários comuns para a investida não é um dos critérios previstos na norma (que exige representação em cargos de administração, e não indicação de empregados), sendo, portanto, a exceção correta."
+  },
+  {
+    "question": "A empresa ABCDE possui os seguintes registros referentes às movimentações em determinado período: • Compras: ................................................................................................................................................................. R$ 5.000,00. • Estoque inicial: ........................................................................................................................................................ R$ 3.000,00. • Estoque final: .......................................................................................................................................................... R$ 2.000,00. • Vendas: ................................................................................................................................................................. R$ 30.000,00. • Despesas gerais: ..................................................................................................................................................... R$ 1.000,00. • Devolução de compras: ............................................................................................................................................. R$ 500,00. Com base nesses registros, é possível afirmar que a empresa obteve o Custo das Mercadorias Vendidas (CMV) de",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "R$ 6.000,00.",
+      "B": "R$ 7.500,00.",
+      "C": "R$ 8.000,00.",
+      "D": "R$ 5.500,00."
+    },
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "D",
+    "explanation": "Compras líquidas = Compras - Devolução = 5.000 - 500 = 4.500. CMV = Estoque inicial + Compras líquidas - Estoque final = 3.000 + 4.500 - 2.000 = R$ 5.500,00."
+  },
+  {
+    "question": "A empresa S.A. possuía, em 31/12/2024, obrigações presentes como resultados de eventos passados cuja saída de recursos envolvendo benefícios futuros na liquidação esteve sujeita à análise, com a classificação disposta na tabela a seguir:",
+    "table": {
+      "headers": [
+        "Tipo de Obrigação",
+        "Valor da mensuração por estimativa confiável",
+        "Probabilidade de ocorrência de saída de recurso"
+      ],
+      "rows": [
+        [
+          "Garantia de venda",
+          "R$ 5.000,00",
+          "Provável"
+        ],
+        [
+          "Terreno contaminado e obrigação não formalizada",
+          "R$ 15.000,00",
+          "Provável"
+        ],
+        [
+          "Processo Trabalhista I",
+          "R$ 10.000,00",
+          "Remota"
+        ],
+        [
+          "Processo Trabalhista II",
+          "R$ 20.000,00",
+          "Possível"
+        ],
+        [
+          "Processo Fiscal",
+          "Há impossibilidade de estimar confiavelmente no momento.",
+          "Possível"
+        ]
+      ]
+    },
+    "afterTableText": "Com base nos dados, seguindo a NBC TG 25 (R2) - PROVISÕES, PASSIVOS CONTINGENTES E ATIVOS CONTINGENTES, o montante a ser reconhecido como provisões no Balanço Patrimonial da empresa deve ser de",
+    "options": {
+      "A": "R$ 20.000,00.",
+      "B": "R$ 40.000,00.",
+      "C": "R$ 30.000,00.",
+      "D": "R$ 50.000,00."
+    },
+    "discipline": "Contabilidade Societária",
+    "correctAnswer": "A",
+    "explanation": "Segundo a NBC TG 25, reconhece-se provisão quando há obrigação presente, saída de recursos provável e valor mensurável com confiabilidade: isso ocorre com a garantia de venda (R$ 5.000,00) e com o terreno contaminado, cuja obrigação, embora não formalizada, é construtiva, provável e estimável (R$ 15.000,00). O processo trabalhista I é remoto (não gera provisão nem divulgação), o processo trabalhista II e o processo fiscal são apenas possíveis (tratados como passivos contingentes, apenas divulgados em nota, sem provisão), o que resulta em provisão total de R$ 20.000,00."
+  },
+  {
+    "question": "A empresa Serviços S.A. encerrou seu exercício em 31/12/2024, deixando de efetuar o lançamento referente à receita de serviços prestados a um cliente em dezembro e ainda não recebidos, deixando de obedecer, assim, ao regime de competência. Como consequência do erro cometido pela ausência desse registro,",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "o saldo da conta clientes ficou superavaliado.",
+      "B": "o saldo do disponível ficou subavaliado.",
+      "C": "a receita do exercício ficou superavaliada.",
+      "D": "o lucro do exercício ficou subavaliado."
+    },
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "D",
+    "explanation": "Ao deixar de registrar a receita de serviços já prestados (regime de competência), a empresa deixou de reconhecer tanto o ativo (clientes, que ficou subavaliado, não superavaliado) quanto a receita correspondente (que ficou subavaliada, não superavaliada). Como a receita do período ficou menor do que deveria, o lucro do exercício também ficou subavaliado."
+  },
+  {
+    "question": "A Cia. Gold vende pulseiras. Em 31/12/2024, não havia estoque inicial de pulseiras. No primeiro trimestre de 2025 aconteceram os seguintes fatos: • 05/01: compra de 20 pulseiras por R$ 10.000,00; • 25/01: venda de 10 pulseiras por R$ 1.200,00 cada; • 05/02: compra de 12 pulseiras por R$ 7.200,00; • 20/02: venda de 11 pulseiras por R$ 1.200,00 cada; • 10/03: compra de 8 pulseiras por R$ 5.200,00; • 27/03: venda de 5 pulseiras por R$ 1.400,00 cada. Assinale a opção que indica o valor aproximado do estoque final de pulseiras da Cia. Gold em 31/03/2025, considerando que a empresa utiliza o método do Custo Médio Ponderado Móvel em base diária.",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "R$ 7.840,00.",
+      "B": "R$ 8.326,00.",
+      "C": "R$ 9.100,00.",
+      "D": "R$ 10.905,00."
+    },
+    "discipline": "Contabilidade de Custos e Estoques",
+    "correctAnswer": "B",
+    "explanation": "Pelo custo médio ponderado móvel: em 05/01 o custo unitário é 500 (10.000/20); após a venda de 25/01 restam 10 un. a 500. Em 05/02 entram 12 un. a 600 (7.200/12), formando 22 un. por 12.200 (médio 554,55); a venda de 20/02 não altera o custo médio, restando 11 un. por 6.100. Em 10/03 entram 8 un. a 650 (5.200/8), formando 19 un. por 11.300 (médio 594,74); após a venda de 27/03 de 5 unidades, restam 14 un. por aproximadamente 11.300 - 5×594,74 ≈ R$ 8.326,00."
+  },
+  {
+    "question": "Uma loja de cosméticos começou a funcionar em 01/07/2024. No segundo semestre de 2024, aconteceram os seguintes fatos: • Integralização de capital social em dinheiro: R$ 300.000,00. • Compra à vista de móveis e utensílios para a loja: R$ 40.000,00. • Compra à vista de estoque para revenda: R$ 80.000,00. • Pagamento do aluguel do semestre: R$ 30.000,00. • Pagamento antecipado do aluguel do primeiro trimestre de 2025: R$ 18.000,00. • Venda de todo o estoque por R$ 400.000,00, sendo que metade do valor já foi recebido e o restante deverá ser recebido no primeiro semestre de 2025. A loja estima inadimplência de 5%. • Reconhecimento e pagamento de despesas diversas: R$ 12.000,00. • Reconhecimento da despesa de depreciação: R$ 4.000,00. O fluxo de caixa gerado pela atividade operacional em 2024, de acordo com as diretrizes da NBC TG 03 (R3) – DEMONSTRAÇÃO DOS FLUXOS DE CAIXA foi de",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "R$ 20.000,00.",
+      "B": "R$ 50.000,00.",
+      "C": "R$ 60.000,00.",
+      "D": "R$ 360.000,00."
+    },
+    "discipline": "Demonstrações Contábeis",
+    "correctAnswer": "C",
+    "explanation": "Considerando apenas os efeitos de caixa: entrada de R$ 200.000,00 (metade recebida da venda do estoque) e saídas de R$ 80.000,00 (compra de estoque), R$ 30.000,00 (aluguel do semestre), R$ 18.000,00 (aluguel antecipado) e R$ 12.000,00 (despesas diversas pagas), totalizando R$ 140.000,00 de saídas operacionais. O fluxo de caixa operacional é 200.000 - 140.000 = R$ 60.000,00 (a integralização de capital e a compra de móveis são atividades de financiamento e investimento, e a depreciação não afeta caixa)."
+  },
+  {
+    "question": "Em 01/12/2024, uma sociedade empresária apresentava, em seu Balanço Patrimonial, como ativo imobilizado, um terreno, cujo valor contábil era de R$ 80.000,00. Em 31/12/2024, a sociedade empresária realizou um teste de recuperabilidade em seus ativos imobilizados. Foi constatado que o valor em uso do terreno era de R$ 75.000,00. Para que não haja reconhecimento de perda de recuperabilidade do terreno, o valor justo líquido de despesa de venda deve ser",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "menor do que R$ 75.000,00.",
+      "B": "maior do que R$ 79.999,99.",
+      "C": "entre R$ 72.000,00 e R$ 74.999,99.",
+      "D": "entre R$ 75.000,00 e R$ 79.999,99."
+    },
+    "discipline": "Contabilidade Societária",
+    "correctAnswer": "B",
+    "explanation": "Para que não haja perda por desvalorização, o valor recuperável (o maior entre o valor em uso e o valor justo líquido de despesas de venda) deve ser igual ou superior ao valor contábil de R$ 80.000,00. Como o valor em uso é de apenas R$ 75.000,00, é necessário que o valor justo líquido de despesas de venda seja de, no mínimo, R$ 80.000,00, ou seja, maior do que R$ 79.999,99."
+  },
+  {
+    "question": "Em junho de 2025, uma companhia aérea reconheceu as seguintes receitas: • com a marcação de assentos: R$ 150.000,00; • com equivalência patrimonial: R$ 200.000,00; • com a venda de passagens: R$ 900.000,00. Nesse mês, a companhia aérea reconheceu como Receita, na primeira linha da Demonstração do Resultado do Exercício, o seguinte montante:",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "R$ 900.000,00.",
+      "B": "R$ 1.050.000,00.",
+      "C": "R$ 1.100.000,00.",
+      "D": "R$ 1.250.000,00."
+    },
+    "discipline": "Demonstrações Contábeis",
+    "correctAnswer": "B",
+    "explanation": "A receita de vendas de passagens (R$ 900.000,00) e a receita com marcação de assentos (R$ 150.000,00) compõem a linha de Receita da DRE, totalizando R$ 1.050.000,00. Já o resultado de equivalência patrimonial (R$ 200.000,00) não é receita operacional de vendas, sendo reconhecido em linha própria mais adiante na demonstração, e por isso não integra a primeira linha de Receita."
+  },
+  {
+    "question": "Em 01/01/2025, uma livraria tinha em estoque 20 livros “Estatística Simples”. Cada livro tinha sido adquirido por R$ 80,00 e era vendido por R$ 140,00. No primeiro trimestre desse ano, a movimentação do livro foi a seguinte: • 28/01: venda de 10 livros por R$ 140,00. • 05/02: compra de 15 livros por R$ 90,00. • 25/02: venda de 18 livros por R$ 150,00. • 05/03: compra de 20 livros por R$ 95,00. • 28/03: venda de 25 livros por R$ 150,00. O custo das mercadorias vendidas no primeiro trimestre de 2025, considerando que a livraria utiliza o método PEPS para avaliação de estoque, foi de",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "R$ 3.860,00.",
+      "B": "R$ 4.220,00.",
+      "C": "R$ 4.660,00.",
+      "D": "R$ 5.035,00."
+    },
+    "discipline": "Contabilidade de Custos e Estoques",
+    "correctAnswer": "C",
+    "explanation": "Pelo método PEPS, o CMV é apurado consumindo primeiro os lotes mais antigos: em 28/01, 10 livros a R$ 80,00 = 800; em 25/02, 10 restantes a R$ 80,00 (800) + 8 a R$ 90,00 (720) = 1.520; em 28/03, os 7 restantes a R$ 90,00 (630) + 18 a R$ 95,00 (1.710) = 2.340. Somando os três períodos (800 + 1.520 + 2.340), o CMV do trimestre é R$ 4.660,00."
+  },
+  {
+    "question": "A compreensão dos conceitos e métodos relacionados à Demonstração do Resultado do Exercício (DRE) e à Demonstração do Resultado Abrangente (DRA) é fundamental para a adequada análise das variações do patrimônio líquido e para a tomada de decisões baseadas nos resultados operacionais. A respeito do tema, analise as seguintes afirmativas: I. A recompra de ações de emissão da própria entidade para manutenção em tesouraria afeta o resultado abrangente por representar uma redução no patrimônio líquido. II. O resultado abrangente compreende todos os componentes da demonstração do resultado e dos outros resultados abrangentes. III. Pelo método da natureza da despesa, as despesas são classificadas conforme sua função, como administrativas, comerciais e de produção, facilitando a análise do custo dos produtos vendidos. IV. A informação sobre a natureza das despesas é útil para prever os fluxos de caixa futuros e requer divulgação adicional quando a classificação adotada na DRE for baseada no método da função das despesas. V. A entidade deve apresentar rubricas ou itens de receitas ou despesas como itens extraordinários, quer na demonstração do resultado abrangente, quer na demonstração do resultado do período, quer nas notas explicativas. De acordo com a NBC TG 26 (R5) - APRESENTAÇÃO DAS DEMONSTRAÇÕES CONTÁBEIS, estão corretas as afirmativas",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "II e IV, apenas.",
+      "B": "I, III e V, apenas.",
+      "C": "II, III e IV, apenas.",
+      "D": "I, II, IV e V, apenas."
+    },
+    "discipline": "Demonstrações Contábeis",
+    "correctAnswer": "A",
+    "explanation": "Conforme a NBC TG 26, a recompra de ações para tesouraria é registrada diretamente no patrimônio líquido, sem transitar pelo resultado abrangente (I falsa); o resultado abrangente de fato compreende todos os componentes do resultado e dos outros resultados abrangentes (II verdadeira); a classificação por natureza não usa função (administrativas, comerciais etc. são do método por função, não por natureza — III falsa); a informação sobre a natureza das despesas é útil para prever fluxos de caixa e deve ser divulgada adicionalmente quando se usa a classificação por função (IV verdadeira); e a norma proíbe apresentar itens como “extraordinários” (V falsa). Portanto, apenas II e IV estão corretas."
+  },
+  {
+    "question": "A empresa S.A. é especializada na construção de galpões industriais sob encomenda de acordo com especificações exclusivas de cada cliente. Os contratos firmados pela empresa preveem que a construção ocorra no terreno do cliente, com pagamentos mensais vinculados ao andamento da obra, que pode durar de 6 a 10 meses. Considerando as informações apresentadas e os preceitos da NBC TG 47 – RECEITA DE CONTRATO COM CLIENTE, o reconhecimento da receita deve ocorrer",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "somente após a emissão do certificado de aceitação técnica da obra pelo cliente.",
+      "B": "no momento da conclusão da obra, quando todos os riscos e benefícios são transferidos.",
+      "C": "no início do contrato, pois o pagamento mensal caracteriza o reconhecimento da receita.",
+      "D": "ao longo do tempo, pois o desempenho da entidade cria ou melhora ativo que o cliente controla à medida que é construído."
+    },
+    "discipline": "Contabilidade Societária",
+    "correctAnswer": "D",
+    "explanation": "Como a construção ocorre no terreno do cliente e gera um ativo (o galpão) que é controlado e vai sendo aprimorado pelo cliente à medida que a obra avança, a NBC TG 47 determina o reconhecimento da receita ao longo do tempo, proporcionalmente ao progresso da execução, e não apenas na entrega final ou no início do contrato."
+  },
+  {
+    "question": "Uma empresa S.A. celebrou um contrato no valor de R$ 30.000,00 para utilizar um equipamento por um período de 10 meses, cujo ativo subjacente do contrato foi considerado de baixo valor pela empresa. A administração da empresa S.A. decidiu aplicar a isenção de reconhecimento autorizada pelo item 5 da NBC TG 06 (R3). Considerando-se as informações apresentadas e os preceitos da NBC TG 06 (R3) – ARRENDAMENTOS, o tratamento contábil para esse contrato é",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "registrar o valor total do contrato antecipadamente como despesa no início do contrato.",
+      "B": "capitalizar o valor do contrato como ativo imobilizado, amortizando ao longo do contrato.",
+      "C": "reconhecer os pagamentos do arrendamento como despesa no resultado, de forma linear ou sistemática, ao longo do prazo do contrato.",
+      "D": "reconhecer um ativo de direito de uso e um passivo de arrendamento, ambos, ao valor presente estipulado no contrato."
+    },
+    "discipline": "Contabilidade Societária",
+    "correctAnswer": "C",
+    "explanation": "Ao optar pela isenção de reconhecimento para ativos de baixo valor prevista no item 5 da NBC TG 06 (R3), a entidade não reconhece ativo de direito de uso nem passivo de arrendamento; em vez disso, reconhece os pagamentos do arrendamento diretamente como despesa no resultado, de forma linear ou outra base sistemática, ao longo do prazo do contrato."
+  },
+  {
+    "question": "Uma empresa que atua na produção de medicamentos há 10 anos decidiu trocar dois de seus equipamentos (classificados como ativo imobilizado) mais relevantes por outros com tecnologia mais atualizada com o objetivo de redução nos seus custos de produção. As informações sobre os equipamentos retirados de operação são relatadas a seguir: Equipamento 1 Valor Contábil Líquido = R$ 500.000,00 Valor Justo Líquido = R$ 750.000,00 Equipamento 2 Valor Contábil Líquido = R$ 1.500.000,00 Valor Justo Líquido = R$ 1.250.000,00 Sabendo que os novos equipamentos adquiridos já estão em uso, um plano de venda desses ativos (Equipamentos 1 e 2) foi submetido e aprovado pelo Conselho de Administração, que considerou a venda altamente provável de ser concluída nos próximos 12 meses. Logo, segundo a NBC TG 31 (R3) – ATIVO NÃO CIRCULANTE MANTIDO PARA VENDA E OPERAÇÃO DESCONTINUADA, a mensuração subsequente dos equipamentos a ser adotada pela empresa a partir da decisão do Conselho de Administração é:",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "Equipamento 1 por R$ 500.000,00 e Equipamento 2 por R$ 1.250.000,00.",
+      "B": "Equipamento 1 por R$ 500.000,00 e Equipamento 2 por R$ 1.500.000,00.",
+      "C": "Equipamento 1 por R$ 750.000,00 e Equipamento 2 por R$ 1.500.000,00.",
+      "D": "Equipamento 1 por R$ 750.000,00 e Equipamento 2 por R$ 1.250.000,00."
+    },
+    "discipline": "Contabilidade Societária",
+    "correctAnswer": "A",
+    "explanation": "Como o ativo é classificado como mantido para venda, cada equipamento deve ser mensurado pelo menor valor entre o valor contábil e o valor justo líquido de despesas de venda. Para o Equipamento 1, o menor valor é o contábil (R$ 500.000,00, pois é inferior ao valor justo de R$ 750.000,00); para o Equipamento 2, o menor valor é o valor justo (R$ 1.250.000,00, inferior ao contábil de R$ 1.500.000,00, reconhecendo-se a perda correspondente)."
+  },
+  {
+    "question": "A Contabilidade de Custos possui uma linguagem própria que permite ao profissional da contabilidade constituir o processo de análise, apuração e divulgação das informações relacionadas a custos, à medida que se mostrarem pertinentes de acordo com a necessidade informacional dos inúmeros stakeholders. Tomando por base esse processo de terminologias na contabilidade de custos, assinale a afirmativa correta.",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "Os gastos representam a compra de um produto ou serviço que tem por capacidade gerar o dispêndio de recursos financeiros por parte da empresa, a exemplo da aquisição de um imobilizado.",
+      "B": "Os custos representam um sacrifício monetário referente ao pagamento dos gastos, a exemplo do consumo de matéria-prima.",
+      "C": "As despesas podem ser entendidas como os recursos utilizados na constituição de bens ou serviços em uma indústria, como exemplo tem-se as despesas com vendas e comissões.",
+      "D": "As perdas são gastos anormais e involuntários do processo produtivo e já estão incluídas no custo do produto."
+    },
+    "discipline": "Contabilidade de Custos",
+    "correctAnswer": "A",
+    "explanation": "Gasto é o conceito mais amplo, representando qualquer sacrifício financeiro decorrente da aquisição de um bem ou serviço, incluindo a compra de um ativo imobilizado, o que torna a alternativa A correta. As demais opções trocam os conceitos: custo é o gasto relativo a bem ou serviço utilizado na produção (não apenas “pagamento”), despesa refere-se a bens/serviços consumidos para obtenção de receitas (vendas, administração), e perdas anormais/involuntárias não integram o custo do produto, sendo lançadas diretamente ao resultado."
+  },
+  {
+    "question": "Uma empresa realizou a contagem de seus estoques, acabando por superavaliar o estoque inicial, mantendo o controle de compras e estoque final nos valores corretos. Em consequência da superavaliação do estoque inicial é correto afirmar que",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "a receita de vendas do período corrente foi subavaliada.",
+      "B": "o lucro acumulado do período corrente foi superavaliado.",
+      "C": "o custo dos produtos vendidos do período corrente foi superavaliado.",
+      "D": "o estoque final foi subavaliado."
+    },
+    "discipline": "Contabilidade de Custos",
+    "correctAnswer": "C",
+    "explanation": "Como CMV = Estoque inicial + Compras - Estoque final, se o estoque inicial foi superavaliado (e compras e estoque final permanecem corretos), o CMV do período também fica superavaliado. Consequentemente, o lucro do período fica subavaliado (não superavaliado), a receita de vendas não é afetada, e o estoque final permanece correto (não subavaliado), pois foi apurado separadamente por contagem."
+  },
+  {
+    "question": "A Fazenda Laticínios Campo Verde Ltda. produz e comercializa queijos artesanais tipo minas frescal. No mês de julho de 2025, quando a empresa não possuía estoque inicial, foram produzidas 12.000 unidades de queijo. Nesse mesmo mês, vendeu 9.000 unidades a um preço unitário de R$ 25,00. Os custos variáveis totais somaram R$ 135.000,00 e os custos fixos totalizaram R$ 42.000,00. As despesas fixas totalizaram R$ 25.000,00, e as despesas variáveis com comissão aos vendedores corresponderam a 5% do valor de cada unidade vendida. Considerando os dados fornecidos e desconsiderando efeitos tributários, os lucros líquidos com as vendas em julho de 2025, utilizando, respectivamente, os métodos de custeio por absorção e custeio variável, foram de",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "R$ 45.470,00 e R$ 11.750,00.",
+      "B": "R$ 56.000,00 e R$ 56.000,00.",
+      "C": "R$ 45.470,00 e R$ 112.500,00.",
+      "D": "R$ 56.000,00 e R$ 45.500,00."
+    },
+    "discipline": "Contabilidade de Custos",
+    "correctAnswer": "D",
+    "explanation": "No custeio por absorção, o custo unitário é 11,25 (variável) + 3,50 (fixo, 42.000/12.000) = 14,75; CMV de 9.000 un. = 132.750; lucro = 225.000 (receita) - 132.750 - 25.000 (desp. fixas) - 11.250 (comissão 5% de 225.000) = R$ 56.000,00. No custeio variável, o CMV é só a parcela variável (9.000 × 11,25 = 101.250); margem de contribuição = 225.000 - 101.250 - 11.250 = 112.500; deduzindo os custos e despesas fixos totais (42.000 + 25.000 = 67.000), o lucro é 112.500 - 67.000 = R$ 45.500,00."
+  },
+  {
+    "question": "A Indústria Paranaguá Ltda. utiliza o sistema de custeio baseado em atividades (ABC). No mês de junho de 2025, foram apuradas as seguintes informações para os produtos X, Y e Z:",
+    "table": {
+      "headers": [
+        "Produto",
+        "Material Direto (R$)",
+        "Mão de Obra Direta (R$)",
+        "Pedidos de Mudança",
+        "Quilowatts-hora (kWh)"
+      ],
+      "rows": [
+        [
+          "X",
+          "35.000,00",
+          "18.000,00",
+          "28",
+          "12.000"
+        ],
+        [
+          "Y",
+          "40.000,00",
+          "12.000,00",
+          "20",
+          "14.000"
+        ],
+        [
+          "Z",
+          "25.000,00",
+          "10.000,00",
+          "32",
+          "14.000"
+        ],
+        [
+          "Total",
+          "100.000,00",
+          "40.000,00",
+          "80",
+          "40.000"
+        ]
+      ]
+    },
+    "afterTableText": "Os custos indiretos de manufatura totalizaram R$ 200.000,00, distribuídos entre as seguintes atividades: • Gerenciamento de mudanças de projeto (baseado em pedidos): R$ 140.000,00; • Geração e uso de energia operacional (baseado em kWh): R$ 60.000,00. No período, foram produzidas 1.200 unidades do produto X, 1.500 unidades do produto Y e 2.000 unidades do produto Z. Com base nesses dados, os custos unitários dos produtos X, Y e Z, respectivamente, são",
+    "options": {
+      "A": "R$ 98,50; R$ 70,00; R$ 60,00.",
+      "B": "R$ 90,00; R$ 80,00; R$ 65,00.",
+      "C": "R$ 105,00; R$ 74,00; R$ 52,00.",
+      "D": "R$ 100,00; R$ 72,00; R$ 56,00."
+    },
+    "discipline": "Contabilidade de Custos",
+    "correctAnswer": "D",
+    "explanation": "As taxas de rateio são: pedidos = 140.000/80 = R$ 1.750/pedido; energia = 60.000/40.000 = R$ 1,50/kWh. Custo total de X = 35.000 + 18.000 + (28×1.750=49.000) + (12.000×1,5=18.000) = 120.000, ÷1.200 un. = R$ 100,00. Custo total de Y = 40.000+12.000+(20×1.750=35.000)+(14.000×1,5=21.000)=108.000, ÷1.500=R$ 72,00. Custo total de Z = 25.000+10.000+(32×1.750=56.000)+(14.000×1,5=21.000)=112.000, ÷2.000=R$ 56,00."
+  },
+  {
+    "question": "Em 31/12/2023, uma sociedade empresária apresentava os seguintes saldos em seus ativos e passivos: • Ativo Circulante: R$ 50.000,00; • Ativo Realizável a Longo Prazo: R$ 30.000,00; • Ativo Imobilizado: R$ 120.000,00; • Passivo Circulante: R$ 40.000,00; • Passivo não Circulante: R$ 100.000,00. A proporção de capital próprio que financia o ativo da sociedade empresária foi igual a",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "30%.",
+      "B": "40%.",
+      "C": "60%.",
+      "D": "70%."
+    },
+    "discipline": "Análise das Demonstrações Contábeis",
+    "correctAnswer": "A",
+    "explanation": "Ativo total = 50.000 + 30.000 + 120.000 = 200.000; Passivo total = 40.000 + 100.000 = 140.000; logo, o patrimônio líquido (capital próprio) é 200.000 - 140.000 = 60.000. A proporção de capital próprio que financia o ativo é 60.000/200.000 = 30%."
+  },
+  {
+    "question": "Uma fábrica produz e vende apenas malas de mão. O custo fixo mensal da fábrica é de R$ 10.000,00. As malas são produzidas em dois modelos: com duas rodinhas e com quatro rodinhas. As malas com duas rodinhas são vendidas por R$ 200,00 cada, enquanto as malas com quatro rodinhas são vendidas por R$ 370,00 cada. Além disso, o custo variável da mala com duas rodinhas é de R$ 80,00, e o custo variável da de quatro rodinhas é de R$ 140,00. No primeiro trimestre de 2025, a fábrica tinha em estoque 500 unidades de rodinhas e não era possível adquirir mais. No período, as demandas pela produção de malas com duas e quatro rodinhas eram, respectivamente, de 80 e de 100. Considerando que a fábrica tinha como objetivo maximizar o seu lucro, assinale a opção que indica a produção de malas de duas e quatro rodinhas, respectivamente, no período.",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "50 e 85.",
+      "B": "50 e 100.",
+      "C": "80 e 85.",
+      "D": "80 e 100."
+    },
+    "discipline": "Contabilidade Gerencial",
+    "correctAnswer": "C",
+    "explanation": "A margem de contribuição por rodinha (recurso escasso) é maior na mala de duas rodinhas (R$ 120,00/2 rodinhas = R$ 60,00/rodinha) do que na de quatro rodinhas (R$ 230,00/4 rodinhas = R$ 57,50/rodinha). Para maximizar o lucro, deve-se priorizar a produção de duas rodinhas até o limite da demanda (80 unidades, consumindo 160 rodinhas), destinando as 340 rodinhas restantes à produção de 85 malas de quatro rodinhas (dentro do limite de demanda de 100)."
+  },
+  {
+    "question": "A empresa Gigulefere S.A. adota o custo padrão e verificou, em abril de 2025, alguns dados para analisar a variação ocorrida (realizado x orçado). Abaixo estão apresentados os dados apurados pelo contador: • a mão de obra direta efetivamente consumida foi 50 horas superior ao padrão estabelecido de 1.500 horas. • o custo incorrido com a mão de obra direta, por unidade de tempo, ficou R$ 7,00 abaixo do valor previsto de R$ 150,00 por hora. Com base exclusivamente nos dados apresentados pelo contador, as variações de taxa e eficiência, respectivamente, ocorridas no mês de abril de 2025, foram",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "350 desfavorável e 225.000 favorável.",
+      "B": "10.500 favorável e 7.500 desfavorável.",
+      "C": "75.000 desfavorável e 225.000 favorável.",
+      "D": "1.050 favorável e 75.000 desfavorável."
+    },
+    "discipline": "Contabilidade de Custos",
+    "correctAnswer": "B",
+    "explanation": "Variação de taxa = (Custo real - Custo padrão) × Horas padrão = (143 - 150) × 1.500 = -R$ 10.500,00, ou seja, favorável (o custo por hora ficou abaixo do previsto). Variação de eficiência = (Horas reais - Horas padrão) × Custo padrão = (1.550 - 1.500) × 150 = R$ 7.500,00 desfavorável (foram consumidas mais horas do que o padrão estabelecido)."
+  },
+  {
+    "question": "Em janeiro de 2024, um município adquiriu computadores para o edifício-sede da Prefeitura por R$ 50.000,00, classificando- os como ativo imobilizado. O transporte do estabelecimento do fornecedor para o edifício foi de R$ 5.000,00, pagos pelo município. Além disso, os custos de preparação dos locais para a instalação dos computadores foram de R$ 10.000,00. Após estarem devidamente instalados, o município gastou R$ 8.000,00 para treinar os funcionários que utilizarão esses computadores. O valor a ser reconhecido a título desse ativo, inicialmente, é",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "R$ 55.000,00.",
+      "B": "R$ 63.000,00.",
+      "C": "R$ 65.000,00.",
+      "D": "R$ 73.000,00."
+    },
+    "discipline": "Contabilidade Pública",
+    "correctAnswer": "C",
+    "explanation": "O valor a ser reconhecido no ativo imobilizado inclui todos os gastos necessários para colocar o bem em condições de uso: aquisição (50.000) + transporte (5.000) + preparação do local (10.000) = R$ 65.000,00. O treinamento dos funcionários (8.000) não integra o custo do ativo, pois não é indispensável ao seu funcionamento, devendo ser reconhecido como despesa do período."
+  },
+  {
+    "question": "Uma escola do setor público serve, diariamente, café da manhã e almoço a seus alunos. Para as refeições, a escola adquire, semanalmente, frutas e verduras, e trimestralmente, alimentos não perecíveis. Todas as compras são pagas à vista. Em julho, a escola gastou R$ 4.000,00 com frutas e verduras e R$ 20.000,00 com os produtos não perecíveis, para serem estocados e utilizados até setembro. Os caixas consumidos, respectivamente, pela Atividade Operacional e pela Atividade de Investimento, na Demonstração dos Fluxos de Caixa da escola, foram",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "zero e R$ 24.000,00.",
+      "B": "R$ 4.000,00 e R$ 20.000,00.",
+      "C": "R$ 20.000,00 e R$ 4.000,00.",
+      "D": "R$ 24.000,00 e zero."
+    },
+    "discipline": "Contabilidade Pública",
+    "correctAnswer": "D",
+    "explanation": "A aquisição de frutas, verduras e produtos não perecíveis para consumo nas refeições da escola constitui estoque de itens consumíveis nas atividades normais (operacionais), e não aquisição de ativo imobilizado, mesmo que os produtos não perecíveis sejam estocados para uso futuro. Assim, todo o gasto (4.000 + 20.000 = 24.000) é classificado como saída de caixa da atividade operacional, e nada é classificado como atividade de investimento."
+  },
+  {
+    "question": "De acordo com a NBC TSP - RECEITA DE TRANSAÇÃO SEM CONTRAPRESTAÇÃO, quando uma entidade do setor público adquire um ativo por meio de uma transação sem contraprestação, esse ativo deve ser mensurado inicialmente",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "pelo valor de ativo similar adquirido nos último três anos pela entidade pública.",
+      "B": "pelo valor simbólico de R$ 1,00.",
+      "C": "pelo valor justo do ativo na data de aquisição.",
+      "D": "por valor nenhum, considerando que não houve pagamento na transação."
+    },
+    "discipline": "Contabilidade Pública",
+    "correctAnswer": "C",
+    "explanation": "A NBC TSP de Receita de Transação sem Contraprestação determina que, ao adquirir um ativo sem contraprestação (doação, transferência etc.), a entidade deve mensurá-lo inicialmente pelo seu valor justo na data de aquisição, e não por valor simbólico, por valores históricos de aquisições anteriores nem por valor zero."
+  },
+  {
+    "question": "No planejamento orçamentário, a projeção da receita líquida de vendas é fundamental para estimar os resultados financeiros do período. Para isso, devem ser consideradas as quantidades a serem vendidas, o preço unitário e eventuais descontos concedidos. Uma empresa projeta vender 4.000 unidades de seu produto no próximo trimestre. O preço de venda unitário é de R$ 120,00, e a empresa oferece um desconto comercial de 5% sobre o valor total. Considerando essas premissas, o valor estimado da receita líquida de vendas no orçamento trimestral será de",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "R$ 456.000,00.",
+      "B": "R$ 480.000,00.",
+      "C": "R$ 484.000,00.",
+      "D": "R$ 504.000,00."
+    },
+    "discipline": "Controladoria e Orçamento",
+    "correctAnswer": "A",
+    "explanation": "Receita bruta projetada = 4.000 un. × R$ 120,00 = R$ 480.000,00. Desconto comercial de 5% sobre o total = R$ 480.000,00 × 5% = R$ 24.000,00. Receita líquida estimada = 480.000 - 24.000 = R$ 456.000,00."
+  },
+  {
+    "question": "Durante a reestruturação de uma empresa, o contador passou a atuar estrategicamente na controladoria e no compliance, contribuindo para o aprimoramento da gestão, monitorando indicadores e apoiando decisões. Ele também assegurou a conformidade com normas legais e regulatórias. Com isso, fortaleceu seu papel na governança e na transparência organizacional. Considerando essa atuação conjunta, uma atribuição que caracteriza adequadamente essa integração funcional é",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "a mitigação de riscos.",
+      "B": "o acompanhamento de metas.",
+      "C": "o monitoramento da integridade dos controles internos.",
+      "D": "o apoio à gestão com foco em desempenho e conformidade."
+    },
+    "discipline": "Controladoria e Compliance",
+    "correctAnswer": "D",
+    "explanation": "A integração entre controladoria (foco em desempenho, indicadores e decisões) e compliance (conformidade com normas legais e regulatórias) é melhor traduzida pelo apoio à gestão com foco simultâneo em desempenho e conformidade, que engloba as duas dimensões descritas no enunciado. As demais opções contemplam apenas um dos aspectos isoladamente (risco, metas ou controles internos)."
+  },
+  {
+    "question": "Um Auditor foi contratado por uma determinada empresa S.A. para realizar auditoria independente e, na ocasião, deparou com a seguinte situação: nos demonstrativos auxiliares, verificou-se que a empresa adota o método linear de depreciação das máquinas e registra o lançamento mensalmente na contabilidade. Conforme a NBC TA 500 (R1) - EVIDÊNCIA DE AUDITORIA, o procedimento que deverá ser adotado para a confirmação da exatidão dos valores lançados é",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "a confirmação externa.",
+      "B": "a inspeção.",
+      "C": "o recálculo.",
+      "D": "a indagação."
+    },
+    "discipline": "Auditoria",
+    "correctAnswer": "C",
+    "explanation": "Para confirmar a exatidão matemática de valores já lançados com base em cálculos (como a depreciação linear mensal), a NBC TA 500 (R1) prevê o procedimento de recálculo, que consiste na verificação da exatidão aritmética dos documentos ou registros mediante a reexecução independente do cálculo pelo próprio auditor. Confirmação externa, inspeção e indagação são procedimentos voltados a outros tipos de evidência, não à exatidão de cálculos."
+  },
+  {
+    "question": "De acordo com a NBC TA 300 (R1) – PLANEJAMENTO DA AUDITORIA DE DEMONSTRAÇÕES CONTÁBEIS, o envolvimento do sócio do trabalho e de outros membros-chave da equipe de trabalho no planejamento da auditoria",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "garante o controle e o cumprimento das etapas necessárias, fornecendo agilidade ao processo de planejamento.",
+      "B": "incorpora a sua experiência e seus pontos de vista, otimizando a eficácia e a eficiência do processo de planejamento.",
+      "C": "aumenta a admiração e o respeito transferidos pela equipe, proporcionando sinergia para o processo de planejamento.",
+      "D": "melhora a proximidade e o relacionamento com a equipe, contribuindo para a qualidade do processo de planejamento."
+    },
+    "discipline": "Auditoria",
+    "correctAnswer": "B",
+    "explanation": "A NBC TA 300 (R1) destaca que o envolvimento do sócio do trabalho e de outros membros-chave da equipe no planejamento incorpora a experiência e os pontos de vista desses profissionais, o que otimiza a eficácia e a eficiência do processo de planejamento da auditoria, permitindo melhor identificação de riscos e definição da estratégia de auditoria."
+  },
+  {
+    "question": "Considerando as disposições da NBC TP 01 (R1) - PERÍCIA CONTÁBIL, avalie as assertivas a seguir. I. A perícia contábil é o conjunto de procedimentos técnico-científicos destinados a levar à instância decisória elementos de prova necessários a subsidiar a justa solução do litígio ou constatação de fato, mediante laudo pericial contábil e/ou parecer pericial contábil, em conformidade com as normas jurídicas e profissionais e com a legislação específica no que for pertinente. II. O laudo pericial contábil e o parecer pericial contábil não têm por limite o objeto da perícia deferida ou contratada. III. A perícia contábil é de competência do contador em situação regular em Conselho Regional de Contabilidade ou de profissional equivalente, desde que seja detentor de notório conhecimento sobre a matéria. IV. O planejamento da perícia é a etapa do trabalho pericial na qual o perito estabelece as diretrizes e a metodologia a serem aplicadas. Estão corretas apenas as assertivas",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "I e II.",
+      "B": "I e III.",
+      "C": "II e III.",
+      "D": "I e IV."
+    },
+    "discipline": "Perícia Contábil",
+    "correctAnswer": "*",
+    "explanation": "Questão anulada pela banca (sem gabarito oficial definido, daqui o \"*\"). Tecnicamente, a afirmativa I reproduz corretamente o conceito de perícia contábil da NBC TP 01 e a IV descreve corretamente a etapa de planejamento pericial; já a II inverte o sentido da norma (o laudo e o parecer TÊM por limite o objeto da perícia, e não o contrário) e a III extrapola a norma ao admitir “notório conhecimento” como alternativa ao registro no CRC, o que tornaria I e IV as corretas caso a questão não tivesse sido anulada."
+  },
+  {
+    "question": "O Parecer Pericial Contábil é um documento elaborado pelo perito-contador assistente, destinado a analisar, comentar ou contestar o Laudo Pericial Contábil elaborado pelo perito-contador nomeado pelo juízo. O parecer deve ser redigido de forma clara, objetiva e técnica, seguindo rigorosamente as normas contábeis. Segundo a NBC TP 01 - PERÍCIA CONTÁBIL, uma condição para a emissão do Parecer Pericial Contábil é que o Parecer Pericial Contábil deve",
+    "table": null,
+    "afterTableText": "",
+    "options": {
+      "A": "ser emitido, independentemente de concordância ou discordância com o Laudo Pericial Contábil.",
+      "B": "ser emitido apenas quando houver concordância total com o Laudo Pericial Contábil.",
+      "C": "ser emitido somente se houver divergência parcial ou total em relação ao Laudo Pericial Contábil.",
+      "D": "ser emitido contendo uma análise sobre a conduta do perito-contador responsável pelo Laudo Pericial Contábil."
+    },
+    "discipline": "Perícia Contábil",
+    "correctAnswer": "*",
+    "explanation": "Questão anulada pela banca (sem gabarito oficial definido, daqui o \"*\"). Tecnicamente, a NBC TP 01 estabelece que o Parecer Pericial Contábil, elaborado pelo perito-contador assistente, deve ser emitido independentemente de haver concordância total, concordância parcial ou discordância em relação ao Laudo Pericial Contábil, e não apenas nos casos de divergência ou de concordância, o que corresponderia à alternativa A caso a questão não tivesse sido anulada."
+  }
+]

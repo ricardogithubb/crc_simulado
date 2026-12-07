@@ -224,6 +224,7 @@
             margin-bottom: 20px;
             color: #2c3e50;
             word-wrap: break-word; /* Quebra palavras longas */
+            white-space: pre-line; /* Respeita quebras de linha do enunciado */
         }
         
         .options-container {
@@ -288,6 +289,26 @@
             color: white;
         }
         
+        .explanation-container {
+            margin-top: 20px;
+            padding: 15px 18px;
+            background-color: #eaf4fb;
+            border-left: 4px solid #3498db;
+            border-radius: 6px;
+            color: #2c3e50;
+        }
+
+        .explanation-title {
+            font-weight: 700;
+            color: #1a5276;
+            margin-bottom: 8px;
+        }
+
+        .explanation-title i {
+            color: #f39c12;
+            margin-right: 6px;
+        }
+
         .next-button {
             background-color: #3498db;
             color: white;

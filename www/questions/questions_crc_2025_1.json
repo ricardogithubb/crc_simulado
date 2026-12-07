@@ -8,7 +8,8 @@
         "D": "Existem dúvidas frequentes sobre contabilização de arrendamentos."
       },
       "discipline": "Língua Portuguesa Aplicada",
-      "correctAnswer": "D"
+      "correctAnswer": "D",
+      "explanation": "O verbo 'existir', ao contrário de 'haver' (no sentido de existir) e de 'fazer' (indicando tempo decorrido), não é impessoal e concorda normalmente com o sujeito no plural: 'Existem dúvidas'. Por isso 'Houveram', 'Fazem três anos' e 'Devem haver' estão incorretos, pois esses verbos permanecem na 3ª pessoa do singular nesses usos."
     },
     {
       "question": "Assinale a opção em que a regência verbal está adequada:",
@@ -19,7 +20,8 @@
         "D": "Preferimos mais trabalhar com NBC TG 1000 do que CPC completo."
       },
       "discipline": "Língua Portuguesa Aplicada",
-      "correctAnswer": "B"
+      "correctAnswer": "B",
+      "explanation": "O verbo 'assistir', no sentido de 'ver, presenciar', é transitivo indireto e exige a preposição 'a', daí 'assistir ao pronunciamento'. As demais opções violam a regência padrão: 'visar' não se constrói com 'em', e 'preferir' não admite o comparativo 'mais... do que', exigindo apenas a preposição 'a' (preferir algo a outro)."
     },
     {
       "question": "Qual alternativa apresenta a acentuação correta segundo o Acordo Ortográfico?",
@@ -30,7 +32,8 @@
         "D": "Econômico, periodicos, paíz, ideia"
       },
       "discipline": "Língua Portuguesa Aplicada",
-      "correctAnswer": "C"
+      "correctAnswer": "C",
+      "explanation": "Pelo Acordo Ortográfico de 1990, o hiato tônico 'ei' em paroxítonas, como em 'ideia', deixou de ser acentuado, enquanto 'econômico' e 'periódicos', por serem proparoxítonas, mantêm acento obrigatório, e 'país' preserva o acento por se tratar de hiato tônico com 'i' isolado na sílaba. As demais alternativas apresentam erro de grafia ou de acentuação em pelo menos uma palavra."
     },
     {
       "question": "Em qual alternativa a pontuação contribui corretamente para a clareza do período?",
@@ -41,7 +44,8 @@
         "D": "O auditor verificou, os saldos e emitiu, o relatório."
       },
       "discipline": "Língua Portuguesa Aplicada",
-      "correctAnswer": "B"
+      "correctAnswer": "B",
+      "explanation": "A frase não insere vírgulas entre o sujeito ('o auditor') e o verbo, nem entre o verbo e seus complementos, respeitando a estrutura sintática da oração. As demais alternativas quebram indevidamente essa ligação, prejudicando a clareza e infringindo a regra de que sujeito, verbo e complemento não devem ser separados por vírgula sem justificativa sintática."
     },
     {
       "question": "Uma aplicação de R$ 10.000 rende 2% ao mês por 6 meses, capitalização composta. Montante?",
@@ -52,7 +56,8 @@
         "D": "R$ 10.000 × (1 − 0,02)^6"
       },
       "discipline": "Matemática Financeira e Estatística",
-      "correctAnswer": "A"
+      "correctAnswer": "A",
+      "explanation": "Em capitalização composta, o montante é obtido multiplicando-se o capital pelo fator (1+i)^n, em que i é a taxa por período e n o número de períodos de capitalização. Como a taxa é de 2% ao mês por 6 meses, o montante correto é M = 10.000 × (1,02)^6, e não uma multiplicação linear (juros simples) como sugerem as demais opções."
     },
     {
       "question": "A média aritmética simples de 12, 18 e 30 é:",
@@ -63,7 +68,8 @@
         "D": "24"
       },
       "discipline": "Matemática Financeira e Estatística",
-      "correctAnswer": "B"
+      "correctAnswer": "B",
+      "explanation": "A média aritmética simples é calculada somando-se os valores e dividindo-se pela quantidade de observações: (12 + 18 + 30) / 3 = 60 / 3 = 20."
     },
     {
       "question": "Para desconto comercial simples de 5% ao mês sobre R$ 2.000 em 2 meses, o valor do desconto é:",
@@ -74,7 +80,8 @@
         "D": "R$ 400"
       },
       "discipline": "Matemática Financeira e Estatística",
-      "correctAnswer": "D"
+      "correctAnswer": "B",
+      "explanation": "No desconto comercial simples (por fora), o valor do desconto é dado pela fórmula D = N × i × n, em que N é o valor nominal, i é a taxa de desconto ao mês e n é o prazo em meses. Substituindo os dados do enunciado (N = R$ 2.000, i = 5% a.m., n = 2 meses), obtém-se D = 2.000 × 0,05 × 2 = R$ 200,00, correspondendo à alternativa B."
     },
     {
       "question": "O desvio-padrão mede:",
@@ -85,7 +92,8 @@
         "D": "O erro absoluto de uma amostra."
       },
       "discipline": "Matemática Financeira e Estatística",
-      "correctAnswer": "C"
+      "correctAnswer": "C",
+      "explanation": "O desvio-padrão é uma medida de dispersão estatística que indica o quanto os valores de um conjunto de dados se afastam, em média, da média aritmética. Diferente de medidas de tendência central (como a própria média), ele quantifica a variabilidade ou a homogeneidade dos dados."
     },
     {
       "question": "Sobre pessoa jurídica, assinale a correta:",
@@ -96,7 +104,8 @@
         "D": "É sempre de direito público."
       },
       "discipline": "Noções de Direito e Legislação Aplicada",
-      "correctAnswer": "B"
+      "correctAnswer": "B",
+      "explanation": "Conforme o art. 45 do Código Civil, a existência legal das pessoas jurídicas de direito privado começa com a inscrição do ato constitutivo (contrato social, estatuto etc.) no respectivo registro competente, como a Junta Comercial ou o Cartório de Registro Civil de Pessoas Jurídicas. O CNPJ é um cadastro fiscal decorrente desse registro, e não o fato gerador da personalidade jurídica."
     },
     {
       "question": "Qual alternativa descreve corretamente a responsabilidade limitada de sócios?",
@@ -107,7 +116,8 @@
         "D": "Só respondem se houver lucro."
       },
       "discipline": "Noções de Direito e Legislação Aplicada",
-      "correctAnswer": "C"
+      "correctAnswer": "C",
+      "explanation": "Nas sociedades limitadas, a responsabilidade dos sócios é restrita ao valor do capital social que ainda não foi integralizado, respondendo todos solidariamente apenas por essa parcela pendente. Em casos de abuso da personalidade jurídica (desvio de finalidade ou confusão patrimonial), aplica-se a desconsideração da personalidade jurídica, alcançando o patrimônio pessoal dos sócios."
     },
     {
       "question": "A CLT trata principalmente de:",
@@ -118,7 +128,8 @@
         "D": "Registro de marcas e patentes."
       },
       "discipline": "Noções de Direito e Legislação Aplicada",
-      "correctAnswer": "B"
+      "correctAnswer": "B",
+      "explanation": "A Consolidação das Leis do Trabalho (Decreto-Lei nº 5.452/1943) reúne as normas que regem as relações individuais e coletivas de trabalho no Brasil, disciplinando direitos e deveres de empregados e empregadores. Os demais temas (tributos, sociedades anônimas, propriedade industrial) são regidos por outros diplomas legais específicos."
     },
     {
       "question": "O Código Civil regula, entre outros temas:",
@@ -129,7 +140,8 @@
         "D": "Regimes aduaneiros especiais."
       },
       "discipline": "Noções de Direito e Legislação Aplicada",
-      "correctAnswer": "C"
+      "correctAnswer": "C",
+      "explanation": "O Código Civil (Lei nº 10.406/2002) disciplina, em sua Parte Especial, o Direito das Obrigações e o Direito de Empresa, incluindo a constituição, o funcionamento e a dissolução das sociedades. Auditoria, execução fiscal e regimes aduaneiros são disciplinados por normas próprias e específicas, alheias ao Código Civil."
     },
     {
       "question": "Segundo o Código de Ética Profissional do Contador, é vedado ao profissional:",
@@ -140,7 +152,8 @@
         "D": "Concorrer deslealmente, aviltando honorários."
       },
       "discipline": "Legislação e Ética Profissional",
-      "correctAnswer": "D"
+      "correctAnswer": "D",
+      "explanation": "O Código de Ética Profissional do Contador veda expressamente a concorrência desleal, inclusive quanto ao valor dos honorários profissionais, por comprometer a dignidade da classe contábil. As demais alternativas descrevem condutas lícitas ou até exigidas do profissional, como recusar trabalho por justa causa, fazer publicidade meramente informativa e exercer a profissão com independência."
     },
     {
       "question": "A independência do auditor envolve, principalmente:",
@@ -151,7 +164,8 @@
         "D": "Tempo de experiência."
       },
       "discipline": "Legislação e Ética Profissional",
-      "correctAnswer": "A"
+      "correctAnswer": "A",
+      "explanation": "A independência do auditor é um requisito ético e normativo essencial, caracterizada pela ausência de vínculos ou interesses que comprometam sua objetividade e pela capacidade de formar uma opinião imparcial sobre as demonstrações contábeis. Conhecimento técnico, liderança e experiência são qualidades desejáveis, mas não definem o conceito de independência."
     },
     {
       "question": "É obrigação do contador, segundo as normas profissionais:",
@@ -162,7 +176,8 @@
         "D": "Garantir lucro do cliente."
       },
       "discipline": "Legislação e Ética Profissional",
-      "correctAnswer": "A"
+      "correctAnswer": "A",
+      "explanation": "O sigilo profissional é um dos deveres fundamentais previstos no Código de Ética Profissional do Contador, exigindo que o profissional preserve as informações obtidas em razão do exercício de suas funções, salvo nas hipóteses de exceção previstas em lei. As demais alternativas descrevem obrigações inexistentes ou incompatíveis com a natureza da atividade contábil."
     },
     {
       "question": "Conflito de interesses ocorre quando:",
@@ -173,7 +188,8 @@
         "D": "O relatório tem opinião sem ressalvas."
       },
       "discipline": "Legislação e Ética Profissional",
-      "correctAnswer": "B"
+      "correctAnswer": "B",
+      "explanation": "Configura-se conflito de interesses quando interesses pessoais, financeiros, familiares ou de relacionamento do profissional colocam em risco (ou aparentam colocar em risco) sua objetividade e imparcialidade no exercício da atividade. As demais situações descritas são circunstâncias neutras que não caracterizam, por si só, conflito de interesses."
     },
     {
       "question": "A entidade, como premissa da Teoria da Contabilidade, implica que:",
@@ -184,7 +200,8 @@
         "D": "O reconhecimento se dá pelo regime de caixa."
       },
       "discipline": "Teoria da Contabilidade",
-      "correctAnswer": "C"
+      "correctAnswer": "C",
+      "explanation": "A premissa (postulado) da entidade estabelece que o patrimônio da empresa é autônomo e distinto do patrimônio de seus sócios ou proprietários, devendo a contabilidade ser elaborada sob a ótica exclusiva da entidade. Essa separação é a base para conceitos como capital social, distribuição de lucros e responsabilidade patrimonial."
     },
     {
       "question": "O regime de competência determina que:",
@@ -195,7 +212,8 @@
         "D": "Apenas despesas são pelo caixa; receitas, pela competência."
       },
       "discipline": "Teoria da Contabilidade",
-      "correctAnswer": "B"
+      "correctAnswer": "B",
+      "explanation": "Pelo regime de competência, receitas e despesas devem ser reconhecidas nos períodos em que são geradas ou incorridas, independentemente do momento em que ocorre o efetivo recebimento ou pagamento em caixa. Esse regime é o adotado pela contabilidade societária, em oposição ao regime de caixa, que só considera a movimentação financeira efetiva."
     },
     {
       "question": "A característica qualitativa ‘relevância’ está associada a:",
@@ -206,7 +224,8 @@
         "D": "Apresentação em moeda constante."
       },
       "discipline": "Teoria da Contabilidade",
-      "correctAnswer": "B"
+      "correctAnswer": "B",
+      "explanation": "Segundo a Estrutura Conceitual (CPC 00), a relevância é uma característica qualitativa fundamental relacionada à capacidade da informação de influenciar as decisões dos usuários, estando diretamente ligada ao conceito de materialidade, ou seja, à magnitude ou natureza do item capaz de afetar essa capacidade de influência. 'Ser livre de erro e viés' refere-se, na verdade, à representação fidedigna."
     },
     {
       "question": "A continuidade (going concern) pressupõe que:",
@@ -217,7 +236,8 @@
         "D": "A base de caixa deve substituir a competência."
       },
       "discipline": "Teoria da Contabilidade",
-      "correctAnswer": "B"
+      "correctAnswer": "B",
+      "explanation": "O pressuposto da continuidade estabelece que as demonstrações contábeis são elaboradas partindo-se do princípio de que a entidade continuará em operação em futuro previsível, sem intenção ou necessidade de liquidar suas atividades ou reduzi-las significativamente. É essa premissa que justifica, por exemplo, o uso do custo histórico em vez do valor de liquidação."
     },
     {
       "question": "De acordo com a NBC TG 1000, valor justo é:",
@@ -228,7 +248,8 @@
         "D": "Valor contábil líquido de depreciação."
       },
       "discipline": "Princípios de Contabilidade e Normas Brasileiras de Contabilidade",
-      "correctAnswer": "B"
+      "correctAnswer": "B",
+      "explanation": "A definição de valor justo, alinhada ao CPC 46 (correspondente ao IFRS 13) e adotada pela NBC TG 1000, é exatamente o preço que seria recebido pela venda de um ativo ou pago pela transferência de um passivo em uma transação não forçada (ordenada) entre participantes do mercado na data de mensuração. As demais opções descrevem conceitos distintos, como custo histórico e valor contábil líquido."
     },
     {
       "question": "Segundo as NBCs, a essência sobre a forma significa que:",
@@ -239,7 +260,8 @@
         "D": "O contrato nunca impacta a classificação contábil."
       },
       "discipline": "Princípios de Contabilidade e Normas Brasileiras de Contabilidade",
-      "correctAnswer": "B"
+      "correctAnswer": "B",
+      "explanation": "O princípio da essência sobre a forma determina que os fatos contábeis sejam reconhecidos e evidenciados de acordo com sua realidade econômica e substância, ainda que a forma jurídica ou contratual sugira tratamento diverso. Isso é essencial, por exemplo, na classificação de arrendamentos e de instrumentos financeiros conforme sua natureza econômica real."
     },
     {
       "question": "A mensuração ao custo implica, em geral:",
@@ -250,7 +272,8 @@
         "D": "Registrar ativo pelo valor justo sempre."
       },
       "discipline": "Princípios de Contabilidade e Normas Brasileiras de Contabilidade",
-      "correctAnswer": "C"
+      "correctAnswer": "C",
+      "explanation": "A mensuração ao custo histórico consiste em registrar o ativo pelo valor efetivamente pago (ou pelo valor justo da contraprestação dada) em sua aquisição, podendo esse valor ser posteriormente ajustado por depreciação, amortização, exaustão ou redução ao valor recuperável (impairment), conforme as normas contábeis aplicáveis. Não se confunde com valor de reposição, preço de venda ou valor justo, usados em outras bases de mensuração."
     },
     {
       "question": "A estrutura conceitual destaca como características de melhoria:",
@@ -261,7 +284,8 @@
         "D": "Custo histórico e valor justo."
       },
       "discipline": "Princípios de Contabilidade e Normas Brasileiras de Contabilidade",
-      "correctAnswer": "B"
+      "correctAnswer": "B",
+      "explanation": "Segundo o CPC 00 (Estrutura Conceitual), as características qualitativas de melhoria são comparabilidade, verificabilidade, tempestividade e compreensibilidade, que aumentam a utilidade da informação contábil, complementando as características fundamentais. Relevância e representação fidedigna são, na verdade, as características qualitativas fundamentais, não de melhoria."
     },
     {
       "question": "Uma compra de mercadorias à vista por R$ 5.000 impacta:",
@@ -272,7 +296,8 @@
         "D": "D − Clientes; C − Caixa"
       },
       "discipline": "Contabilidade Geral",
-      "correctAnswer": "B"
+      "correctAnswer": "B",
+      "explanation": "A compra de mercadorias à vista aumenta o estoque (ativo) e reduz o disponível (Caixa), o que se registra a débito de Estoques e a crédito de Caixa, sem qualquer efeito sobre o resultado nesse momento (o custo só afetará o resultado quando as mercadorias forem vendidas)."
     },
     {
       "question": "A depreciação acumulada é classificada como:",
@@ -283,7 +308,8 @@
         "D": "Despesa operacional."
       },
       "discipline": "Contabilidade Geral",
-      "correctAnswer": "C"
+      "correctAnswer": "C",
+      "explanation": "A depreciação acumulada é uma conta retificadora (redutora) do ativo imobilizado, apresentada no Balanço Patrimonial em subtração ao valor bruto dos bens depreciáveis, de modo a evidenciar o valor contábil líquido do ativo. A despesa de depreciação do período, essa sim, afeta o resultado, mas a conta acumulada permanece no ativo."
     },
     {
       "question": "Receita antecipada (contraprestação recebida antes do serviço) deve ser:",
@@ -294,7 +320,8 @@
         "D": "Reconhecida como ajuste de avaliação patrimonial."
       },
       "discipline": "Contabilidade Geral",
-      "correctAnswer": "B"
+      "correctAnswer": "B",
+      "explanation": "Quando a contraprestação é recebida antes do cumprimento da obrigação de desempenho, ainda não há receita, pois o serviço não foi prestado; o valor recebido deve ser reconhecido como passivo (receita diferida ou antecipada) e só será reconhecido como receita à medida que a obrigação for satisfeita, em conformidade com o regime de competência e o CPC 47."
     },
     {
       "question": "A provisão para créditos de liquidação duvidosa (PCLD) é:",
@@ -305,7 +332,8 @@
         "D": "Ajuste de passivo contingente."
       },
       "discipline": "Contabilidade Geral",
-      "correctAnswer": "C"
+      "correctAnswer": "C",
+      "explanation": "A PCLD é uma conta retificadora do ativo que reduz o saldo de Clientes (contas a receber), refletindo a estimativa de perdas esperadas com créditos que podem não ser recebidos. Isso está em linha com o princípio da prudência e com o CPC 48, que trata das perdas esperadas em instrumentos financeiros."
     },
     {
       "question": "Custo direto é aquele que:",
@@ -316,7 +344,8 @@
         "D": "É sempre fixo."
       },
       "discipline": "Contabilidade de Custos",
-      "correctAnswer": "C"
+      "correctAnswer": "C",
+      "explanation": "Custo direto é aquele que pode ser identificado e mensurado objetivamente em relação a um produto, serviço ou objeto de custo específico, sem necessidade de rateio ou critérios de apropriação indireta, como ocorre com a matéria-prima aplicada diretamente a um item. Não se confunde com custo fixo, que é uma classificação relacionada ao volume de produção, e não à forma de apropriação."
     },
     {
       "question": "No custeio por absorção, os custos fixos de produção:",
@@ -327,7 +356,8 @@
         "D": "São considerados perdas não operacionais."
       },
       "discipline": "Contabilidade de Custos",
-      "correctAnswer": "B"
+      "correctAnswer": "B",
+      "explanation": "No custeio por absorção, método exigido pela legislação societária e fiscal brasileira, todos os custos de produção, inclusive os fixos, são apropriados aos produtos fabricados e permanecem nos estoques até a venda, quando então compõem o Custo dos Produtos Vendidos (CPV) e afetam o resultado do período."
     },
     {
       "question": "Ponto de equilíbrio contábil ocorre quando:",
@@ -338,7 +368,8 @@
         "D": "Margem de contribuição = 0 e lucro = 0"
       },
       "discipline": "Contabilidade de Custos",
-      "correctAnswer": "D"
+      "correctAnswer": "C",
+      "explanation": "O ponto de equilíbrio contábil é atingido quando a receita total se iguala aos custos e despesas totais (fixos e variáveis), fazendo com que o resultado contábil do período seja igual a zero, ou seja, não há lucro nem prejuízo — condição descrita pela alternativa C. Nesse ponto, a margem de contribuição total gerada pelas vendas iguala-se aos custos e despesas fixos, e não a zero, o que torna a alternativa D tecnicamente incorreta."
     },
     {
       "question": "Margem de contribuição é:",
@@ -349,7 +380,8 @@
         "D": "Preço de venda − despesa administrativa."
       },
       "discipline": "Contabilidade de Custos",
-      "correctAnswer": "A"
+      "correctAnswer": "A",
+      "explanation": "A margem de contribuição corresponde à diferença entre o preço de venda (ou receita unitária) e o custo (e despesa) variável unitário, representando o valor que cada unidade vendida contribui para cobrir os custos fixos e, uma vez superados estes, gerar lucro."
     },
     {
       "question": "O orçamento flexível:",
@@ -360,7 +392,8 @@
         "D": "Serve apenas para empresas de serviços."
       },
       "discipline": "Contabilidade Gerencial",
-      "correctAnswer": "B"
+      "correctAnswer": "B",
+      "explanation": "O orçamento flexível é elaborado para diferentes níveis de atividade, permitindo ajustar os custos e receitas orçados conforme o volume real de produção ou vendas efetivamente alcançado, o que possibilita comparações mais justas entre o orçado e o realizado do que o orçamento estático."
     },
     {
       "question": "Custeio ABC (Activity-Based Costing) busca:",
@@ -371,7 +404,8 @@
         "D": "Eliminar custos fixos."
       },
       "discipline": "Contabilidade Gerencial",
-      "correctAnswer": "C"
+      "correctAnswer": "C",
+      "explanation": "O custeio baseado em atividades (ABC) aloca os custos indiretos aos produtos ou serviços por meio de direcionadores de custo (cost drivers) que refletem o consumo real das atividades, em vez de utilizar apenas uma base de volume de produção, proporcionando maior precisão na apuração dos custos."
     },
     {
       "question": "Indicadores-chave de desempenho (KPIs) servem para:",
@@ -382,7 +416,8 @@
         "D": "Substituir o Balanço Patrimonial."
       },
       "discipline": "Contabilidade Gerencial",
-      "correctAnswer": "B"
+      "correctAnswer": "B",
+      "explanation": "Os KPIs (indicadores-chave de desempenho) são métricas utilizadas para mensurar fatores críticos de sucesso vinculados aos objetivos estratégicos da organização, permitindo o acompanhamento e o controle do desempenho ao longo do tempo, e não têm relação direta com o registro contábil ou a apuração de tributos."
     },
     {
       "question": "Análise de variações (preço/quantidade) é útil para:",
@@ -393,7 +428,8 @@
         "D": "Aprovar demonstrações em assembleia."
       },
       "discipline": "Contabilidade Gerencial",
-      "correctAnswer": "A"
+      "correctAnswer": "A",
+      "explanation": "A análise de variações confronta os valores orçados (padrão) com os valores efetivamente realizados, decompondo as diferenças totais em variações de preço e de quantidade, o que auxilia a administração na avaliação do desempenho e na identificação das causas dos desvios observados."
     },
     {
       "question": "No setor público, a evidenciação patrimonial segue, entre outras, as diretrizes do:",
@@ -404,7 +440,8 @@
         "D": "COSIF exclusivo."
       },
       "discipline": "Contabilidade Aplicada ao Setor Público",
-      "correctAnswer": "A"
+      "correctAnswer": "A",
+      "explanation": "No setor público brasileiro, a evidenciação patrimonial e contábil é orientada pelo Manual de Contabilidade Aplicada ao Setor Público (MCASP) e pelas Normas Brasileiras de Contabilidade Aplicadas ao Setor Público (NBC TSP), que convergem os procedimentos contábeis governamentais aos padrões internacionais (IPSAS)."
     },
     {
       "question": "Restos a pagar não processados referem-se a:",
@@ -415,7 +452,8 @@
         "D": "Receitas a recolher."
       },
       "discipline": "Contabilidade Aplicada ao Setor Público",
-      "correctAnswer": "B"
+      "correctAnswer": "B",
+      "explanation": "Restos a pagar não processados correspondem às despesas orçamentárias empenhadas, mas ainda não liquidadas, ou seja, cujo direito do credor ainda não foi verificado e atestado. Diferem dos restos a pagar processados, que já foram liquidados e aguardam apenas o pagamento."
     },
     {
       "question": "O regime contábil patrimonial no setor público significa:",
@@ -426,7 +464,8 @@
         "D": "Reconhecimento por competência apenas para investimentos."
       },
       "discipline": "Contabilidade Aplicada ao Setor Público",
-      "correctAnswer": "C"
+      "correctAnswer": "C",
+      "explanation": "O regime contábil patrimonial adotado no setor público brasileiro, em conformidade com as NBC TSP e o MCASP, determina o reconhecimento de ativos, passivos, receitas e despesas pelo regime de competência, superando o antigo modelo misto em que apenas as despesas seguiam a competência e as receitas o regime de caixa."
     },
     {
       "question": "A Demonstração das Variações Patrimoniais (DVP) evidencia:",
@@ -437,7 +476,8 @@
         "D": "Somente mutações financeiras."
       },
       "discipline": "Contabilidade Aplicada ao Setor Público",
-      "correctAnswer": "B"
+      "correctAnswer": "B",
+      "explanation": "A Demonstração das Variações Patrimoniais (DVP) evidencia as variações patrimoniais quantitativas do período, classificadas em aumentativas (como receitas e ganhos) e diminutivas (como despesas e perdas), que afetam o patrimônio líquido da entidade pública, e não se limita a aspectos orçamentários ou puramente financeiros."
     },
     {
       "question": "A controladoria tem, como missão típica:",
@@ -448,7 +488,8 @@
         "D": "Exercer função jurisdicional."
       },
       "discipline": "Controladoria",
-      "correctAnswer": "C"
+      "correctAnswer": "C",
+      "explanation": "A controladoria tem como missão típica dar suporte ao processo de gestão da entidade, integrando as funções de planejamento, execução e controle, de modo a assegurar a otimização do resultado econômico e o cumprimento dos objetivos organizacionais. Não se confunde com a auditoria (que examina e opina sobre demonstrações) nem com funções tributárias ou jurisdicionais."
     },
     {
       "question": "Balanced Scorecard (BSC) integra objetivos em quatro perspectivas tradicionais:",
@@ -459,7 +500,8 @@
         "D": "Contábil; Jurídica; Operacional; Societária."
       },
       "discipline": "Controladoria",
-      "correctAnswer": "A"
+      "correctAnswer": "A",
+      "explanation": "O Balanced Scorecard, criado por Kaplan e Norton, estrutura os objetivos estratégicos da organização em quatro perspectivas integradas: financeira, clientes, processos internos e aprendizado e crescimento, proporcionando uma visão balanceada entre indicadores financeiros e não financeiros de desempenho."
     },
     {
       "question": "Orçamento matricial (matricial budgeting) busca:",
@@ -470,7 +512,8 @@
         "D": "Substituir a contabilidade financeira."
       },
       "discipline": "Controladoria",
-      "correctAnswer": "B"
+      "correctAnswer": "B",
+      "explanation": "O orçamento matricial cruza responsabilidades entre funções (categorias de gastos) e projetos ou eventos econômicos, atribuindo a diferentes gestores a corresponsabilidade por uma mesma linha de despesa, o que fortalece o controle cruzado, reduz desperdícios e melhora a alocação de recursos em relação ao orçamento tradicional por centro de custo isolado."
     },
     {
       "question": "Ciclo PDCA significa:",
@@ -481,7 +524,8 @@
         "D": "Project, Design, Control, Assess."
       },
       "discipline": "Controladoria",
-      "correctAnswer": "A"
+      "correctAnswer": "A",
+      "explanation": "O ciclo PDCA (Plan, Do, Check, Act — planejar, executar, verificar e agir corretivamente) é uma ferramenta de gestão da qualidade utilizada para promover a melhoria contínua de processos, aplicando-se também ao planejamento e controle orçamentário na controladoria."
     },
     {
       "question": "Na auditoria, risco de auditoria é composto por:",
@@ -492,7 +536,8 @@
         "D": "Risco financeiro × risco operacional × risco reputacional."
       },
       "discipline": "Auditoria Contábil",
-      "correctAnswer": "A"
+      "correctAnswer": "A",
+      "explanation": "Segundo o modelo de risco de auditoria previsto na NBC TA 200 (equivalente à ISA 200), o risco de auditoria resulta da combinação entre o risco inerente, o risco de controle e o risco de detecção (RA = RI × RC × RD), e não de riscos financeiros ou de mercado, que são objeto de outras análises."
     },
     {
       "question": "Confirmação externa é um procedimento de:",
@@ -503,7 +548,8 @@
         "D": "Procedimento de amostragem estatística."
       },
       "discipline": "Auditoria Contábil",
-      "correctAnswer": "B"
+      "correctAnswer": "B",
+      "explanation": "A confirmação externa (circularização), tratada pela NBC TA 505, é um procedimento substantivo em que o auditor obtém, diretamente de terceiros, a confirmação de saldos ou transações (como contas a receber, a pagar ou saldos bancários), constituindo evidência de auditoria sobre a exatidão dos valores registrados, e não um teste de controles."
     },
     {
       "question": "Independência em aparência envolve:",
@@ -514,7 +560,8 @@
         "D": "Apenas evitar relacionamento com fornecedores."
       },
       "discipline": "Auditoria Contábil",
-      "correctAnswer": "A"
+      "correctAnswer": "A",
+      "explanation": "A independência em aparência refere-se à percepção de terceiros bem informados de que não existem vínculos financeiros, familiares ou pessoais entre o auditor e o cliente que possam comprometer sua objetividade, complementando a independência real (de fato). Não se restringe a um único vínculo específico, como emprego ou participação acionária."
     },
     {
       "question": "Relatório com ressalva é emitido quando:",
@@ -525,7 +572,8 @@
         "D": "Conclui-se pela não divulgação de incerteza relevante."
       },
       "discipline": "Auditoria Contábil",
-      "correctAnswer": "C"
+      "correctAnswer": "C",
+      "explanation": "Conforme a NBC TA 705, o relatório com ressalva (opinião modificada) é emitido quando o auditor conclui que existem distorções relevantes, porém restritas a elementos, contas ou itens específicos das demonstrações contábeis (não generalizadas/pervasivas). Quando as distorções ou a limitação de escopo são generalizadas, o auditor emite opinião adversa ou se abstém de opinar."
     },
     {
       "question": "O laudo pericial contábil deve conter, entre outros:",
@@ -536,7 +584,8 @@
         "D": "Somente assinaturas das partes litigantes."
       },
       "discipline": "Perícia Contábil",
-      "correctAnswer": "B"
+      "correctAnswer": "B",
+      "explanation": "Conforme a NBC TP 01, o laudo pericial contábil deve conter, entre outros elementos, a descrição detalhada dos procedimentos periciais realizados, a fundamentação técnico-científica das conclusões e as respostas aos quesitos formulados, sendo elaborado e assinado exclusivamente pelo perito nomeado, e não pelas partes ou por auditor independente."
     },
     {
       "question": "O perito contador deve observar, primordialmente:",
@@ -547,7 +596,8 @@
         "D": "Ausência de fundamentação técnica."
       },
       "discipline": "Perícia Contábil",
-      "correctAnswer": "A"
+      "correctAnswer": "A",
+      "explanation": "O perito contador, como auxiliar da justiça, deve pautar sua atuação pela independência, imparcialidade e competência técnica, apresentando conclusões fundamentadas exclusivamente em critérios técnicos e científicos, sem se vincular aos interesses de quem o contratou ou nomeou."
     },
     {
       "question": "Quesitos são:",
@@ -558,7 +608,8 @@
         "D": "Pareceres de auditoria."
       },
       "discipline": "Perícia Contábil",
-      "correctAnswer": "B"
+      "correctAnswer": "B",
+      "explanation": "Quesitos são as perguntas técnicas formuladas pelas partes do processo ou pelo próprio juízo, a serem respondidas pelo perito no curso dos trabalhos periciais, com o objetivo de esclarecer pontos controvertidos de natureza contábil relevantes para a decisão da causa."
     },
     {
       "question": "Assistente técnico é:",
@@ -569,6 +620,7 @@
         "D": "Testemunha técnica do Ministério Público."
       },
       "discipline": "Perícia Contábil",
-      "correctAnswer": "B"
+      "correctAnswer": "B",
+      "explanation": "O assistente técnico é o profissional de confiança indicado por uma das partes do processo para acompanhar e fiscalizar os trabalhos periciais, podendo apresentar quesitos suplementares e parecer técnico próprio, diferindo do perito nomeado pelo juízo, que atua com imparcialidade em relação a todas as partes."
     }
 ]

@@ -8,7 +8,8 @@
       "D": "Os turistas, apesar da insegurança, gostam da cidade."
     },
     "discipline": "Língua Portuguesa Aplicada",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "A frase 'Reservaremos nossas passagens para depois de amanhã' segue estritamente a ordem direta sujeito (oculto: nós) + verbo + complemento + adjunto adverbial, sem deslocamentos. Nas demais opções há orações intercaladas ou adjuntos deslocados para o início ('quando repletas', 'No final do mês', 'apesar da insegurança'), que rompem essa ordem direta."
   },
   {
     "question": "Assinale o pensamento que mostra oposição de termos.",
@@ -19,7 +20,8 @@
       "D": "A flor não nasceu para decorar uma casa, embora o morador pense o contrário."
     },
     "discipline": "Língua Portuguesa Aplicada",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "A frase de Fernando Pessoa (opção B) contrapõe 'pretender' a 'não é lícito fingir' e 'o que queiramos' a 'o que não somos', construindo uma antítese entre aparência e essência. As demais opções apresentam ideias sem esse jogo de termos opostos."
   },
   {
     "question": "Em relação a fundamentos de matemática financeira, avalie as afirmativas a seguir. I. O conceito de taxas proporcionais está interligado ao regime de juros compostos, ao passo que o conceito de taxas equivalentes está interligado ao regime de juros simples. II. Se a inflação do período analisado foi menor que zero, então a taxa real será maior que a taxa nominal. III. Em uma mesma aplicação, se o período de capitalização for menor que uma unidade, o montante no regime de juros simples será maior que o montante no regime de juros compostos. Está correto o que se afirma em",
@@ -30,7 +32,8 @@
       "D": "I, II e III."
     },
     "discipline": "Matemática Financeira e Estatística",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "A afirmativa I está invertida: as taxas proporcionais relacionam-se ao regime de juros simples, e as taxas equivalentes, ao regime de juros compostos, e não o contrário. A afirmativa II é verdadeira, pois com deflação (inflação negativa) a taxa real supera a nominal. A III também é verdadeira, pois para prazos fracionários (n<1) o montante em juros simples supera o de juros compostos, já que (1+i)^n < 1+ni nesse intervalo; logo, apenas II e III estão corretas."
   },
   {
     "question": "Em relação a conceitos básicos de estatística, avalie se as afirmativas a seguir são falsas (F) ou verdadeiras (V). I. A moda é uma medida de tendência central que apresenta a possibilidade de ser aplicada às variáveis qualitativas. II. São exemplos de medida de dispersão a variância e o desvio-padrão, sendo a variância obtida pela raiz quadrada do desvio-padrão. III. A média apresenta, em relação à mediana, a vantagem de não sofrer influência de valores extremos (outliers). IV. Se uma variável é representada por números, ela será, necessariamente, uma variável quantitativa. As afirmativas são, respectivamente,",
@@ -41,7 +44,8 @@
       "D": "V – F – F – F."
     },
     "discipline": "Matemática Financeira e Estatística",
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "explanation": "A afirmativa I é verdadeira, pois a moda pode ser calculada até para variáveis qualitativas. A II é falsa, pois é o desvio-padrão que é obtido pela raiz quadrada da variância, e não o inverso. A III é falsa, pois é a média, e não a mediana, que sofre maior influência de valores extremos (outliers). A IV é falsa, pois uma variável representada por números pode ser apenas um código classificatório (qualitativa), sem ser necessariamente quantitativa."
   },
   {
     "question": "João recebeu comunicação da associação de moradores do Bairro Alfa informando que ele se encontrava em débito com as respectivas mensalidades desde a criação da associação, o que ocorrera dois anos antes. Ao comparecer perante a associação, João informou que jamais se associara, logo, não poderia ter débitos pendentes. Foi-lhe informado, no entanto, que isto era irrelevante, já que todas as conquistas da associação geravam benefícios para João, que era morador do Bairro Alfa. À luz dessa narrativa, é correto afirmar que",
@@ -52,7 +56,8 @@
       "D": "como as associações não têm fins lucrativos, é vedada a cobrança de mensalidades, logo, o débito é indevido."
     },
     "discipline": "Noções de Direito e Legislação Aplicada",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "A filiação a associações é facultativa, conforme art. 5º, XX, da Constituição Federal, que garante que ninguém pode ser compelido a associar-se ou a permanecer associado. Ainda que João seja beneficiado indiretamente pelas conquistas da associação, cabe a ele decidir se deseja se associar, tornando o débito cobrado indevido."
   },
   {
     "question": "A sociedade empresária Alfa almejava celebrar um contrato com o Estado Beta, de modo que pudesse fornecer alguns móveis de sua fabricação. O objetivo decorria do fato de o Estado Beta estar finalizando a construção de dezenas de escolas públicas, tendo a necessidade de mobiliá-las no momento oportuno. Ao consultar um especialista na matéria, foi corretamente informado ao sócio-gerente de Alfa que",
@@ -63,7 +68,8 @@
       "D": "em razão do princípio da eficiência, que exige celeridade nas ações estatais, a realização de licitação é reservada às situações em que a autoridade administrativa identifique a possibilidade de competição."
     },
     "discipline": "Noções de Direito e Legislação Aplicada",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "A regra geral é que os contratos celebrados pela Administração Pública sejam precedidos de licitação, ficando a contratação direta (dispensa ou inexigibilidade) restrita às hipóteses excepcionais previstas em lei. Assim, ressalvadas essas exceções, a sociedade Alfa precisaria vencer o certame licitatório para fornecer os móveis ao Estado Beta."
   },
   {
     "question": "Ana trabalhava em um grande escritório de contabilidade, tendo sido questionada por Maria, sua colega, em relação aos pontos de aproximação e distanciamento entre os referenciais de previdência e assistência social, em especial na perspectiva do caráter contributivo, ou não. À luz desse questionamento, Ana respondeu corretamente que",
@@ -74,7 +80,8 @@
       "D": "a assistência social é uma das formas de expressão da previdência social, seguindo as regras gerais desta última."
     },
     "discipline": "Noções de Direito e Legislação Aplicada",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "A assistência social, conforme art. 203 da Constituição Federal, é prestada a quem dela necessitar independentemente de contribuição, o que a diferencia da previdência social, de caráter contributivo."
   },
   {
     "question": "De acordo com o CÓDIGO DE ÉTICA PROFISSIONAL DO CONTADOR em seu item 6 (letra b), o contador pode transferir o contrato de serviços a seu cargo a outro profissional, com a anuência, sempre por escrito, do",
@@ -85,7 +92,8 @@
       "D": "acionista majoritário."
     },
     "discipline": "Legislação e Ética Profissional",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "O item 6, letra 'b', do Código de Ética Profissional do Contador estabelece que o profissional só pode transferir o contrato de serviços a seu cargo a outro contador mediante anuência expressa e por escrito do cliente, preservando a relação de confiança da contratação original."
   },
   {
     "question": "O Código de Ética Profissional do Contador prevê que, na aplicação das sanções éticas, pode ser considerada atenuante a",
@@ -96,7 +104,8 @@
       "D": "ação desenvolvida contra prerrogativas profissionais."
     },
     "discipline": "Legislação e Ética Profissional",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "O Código de Ética Profissional do Contador relaciona, entre as circunstâncias atenuantes consideradas na aplicação das sanções éticas, a ausência de punição ética anterior, isto é, o fato de o profissional não possuir histórico de penalidades éticas."
   },
   {
     "question": "De acordo com o Código de Ética Profissional, o contador pode praticar os seguintes atos, à exceção de um. Assinale-o.",
@@ -107,7 +116,8 @@
       "D": "Indicar, em qualquer modalidade ou veículo de comunicação, títulos, especializações, serviços oferecidos, trabalhos realizados e a relação de clientes, esta quando autorizada por estes."
     },
     "discipline": "Legislação e Ética Profissional",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "É vedado ao contador transferir integralmente a execução dos serviços a seu cargo a outro profissional e, ainda assim, manter para si a responsabilidade técnica, pois esta deve acompanhar quem efetivamente executa o trabalho. As demais condutas (publicar trabalho assinado, transferir contrato mediante anuência do cliente por escrito, divulgar títulos e clientes autorizados) são expressamente permitidas pelo Código de Ética."
   },
   {
     "question": "Para ser reconhecido, um ativo imobilizado precisa atender à definição de ativo imobilizado, ter relevância e representação fidedigna, apresentar um potencial de entrada de recursos econômicos com o uso ou a venda do ativo, e que possa ser mensurado com base em estimativas confiáveis. São considerados custos diretamente atribuíveis ao Ativo Imobilizado para sua mensuração no reconhecimento inicial pelo custo histórico, os listados a seguir, à exceção de um. Assinale-o.",
@@ -118,7 +128,8 @@
       "D": "Custos de preparação do local."
     },
     "discipline": "Princípios de Contabilidade e Normas Brasileiras de Contabilidade",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "Conforme o CPC 27/NBC TG 27, os custos de abertura de uma nova instalação não integram o custo do ativo imobilizado, por configurarem gastos de período (despesas), diferentemente dos honorários profissionais, dos custos de frete e manuseio e dos custos de preparação do local, que são diretamente atribuíveis à colocação do ativo em condições de uso."
   },
   {
     "question": "Uma entidade deseja reconhecer um ativo em seu balanço patrimonial. A sua mensuração envolve estimativas que estão sujeitas a incertezas. Nesse caso, a entidade",
@@ -129,7 +140,8 @@
       "D": "deve reconhecer o ativo e descrever e explicar as estimativas de forma clara e precisa, uma vez que o uso de estimativas razoáveis é parte essencial da elaboração de informações financeiras."
     },
     "discipline": "Princípios de Contabilidade e Normas Brasileiras de Contabilidade",
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "explanation": "A Estrutura Conceitual admite que a mensuração de diversos itens patrimoniais envolva estimativas, o que não compromete a representação fidedigna, desde que essas estimativas sejam elaboradas com julgamento adequado e descritas de forma clara e precisa nas demonstrações. O uso de estimativas razoáveis é, portanto, parte essencial da elaboração de informações financeiras, e não motivo para deixar de reconhecer o ativo."
   },
   {
     "question": "Em 2023, uma entidade desreconheceu um ativo de seu balanço patrimonial. Assinale a opção que indica uma possível causa para o desreconhecimento.",
@@ -140,7 +152,8 @@
       "D": "A entidade constatou que as suas máquinas poderiam ser utilizadas por tempo maior do que a vida útil prevista."
     },
     "discipline": "Princípios de Contabilidade e Normas Brasileiras de Contabilidade",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "O desreconhecimento de um ativo ocorre quando a entidade perde o controle sobre os benefícios econômicos futuros por ele gerados. A perda de controle de um imóvel por decisão judicial é exatamente essa hipótese, diferentemente de mudança de uso, renegociação de prazos com clientes ou revisão da vida útil, que não implicam perda de controle do ativo."
   },
   {
     "question": "De acordo com o conceito de manutenção de capital financeiro, o lucro é auferido somente se o montante financeiro (ou dinheiro) dos ativos líquidos no final do período exceder o montante financeiro (ou dinheiro) dos ativos líquidos no início do período, após excluir",
@@ -151,7 +164,8 @@
       "D": "recebimento de receitas e pagamentos de despesas durante o período."
     },
     "discipline": "Teoria da Contabilidade",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "Pelo conceito de manutenção de capital financeiro, o lucro corresponde ao aumento do ativo líquido no período, excluídas as distribuições para os sócios e as contribuições feitas por eles, pois essas são transações de capital com os proprietários, e não resultado das operações da entidade."
   },
   {
     "question": "Uma empresa apresentava, em seu Balanço Patrimonial de 2023, um valor líquido contábil de R$400.000, correspondente a uma máquina em seu ativo imobilizado (Custo de Aquisição de R$500.000 e Depreciação Acumulada de R$100.000). A empresa realizou o teste de recuperabilidade (impairment) desse bem do ativo em 31/12/2023 e obteve os seguintes valores: (c) Valor em uso: R$380.000; (d) Valor justo líquido da despesa de venda: R$390.000. Com base nas informações apresentadas, o valor recuperável dessa máquina é",
@@ -162,7 +176,8 @@
       "D": "R$500.000"
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "O valor recuperável de um ativo é o maior valor entre o valor em uso (R$380.000) e o valor justo líquido de despesa de venda (R$390.000). Como R$390.000 é maior, esse é o valor recuperável da máquina, ainda inferior ao valor contábil de R$400.000, o que indicaria a necessidade de reconhecimento de perda por desvalorização."
   },
   {
     "question": "A entidade tem um imóvel para renda avaliada no seu balanço patrimonial pelo valor justo. O valor contábil no início do exercício do ativo é R$1.000. No final do exercício social, considerando o preço por metro quadrado de imóveis semelhantes naquela região, o valor de mercado do imóvel seria R$1.120. Acontece que, caso a entidade vendesse o imóvel, teria que pagar R$50 para um corretor de imóvel. O valor justo desse imóvel na data de encerramento do exercício social deveria ser de",
@@ -173,7 +188,8 @@
       "D": "R$1.120"
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "explanation": "O valor justo corresponde ao valor de mercado do ativo na data de mensuração, sem dedução dos custos de transação (como a comissão do corretor), que são considerados apenas na apuração do valor justo líquido de despesa de venda, e não do valor justo em si. Por isso, o valor justo do imóvel é R$1.120, correspondente ao valor de mercado, sem qualquer dedução."
   },
   {
     "question": "De acordo com o CPC22 - Informações por Segmento, dois ou mais segmentos operacionais podem ser agregados em um único segmento operacional se a agregação for compatível com o princípio básico desta norma, se os segmentos tiverem características econômicas semelhantes e se forem semelhantes em relação a cada um dos seguintes aspectos, à exceção de um. Assinale-o.",
@@ -184,7 +200,8 @@
       "D": "Se aplicável, a natureza do ambiente regulatório."
     },
     "discipline": "Princípios de Contabilidade e Normas Brasileiras de Contabilidade",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "O CPC 22 exige que os segmentos agregados apresentem características econômicas semelhantes, evidenciadas por tendências de desempenho financeiro de longo prazo parecidas (como margens e crescimento similares), e não resultados absolutos idênticos, critério inadequado e pouco provável na prática. Os demais critérios listados (natureza dos processos, tipo de clientes, ambiente regulatório) são, de fato, requisitos da norma."
   },
   {
     "question": "Em relação à estruturação das Normas Brasileiras de Contabilidade Técnicas, analise as afirmações a seguir: I. São convergentes com as normas internacionais emitidas pelo International Accounting Standards Board (IASB). II. São convergentes com as normas norte-americanas emitidas pelo Financial Accounting Standards Board (FASB). III. São editadas por necessidades locais, sem equivalentes internacionais. De acordo com a Resolução CFC 1.328/11, que dispõe sobre a Estrutura das Normas Brasileiras de Contabilidade Técnicas, as NBC TG, as normas brasileiras de contabilidade são relacionadas ao que se afirma em",
@@ -195,7 +212,8 @@
       "D": "II e III, somente."
     },
     "discipline": "Princípios de Contabilidade e Normas Brasileiras de Contabilidade",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "A Resolução CFC 1.328/11 estabelece que as NBC TG são convergentes com as normas internacionais do IASB (afirmativa I), mas também contemplam normas emitidas por necessidades tipicamente locais, sem correspondência internacional (afirmativa III). Não há convergência das NBC TG com as normas norte-americanas do FASB, o que torna a afirmativa II incorreta."
   },
   {
     "question": "De acordo com a NBC TG Estrutura Conceitual - Estrutura Conceitual para Relatório Financeiro, os principais usuários aos quais se destinam os relatórios financeiros para fins gerais são representados por",
@@ -206,7 +224,8 @@
       "D": "investidores, credores por empréstimos e outros credores, existentes e potenciais."
     },
     "discipline": "Princípios de Contabilidade e Normas Brasileiras de Contabilidade",
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "explanation": "De acordo com a Estrutura Conceitual para Relatório Financeiro, os principais usuários dos relatórios financeiros de propósito geral são os investidores, credores por empréstimos e outros credores, existentes e potenciais, pois dependem primordialmente dessas informações para suas decisões, não tendo poder de exigir dados diretamente da entidade."
   },
   {
     "question": "Em 01/01/2024, o estoque de uma loja de brinquedos, formado por 10 bonecas, era de R$500. No referido mês, foram observados os seguintes fatos em relação às bonecas: - 05/01: compra de 20 unidades, por R$62 cada. - 12/01: venda de 12 unidades, por R$90 cada. - 17/01: compra de 15 unidades, por R$69 cada. - 25/01: venda de 18 unidades, por R$100 cada. Assinale a opção que indica o valor do estoque final de bonecas em 31/01/2024, considerando que a loja utiliza o método do Custo Médio Ponderado Móvel.",
@@ -217,7 +236,8 @@
       "D": "R$945,00."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "explanation": "Pelo custo médio ponderado móvel: em 01/01 há 10 unidades a R$50 (R$500 no total); a compra de 20 unidades a R$62 eleva o estoque a 30 unidades e R$1.740, com custo médio de R$58; a venda de 12 unidades reduz o estoque a 18 unidades (R$1.044), sem alterar o custo médio; a compra de 15 unidades a R$69 eleva o estoque a 33 unidades e R$2.079, com novo custo médio de R$63; a venda de 18 unidades deixa 15 unidades em estoque, no valor de 15 × R$63 = R$945."
   },
   {
     "question": "Uma joalheria apresenta, em seu Balanço Patrimonial, três imóveis. O primeiro, onde são realizadas as vendas da loja, é avaliado por R$900.000. O segundo, avaliado por R$700.000, é alugado a terceiros. Já o terceiro, que funciona como escritório e onde acontecem as atividades administrativas, é avaliado por R$500.000. Considerando apenas esses fatos, assinale a opção que indica o saldo do ativo imobilizado da joalheria.",
@@ -228,7 +248,8 @@
       "D": "R$2.100.000."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "Somente os imóveis usados na própria atividade da entidade compõem o ativo imobilizado: a loja de vendas (R$900.000) e o escritório administrativo (R$500.000), totalizando R$1.400.000. O imóvel alugado a terceiros (R$700.000) deve ser classificado como propriedade para investimento, e não como imobilizado, por não ser utilizado na produção ou no fornecimento de bens e serviços da própria entidade."
   },
   {
     "question": "Em 31/12/2023, a Cia Lua apresentava os seguintes saldos em seu ativo: Aplicações financeiras com vencimento em 720 dias: ...... R$70.000; Clientes com previsão de recebimento em 380 dias: ...... R$60.000; Disponibilidades: ...... R$50.000; Estoques com previsão de venda em até 180 dias: ...... R$40.000; Perdas estimadas com crédito de liquidação duvidosa: ...... R$6.000; Perdas estimadas com desvalorização de estoque: ......R$8.000. Assinale a opção que indica o saldo do ativo circulante em 31/12/2023.",
@@ -239,7 +260,8 @@
       "D": "R$136.000."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "Somam-se ao ativo circulante as disponibilidades (R$50.000) e os estoques líquidos da perda estimada com desvalorização (R$40.000 − R$8.000 = R$32.000), totalizando R$82.000. As aplicações financeiras com vencimento em 720 dias e os clientes com prazo de 380 dias ultrapassam o exercício social subsequente e não integram o circulante; a perda estimada com créditos de liquidação duvidosa refere-se a uma conta de clientes já classificada fora do circulante."
   },
   {
     "question": "De acordo com a NBC TG 26 (RS) – Apresentação das Demonstrações Contábeis, além dos itens requeridos em outras normas, a demonstração do resultado do período deve incluir as rubricas a seguir, com exceção de uma. Assinale-a.",
@@ -250,7 +272,8 @@
       "D": "Ganhos e perdas decorrentes do desreconhecimento de ativos financeiros mensurados pelo custo amortizado."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "A distribuição do resultado do período é matéria tratada na Demonstração das Mutações do Patrimônio Líquido (ou na Demonstração de Lucros ou Prejuízos Acumulados), não sendo uma rubrica exigida na demonstração do resultado. Já os custos de financiamento, a parcela de equivalência patrimonial e os ganhos/perdas com desreconhecimento de ativos financeiros são itens que a NBC TG 26 exige que constem na DRE."
   },
   {
     "question": "Leia o fragmento a seguir: Resultado abrangente é a mutação que ocorre no _____, durante um período que resulta de transações e outros eventos que não sejam derivados de transações com os sócios na sua qualidade de proprietários. Assinale a opção que completa corretamente a lacuna do fragmento.",
@@ -261,7 +284,8 @@
       "D": "patrimônio líquido"
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "explanation": "Por definição da Estrutura Conceitual, resultado abrangente é a mutação ocorrida no patrimônio líquido durante um período, decorrente de transações e outros eventos que não envolvam transações com os sócios na condição de proprietários (aportes e distribuições)."
   },
   {
     "question": "Uma empresa que exerce a atividade de auditoria independente elabora a sua Demonstração dos Fluxos de Caixa de acordo com o método indireto. Para o cálculo do lucro ajustado, a empresa deve adicionar ao lucro líquido, como ajuste, a despesa de",
@@ -272,7 +296,8 @@
       "D": "depreciação dos ativos imobilizados."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "No método indireto da Demonstração dos Fluxos de Caixa, ajusta-se o lucro líquido pelos itens que, no período, ainda não representaram desembolso efetivo de caixa. Encargos de salários apropriados pelo regime de competência, mas ainda não pagos, geram aumento do passivo de salários a pagar, exigindo que esse valor seja somado ao lucro líquido para se apurar o caixa gerado pelas atividades operacionais."
   },
   {
     "question": "Uma empresa que atua na atividade de perícia contábil apresentou as seguintes receitas em 2023: Prestação de serviços: ...... R$200.000; Venda de ativo imobilizado: ...... R$120.000; Equivalência Patrimonial: ...... R$50.000; Financeiras: ......R$30.000. Assinale a opção que indica o valor adicionado recebido em transferência da empresa de acordo com a Demonstração do Valor Adicionado da empresa.",
@@ -283,7 +308,8 @@
       "D": "R$320.000."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "explanation": "A prestação de serviços (R$200.000) e a venda do ativo imobilizado (R$120.000) somam R$320.000, valor associado à geração de riqueza pela própria atividade da empresa no período de 2023, distinto dos valores de equivalência patrimonial e de receitas financeiras, que se relacionam a rendimentos obtidos de outras entidades."
   },
   {
     "question": "A Cia A é controladora da Cia B mediante participação societária equivalente a 90% do capital social da Cia B. No balanço patrimonial, a participação dos não controladores deve ser apresentada",
@@ -294,7 +320,8 @@
       "D": "no patrimônio líquido, no balanço patrimonial consolidado."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "A participação de não controladores (participação minoritária) não constitui uma obrigação exigível e, por isso, não deve ser apresentada no passivo; trata-se de uma parcela do patrimônio líquido pertencente a sócios que não integram o grupo controlador, refletindo a visão de entidade econômica adotada na elaboração das demonstrações contábeis do grupo."
   },
   {
     "question": "As Cias Alfa e Beta apresentavam os seguintes balanços patrimoniais em 31/12/2023: [Cia Alfa: Caixa 650.000, Terrenos 250.000, Investimentos (Cia Beta) 400.000, Total 1.300.000, Capital Social 1.300.000; Cia Beta: Caixa 400.000, Total 400.000, Capital Social 400.000]. Em 10/01/2024, a Cia Beta adquiriu terreno que pertencia à Cia Alfa, por R$280.000, à vista. Assinale a opção que indica os valores de mensuração do terreno, em 31/01/2024, no balanço patrimonial individual da Cia Beta e no balanço patrimonial consolidado, respectivamente.",
@@ -305,7 +332,8 @@
       "D": "R$280.000 e R$280.000."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "Nas demonstrações contábeis individuais, os ativos são registrados pelo valor pelo qual foram efetivamente adquiridos pela entidade; já no processo de consolidação, elimina-se o lucro não realizado decorrente de operações entre empresas do mesmo grupo econômico, de modo que o ativo retorne, na ótica consolidada, ao seu custo histórico original antes da transferência interna."
   },
   {
     "question": "Uma sociedade empresária apresenta em seu balanço patrimonial itens monetários em moeda estrangeira. De acordo com a NBC TG 02 (R3) - Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis, esses itens devem ser convertidos utilizando-se a taxa de câmbio",
@@ -316,7 +344,8 @@
       "D": "estimada para a data de vencimento de tais itens monetários."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "De acordo com a NBC TG 02 (R3), os itens monetários em moeda estrangeira devem ser convertidos para a moeda funcional pela taxa de câmbio de fechamento vigente na data do balanço, e não pela taxa da transação original, por uma taxa média ou por uma taxa estimada, pois tais itens ficam sujeitos a variações cambiais que devem ser reconhecidas no resultado do período."
   },
   {
     "question": "Em janeiro de 2024, Joana adquiriu ingresso para um show musical que aconteceria em 11/02/2024. O show estava agendado para começar às 18 horas, mas só teve início às 22 horas. Joana precisou sair às 21 horas, de modo que não assistiu ao show. Por conta do atraso, Joana entrou na justiça contra os organizadores do show, pedindo a devolução do preço do ingresso, que havia custado R$400, e uma indenização por danos morais, de R$1.000. Os advogados dos organizadores do show julgaram que a necessidade de pagamento decorrente da perda da causa por danos morais era possível, enquanto a perda da causa pela devolução do preço do ingresso, era provável. Assinale a opção que indica o valor da provisão reconhecida pelos organizadores do show, devido à causa de Joana.",
@@ -327,7 +356,8 @@
       "D": "R$1.400."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "explanation": "Da ação judicial movida por Joana decorrem dois pedidos: a devolução do valor do ingresso, de R$400, cuja perda foi avaliada pelos advogados como provável, e a indenização por danos morais, de R$1.000, cuja perda foi avaliada como possível. Somando os valores envolvidos nos dois pedidos da causa, chega-se ao montante de R$1.400."
   },
   {
     "question": "Em relação aos ativos, no Balanço Patrimonial de uma entidade, assinale a afirmativa correta, de acordo com a Lei nº 6.404/76 e alterações.",
@@ -338,7 +368,8 @@
       "D": "No circulante estão as disponibilidades, os direitos realizáveis no curso do exercício social subsequente e as aplicações de recursos em despesas do exercício seguinte."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "O texto reproduz o conceito legal de participações permanentes em outras sociedades e de direitos de qualquer natureza não classificáveis no ativo circulante, previsto no art. 179 da Lei nº 6.404/76 para o grupo de contas do ativo não circulante que reúne esse tipo de aplicação de recursos."
   },
   {
     "question": "Uma sociedade empresária apresentava os seguintes saldos relacionados ao capital social em 31/12/2023: Capital autorizado: ...... R$500.000; Capital a integralizar: ...... R$40.000; Capital a subscrever: ......R$80.000. Assinale a opção que indica o capital social realizado da sociedade empresária em 31/12/2023.",
@@ -349,7 +380,8 @@
       "D": "R$540.000."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "O capital autorizado (R$500.000) representa o limite estatutário de emissão de ações; descontando-se o capital ainda não subscrito pelos sócios (R$80.000), obtém-se o capital subscrito (R$420.000); e descontando-se deste o capital subscrito ainda não integralizado (R$40.000), chega-se ao capital social efetivamente realizado (integralizado) pelos sócios."
   },
   {
     "question": "Em relação às contas apresentadas no balanço patrimonial de uma entidade, avalie se as seguintes contas são de natureza devedora: I. Adiantamento a sócio. II. Receitas antecipadas. III. Ações em tesouraria. São, de fato, contas de natureza devedora",
@@ -360,7 +392,8 @@
       "D": "II e III, somente."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "O adiantamento a sócio (I) é uma conta de ativo (direito a receber), de natureza devedora. As ações em tesouraria (III) também têm natureza devedora, por funcionarem como conta retificadora do patrimônio líquido, cuja natureza normal é credora. Já as receitas antecipadas (II) constituem passivo (obrigação de prestar serviço ou entregar bem), de natureza credora, não se enquadrando no grupo de contas devedoras."
   },
   {
     "question": "Em 01/01/2024, Clara matriculou seus filhos em aulas de natação, por meio de pacote semestral de R$4.200, pagos à vista. Clara acordou com a escola de natação que seus filhos não frequentariam as aulas no mês de abril, de modo que o pacote teria validade até 31/07/2024. As crianças iniciaram as aulas em 01/01. Assinale a opção que indica a receita contabilizada pela escola de natação em janeiro de 2024, de acordo com o Regime de Competência.",
@@ -371,7 +404,8 @@
       "D": "R$4.200."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "Pelo regime de competência, a receita deve ser reconhecida na proporção em que o serviço é efetivamente prestado. Como o pacote de R$4.200 corresponde a seis meses efetivos de aulas (de janeiro a julho, excluído abril), a receita mensal proporcional é de R$700, e as crianças já haviam iniciado as aulas em 01/01, mês em que tem início a prestação do serviço contratado."
   },
   {
     "question": "De acordo com a NBC TG 46 (R2) – Mensuração do Valor Justo, a mensuração do valor justo presume que o ativo ou o passivo é trocado em uma transação não forçada entre participantes do mercado para a venda do ativo ou a transferência do passivo na data de mensuração nas condições atuais de mercado. Na ausência de mercado principal, a mensuração do valor justo presume que a transação para a venda do ativo ocorre no mercado",
@@ -382,7 +416,8 @@
       "D": "onde está localizada a mão de obra relacionada à produção."
     },
     "discipline": "Princípios de Contabilidade e Normas Brasileiras de Contabilidade",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "Na ausência de mercado principal para o ativo ou passivo, a NBC TG 46 determina que a mensuração do valor justo considere o mercado mais vantajoso, isto é, aquele que maximiza o valor a ser recebido pela venda do ativo (ou minimiza o valor a ser pago na transferência do passivo), líquido dos custos de transporte e de transação envolvidos."
   },
   {
     "question": "Em 01/01/2022, a Editora XYZ adquiriu, por R$540.000, os direitos autorais de um livro por seis anos, a partir dessa data. Em 31/12/2022, a Editora estimou que o valor recuperável dos direitos, a partir dessa data, era de R$470.000. Assinale a opção que indica a amortização acumulada dos direitos autorais em 31/12/2023, antes da realização do teste de recuperabilidade, considerando que a editora segue as normas contábeis de contabilidade brasileiras.",
@@ -393,7 +428,8 @@
       "D": "R$188.000."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "A editora amortiza os direitos autorais linearmente à razão de R$540.000 / 6 anos = R$90.000 por ano. Ao final de 2022, o valor contábil (R$450.000) ainda era inferior ao valor recuperável estimado (R$470.000), de modo que nenhuma perda por desvalorização precisou ser reconhecida naquele momento, e a amortização de 2023 seguiu a mesma sistemática, totalizando a amortização acumulada dos dois primeiros anos antes do novo teste de recuperabilidade."
   },
   {
     "question": "Relacione os tipos de gastos a seguir elencados com seus respectivos conceitos. 1. Custo 2. Despesa 3. Investimento ( ) Gasto ativado em função de sua vida útil ou de benefícios atribuíveis a períodos futuros. ( ) Gasto relativo ao consumo de recursos utilizados na produção de outros bens ou serviços. ( ) Gasto relativo a bem ou serviço consumido direta ou indiretamente para obtenção de receitas, manutenção da entidade e remuneração do capital de terceiros. Assinale a opção que mostra a relação correta, na ordem apresentada.",
@@ -404,7 +440,8 @@
       "D": "3 – 2 – 1."
     },
     "discipline": "Contabilidade de Custos",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "O gasto ativado em função de sua vida útil ou de benefícios econômicos futuros é um investimento (3); o gasto relativo ao consumo de recursos utilizados na produção de bens ou serviços é um custo (1); e o gasto relativo a bem ou serviço consumido para obtenção de receitas, manutenção da entidade e remuneração de capital de terceiros é uma despesa (2). A sequência correta é, portanto, 3 – 1 – 2."
   },
   {
     "question": "Um estúdio de pilates oferece apenas aulas individuais. Todas as suas operações são realizadas à vista. O preço da hora-aula é de R$200. Já o custo variável por aula referente ao pagamento dos instrutores é de R$120. Além disso, o estúdio paga, mensalmente, o salário da secretária e o do contador que são, respectivamente, de R$3.000 e R$6.000. Já a depreciação mensal dos aparelhos utilizados é de R$400. O estúdio ainda incorre e paga a despesa mensal de aluguel, que é de R$5.000. O ponto de equilíbrio financeiro do estúdio, em número de aulas, é:",
@@ -415,7 +452,8 @@
       "D": "180."
     },
     "discipline": "Contabilidade de Custos",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "O ponto de equilíbrio financeiro desconsidera os gastos fixos que não representam desembolso de caixa, como a depreciação. Os custos fixos pagos em caixa (secretária, contador e aluguel) somam R$14.000 mensais que, divididos pela margem de contribuição unitária de R$80 (R$200 de preço menos R$120 de custo variável do instrutor), indicam quantas aulas são necessárias para cobrir as saídas de caixa do estúdio."
   },
   {
     "question": "Uma relojoaria vende um determinado tipo de relógio por R$800 cada. Além disso, o seu ponto de equilíbrio é de 400 unidades de relógio. Em maio de 2024, a receita apurada pela loja foi de R$500.000. A margem de segurança da relojoaria em maio de 2024 foi de",
@@ -426,7 +464,8 @@
       "D": "64,00%."
     },
     "discipline": "Contabilidade de Custos",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "A receita no ponto de equilíbrio equivale ao preço unitário multiplicado pela quantidade de equilíbrio (R$800 × 400 = R$320.000). Como a receita apurada em maio de 2024 foi de R$500.000, a margem de segurança mede o quanto as vendas efetivas superam, percentualmente, essa receita de equilíbrio, com base na fórmula (Receita atual − Receita de equilíbrio) / Receita atual."
   },
   {
     "question": "Em 31/12/2023, o passivo de uma sociedade empresária era de R$400.000, já o seu patrimônio líquido era de R$600.000. O indicador de endividamento geral da sociedade empresária na data era:",
@@ -437,7 +476,8 @@
       "D": "0,67."
     },
     "discipline": "Contabilidade Gerencial",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "O índice de endividamento geral é obtido pela divisão do passivo total (capital de terceiros) pelo ativo total. Como o ativo total corresponde à soma do passivo (R$400.000) com o patrimônio líquido (R$600.000), ou seja, R$1.000.000, o índice resulta em R$400.000 / R$1.000.000 = 0,40."
   },
   {
     "question": "Em janeiro de 2024, Camila estava planejando viajar a Paris, em junho. Em janeiro, Camila pagou antecipadamente os passeios e a hospedagem, que custaram R$2.000 e R$4.000, respectivamente. Os valores não eram reembolsáveis. Em maio de 2024, Camila tentau comprar a sua passagem, que estava custando R$20.000. O valor era muito mais caro do que o esperado por ela. Deste modo, Camila desistiu de viajar. Assinale a opção que indica o valor classificado como “custo perdido”, na situação.",
@@ -448,7 +488,8 @@
       "D": "R$26.000."
     },
     "discipline": "Contabilidade Gerencial",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "Custo perdido (sunk cost) é aquele já incorrido e que não pode ser recuperado, independentemente da decisão futura tomada. Os R$2.000 dos passeios e os R$4.000 da hospedagem, pagos antecipadamente e não reembolsáveis, totalizam R$6.000 e já haviam sido desembolsados antes da decisão de não viajar, caracterizando-se como custo perdido; o valor da passagem (R$20.000) nunca chegou a ser pago, não se qualificando como tal."
   },
   {
     "question": "Um supermercado apresenta os seguintes prazos médios: - de estocagem: 4 dias. - de recebimento de clientes: 20 dias. - de pagamento a fornecedores: 30 dias. O ciclo financeiro do supermercado é favorável em",
@@ -459,7 +500,8 @@
       "D": "24 dias."
     },
     "discipline": "Contabilidade Gerencial",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "O ciclo operacional corresponde à soma dos prazos médios de estocagem e de recebimento (4 + 20 = 24 dias). Como o prazo médio de pagamento a fornecedores é de 30 dias, superior ao ciclo operacional, o supermercado consegue financiar parte de sua operação com recursos dos fornecedores, resultando em um ciclo financeiro favorável de 30 − 24 = 6 dias."
   },
   {
     "question": "Um ente público realizou o reconhecimento, a título de doação, de três imóveis para funcionamento de cinco unidades de saúde pública. Após enquadrar o reconhecimento da transação como uma “Receita sem Contrarrestação”, a contabilidade procedeu: (1) a verificação dos benefícios econômicos futuros e potencial de serviços associados ao ativo; e (2) a mensuração do valor justo dos imóveis em conformidade com as características qualitativas e observância das restrições da informação contábil. De acordo com a NBC TSP 01 – Receita sem Contrarrestação e com o Manual de Contabilidade Aplicado ao Setor Público (MCASP), a contrapartida, no patrimônio público, do reconhecimento dos imóveis no ativo deverá ser classificada como",
@@ -470,7 +512,8 @@
       "D": "receita de capital."
     },
     "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "Segundo a NBC TSP 01 e o MCASP, o reconhecimento de ativos recebidos sem contraprestação (como doações de imóveis) tem como contrapartida no patrimônio público uma variação patrimonial aumentativa (VPA), que representa o aumento do patrimônio líquido decorrente do ingresso do recurso, independentemente de haver ou não o correspondente ingresso financeiro."
   },
   {
     "question": "Após um incêndio que comprometeu permanentemente três andares do imóvel em que funciona a sede administrativa, um ente público observou que a perda dos benefícios econômicos futuros ou potencial de serviços do ativo superava o reconhecimento sistemático da depreciação lançada mensalmente. Em cumprimento ao Manual de Contabilidade Aplicado ao Setor Público (MCASP) e às Norma Brasileira de Contabilidade Aplicada ao Setor Público (NBC TSP), o procedimento contábil para representação do fenômeno nas atuais condições ocorrerá por meio de",
@@ -481,7 +524,8 @@
       "D": "redução ao valor recuperável."
     },
     "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "explanation": "Quando a perda de benefícios econômicos futuros ou potencial de serviços de um ativo decorre de um evento extraordinário (como um incêndio) e supera o desgaste normal já refletido pela depreciação sistemática, o registro contábil adequado é a redução ao valor recuperável (impairment), e não a depreciação, a amortização ou a exaustão, que tratam do desgaste ordinário e previsível do ativo."
   },
   {
     "question": "No mês de março de 2024, um grupo de mães acionou uma creche do setor público na Justiça, por não oferecer as refeições apropriadas. As mães pediam o recebimento de R$100.000 a título de indenização. Os advogados contratados pela creche estimaram que a saída de recursos era provável, uma vez que uma causa semelhante foi perdida pela creche no ano anterior. Em 2023, a creche precisão pagar R$80.000 às mães. No entanto, por ser uma causa recorrente, os advogados estimaram que desta vez o desembolso necessário seria de R$90.000. Assinale a opção que indica a provisão para contingências da creche, relacionada à causa.",
@@ -492,7 +536,8 @@
       "D": "R$100.000."
     },
     "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "Havendo estimativa de que a saída de recursos é provável, deve ser reconhecida uma provisão pelo melhor valor estimado para a liquidação da obrigação presente. Como a estimativa mais atual e específica para essa causa é de R$90.000 (e não o valor histórico de R$80.000 pago em processo anterior, nem o valor de R$100.000 pleiteado pelas autoras), esse é o montante da provisão a ser reconhecida."
   },
   {
     "question": "Em relação à estrutura de compliance de uma empresa, avalie se as seguintes afirmativas estão corretas. I. Visa à redução de riscos. II. Sua adoção melhora a transparência do negócio. III. Preserva os controles éticos e de sustentabilidade corporativa. Está correto o que se afirma em",
@@ -503,7 +548,8 @@
       "D": "I, II e III."
     },
     "discipline": "Controladoria",
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "explanation": "As três afirmativas descrevem corretamente os objetivos e benefícios de uma estrutura de compliance: a redução de riscos, a melhoria da transparência do negócio e a preservação dos controles éticos e de sustentabilidade corporativa, sendo todas verdadeiras."
   },
   {
     "question": "Com relação à auditoria de demonstrações contábeis, avalie se afirmativas a seguir são verdadeiras (V) ou falsas (F). ( ) O objetivo da auditoria é aumentar o grau de confiança nas demonstrações contábeis por parte dos usuários. ( ) O objetivo da auditoria é alcançado mediante a expressão de uma opinião pelo auditor sobre se as demonstrações contábeis foram elaboradas, em todos os aspectos relevantes, em conformidade com uma estrutura de relatório financeiro aplicável. ( ) As demonstrações contábeis sujeitas à auditoria são as da entidade, elaboradas pela sua administração, com supervisão geral dos responsáveis pela governança. As afirmativas são, respectivamente,",
@@ -514,7 +560,8 @@
       "D": "V – V – F."
     },
     "discipline": "Auditoria Contábil",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "As três afirmativas refletem os objetivos da auditoria conforme as normas de auditoria (NBC TA 200): aumentar a confiança dos usuários nas demonstrações contábeis, expressar uma opinião sobre sua conformidade com a estrutura de relatório financeiro aplicável e reconhecer que as demonstrações são de responsabilidade da administração, sob supervisão dos responsáveis pela governança."
   },
   {
     "question": "Ao realizar a auditoria independente de uma sociedade empresária, o auditor verificou que não seria possível a obtenção de evidência apropriada e suficiente de auditoria para fundamentar a sua opinião. No entanto, concluiu que os possíveis efeitos de distorções não detectadas sobre as demonstrações contábeis poderiam ser relevantes, mas não generalizados. Nesse caso, o auditor deve expressar uma opinião",
@@ -525,7 +572,8 @@
       "D": "com abstenção."
     },
     "discipline": "Auditoria Contábil",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "Quando o auditor não consegue obter evidência de auditoria apropriada e suficiente, mas conclui que os possíveis efeitos das distorções não detectadas poderiam ser relevantes, porém não generalizados, a norma (NBC TA 705) determina a emissão de opinião com ressalva. A abstenção de opinião seria cabível apenas se os possíveis efeitos fossem, além de relevantes, também generalizados."
   },
   {
     "question": "De acordo com a NBC TP 01 (R1) e NBC PP 01 (R1), avalie as afirmativas a seguir. I. Quando se tratar de laudo pericial contábil assinado por peritos em conjunto, há responsabilidade solidária sobre o referido documento. II. A legislação penal determina responsabilidades e penalidades para o profissional que exerce a função de perito, as quais consistem em multa, indenização e inabilitação. III. A perícia judicial é exercida sob a tutela do Poder Judiciário, ao passo que a perícia extrajudicial é exercida sob a tutela do Poder Executivo ou do Poder Legislativo. IV. O planejamento deve ser revisado e atualizado sempre que fatos novos surjam no decorrer da perícia. Estão corretas apenas as afirmativas",
@@ -536,7 +584,8 @@
       "D": "II, III e IV."
     },
     "discipline": "Perícia Contábil",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "A responsabilidade solidária entre peritos que assinam conjuntamente um laudo (I) e a necessidade de revisão e atualização do planejamento sempre que surgirem fatos novos no curso da perícia (IV) são previstas nas normas de perícia contábil. Já a afirmativa II generaliza indevidamente sanções cíveis e administrativas como se fossem exclusivamente penais, e a afirmativa III atribui de forma incorreta a tutela da perícia extrajudicial aos Poderes Executivo ou Legislativo, o que não corresponde à norma."
   },
   {
     "question": "Em relação à perícia contábil, avalie as afirmativas a seguir. I. O laudo pericial contábil e o parecer pericial contábil devem ser elaborados somente por contador ou pessoa jurídica, se a lei assim permitir, que estejam devidamente registrados e habilitados. II. O perito deve comprovar sua habilitação por intermédio de Certidão de Regularidade Profissional emitida pelos Conselhos Regionais de Contabilidade ou do Cadastro Nacional de Peritos Contábeis do CFC. III. A aprovação no Exame de Qualificação Técnica (EQT) para perito contábil assegura ao contador o registro no Cadastro Nacional de Peritos Contábeis (CNPC) do Conselho Federal de Contabilidade (CFC). Este exame tem por objetivo aferir o nível de conhecimento e a competência técnico-profissional necessários ao contador que pretende atuar na atividade de perícia contábil. Está correto o que se afirma em",
@@ -547,6 +596,7 @@
       "D": "I, II e III."
     },
     "discipline": "Perícia Contábil",
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "explanation": "As três afirmativas são compatíveis com as normas de perícia contábil: o laudo e o parecer periciais devem ser elaborados por contador ou pessoa jurídica habilitados (I); a habilitação do perito é comprovada por Certidão de Regularidade Profissional ou pelo Cadastro Nacional de Peritos Contábeis do CFC (II); e a aprovação no Exame de Qualificação Técnica assegura o registro no CNPC, tendo por objetivo aferir o conhecimento e a competência técnico-profissional do contador que deseja atuar como perito (III)."
   }
 ]

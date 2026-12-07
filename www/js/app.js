@@ -19,7 +19,6 @@ $(document).ready(function () {
     const currentDisciplineName = document.getElementById('current-discipline-name');
     const disciplinesContainer = document.getElementById('disciplines-container');
     const welcomeStartButton = document.getElementById('welcome-start-button');
-    const startButton = document.getElementById('start-button');
     const backButtonWelcome = document.getElementById('back-button-welcome');
     const backButton = document.getElementById('back-button');
     const questionTextElement = document.querySelector('.question-text');
@@ -31,6 +30,8 @@ $(document).ready(function () {
     const questionContainer = document.querySelector('.question-container');
     const scoreValueElement = document.querySelector('.score-value');
     const restartButton = document.querySelector('.restart-button');
+    const explanationContainer = document.getElementById('explanation-container');
+    const explanationTextElement = document.getElementById('explanation-text');
 
     // Inicializar o aplicativo
     async function init() {
@@ -48,11 +49,28 @@ $(document).ready(function () {
 
         // Adicionar event listeners
         welcomeStartButton.addEventListener('click', showDisciplineScreen);
-        startButton.addEventListener('click', startQuiz);
         backButtonWelcome.addEventListener('click', backToWelcomeScreen);
         backButton.addEventListener('click', backToDisciplineSelection);
         nextButton.addEventListener('click', nextQuestion);
         restartButton.addEventListener('click', restartQuiz);
+        optionElements.forEach(option => {
+            option.addEventListener('click', selectOption);
+        });
+
+        document.addEventListener('backbutton', handleHardwareBackButton, false);
+    }
+
+    // Tratar o botão físico/gesto de voltar do Android
+    function handleHardwareBackButton(event) {
+        event.preventDefault();
+
+        if (!quizScreen.classList.contains('hidden') || !scoreScreen.classList.contains('hidden')) {
+            backToDisciplineSelection();
+        } else if (!disciplineScreen.classList.contains('hidden')) {
+            backToWelcomeScreen();
+        } else if (navigator.app) {
+            navigator.app.exitApp();
+        }
     }
 
     // Mostrar tela de seleção de disciplina
@@ -67,24 +85,34 @@ $(document).ready(function () {
         welcomeScreen.classList.remove('hidden');
     }
 
+    // Busca com timeout para não travar aguardando uma rede lenta/instável
+    function fetchWithTimeout(url, timeoutMs = 6000) {
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), timeoutMs);
+        return fetch(url, { signal: controller.signal }).finally(() => clearTimeout(timer));
+    }
+
     // Carregar múltiplos arquivos JSON com fallback local
     async function loadQuestionsArq() {
         const files = [
-            'https://ricardogithubb.github.io/crc_simulado/questions_crc_2021_1.json',
-            'https://ricardogithubb.github.io/crc_simulado/questions_crc_2021_2.json',
-            'https://ricardogithubb.github.io/crc_simulado/questions_crc_2022_1.json',
-            'https://ricardogithubb.github.io/crc_simulado/questions_crc_2022_2.json',
-            'https://ricardogithubb.github.io/crc_simulado/questions_crc_2023_1.json',
-            'https://ricardogithubb.github.io/crc_simulado/questions_crc_2023_2.json',
-            'https://ricardogithubb.github.io/crc_simulado/questions_crc_2024_1.json',
-            'https://ricardogithubb.github.io/crc_simulado/questions_crc_2024_2.json',
-            'https://ricardogithubb.github.io/crc_simulado/questions_crc_2025_1.json'
+            'https://ricardogithubb.github.io/crc_simulado/www/questions/questions_crc_2021_1.json',
+            'https://ricardogithubb.github.io/crc_simulado/www/questions/questions_crc_2021_2.json',
+            'https://ricardogithubb.github.io/crc_simulado/www/questions/questions_crc_2022_1.json',
+            'https://ricardogithubb.github.io/crc_simulado/www/questions/questions_crc_2022_2.json',
+            'https://ricardogithubb.github.io/crc_simulado/www/questions/questions_crc_2023_1.json',
+            'https://ricardogithubb.github.io/crc_simulado/www/questions/questions_crc_2023_2.json',
+            'https://ricardogithubb.github.io/crc_simulado/www/questions/questions_crc_2024_1.json',
+            'https://ricardogithubb.github.io/crc_simulado/www/questions/questions_crc_2024_2.json',
+            'https://ricardogithubb.github.io/crc_simulado/www/questions/questions_crc_2025_1.json',
+            'https://ricardogithubb.github.io/crc_simulado/www/questions/questions_crc_2025_2.json',
+            'https://ricardogithubb.github.io/crc_simulado/www/questions/questions_crc_2026_1.json',
+            'https://ricardogithubb.github.io/crc_simulado/www/questions/questions_crc_2026_2.json'
         ];
 
         try {
-            // tenta buscar remoto
-            const fetchPromises = files.map(file => 
-                fetch(file).then(res => {
+            // tenta buscar remoto (com timeout para cair no fallback local rápido)
+            const fetchPromises = files.map(file =>
+                fetchWithTimeout(file).then(res => {
                     if (!res.ok) throw new Error(`Erro ao carregar ${file}`);
                     return res.json();
                 })
@@ -106,7 +134,10 @@ $(document).ready(function () {
                     'questions/questions_crc_2023_2.json',
                     'questions/questions_crc_2024_1.json',
                     'questions/questions_crc_2024_2.json',
-                    'questions/questions_crc_2025_1.json'
+                    'questions/questions_crc_2025_1.json',
+                    'questions/questions_crc_2025_2.json',
+                    'questions/questions_crc_2026_1.json',
+                    'questions/questions_crc_2026_2.json'
                 ];
 
                 const localPromises = localFiles.map(file =>
@@ -135,7 +166,10 @@ $(document).ready(function () {
             const optionElement = document.createElement('div');
             optionElement.className = 'discipline-option';
             optionElement.textContent = discipline;
-            optionElement.addEventListener('click', () => selectDiscipline(discipline, optionElement));
+            optionElement.addEventListener('click', () => {
+                selectDiscipline(discipline, optionElement);
+                startQuiz();
+            });
             disciplinesContainer.appendChild(optionElement);
         });
 
@@ -143,7 +177,10 @@ $(document).ready(function () {
         const allOption = document.createElement('div');
         allOption.className = 'discipline-option';
         allOption.textContent = "Todas as Disciplinas";
-        allOption.addEventListener('click', () => selectDiscipline(null, allOption));
+        allOption.addEventListener('click', () => {
+            selectDiscipline(null, allOption);
+            startQuiz();
+        });
         disciplinesContainer.appendChild(allOption);
     }
 
@@ -158,7 +195,6 @@ $(document).ready(function () {
         element.classList.add('selected');
 
         selectedDiscipline = discipline;
-        startButton.disabled = false;
     }
 
     // Iniciar o quiz
@@ -194,7 +230,7 @@ $(document).ready(function () {
         }
 
         if (filteredQuestions.length === 0) {
-            alert('Não há questões disponíveis para a disciplina selecionada.');
+            await showAlert('Não há questões disponíveis para a disciplina selecionada.');
             return;
         }
 
@@ -206,10 +242,6 @@ $(document).ready(function () {
         quizScreen.classList.remove('hidden');
 
         loadQuestion();
-
-        optionElements.forEach(option => {
-            option.addEventListener('click', selectOption);
-        });
     }
 
 
@@ -243,6 +275,56 @@ $(document).ready(function () {
         const currentQuestion = filteredQuestions[currentQuestionIndex];
         questionTextElement.textContent = currentQuestion.question;
 
+        const tableContainer = document.getElementById('question-table-container');
+        tableContainer.innerHTML = '';
+
+        let afterTableElement = document.getElementById('after-table-text');
+
+        if (afterTableElement) {
+            afterTableElement.textContent = currentQuestion.afterTableText || '';
+        }
+
+        if (currentQuestion.table && currentQuestion.table.headers && currentQuestion.table.rows) {
+
+            let html = '<table class="table table-bordered table-sm">';
+
+            // Cabeçalho
+            html += '<thead>';
+
+            currentQuestion.table.headers.forEach(headerRow => {
+                html += '<tr>';
+
+                headerRow.forEach(header => {
+                    if (typeof header === 'object') {
+                        html += `<th colspan="${header.colspan || 1}" rowspan="${header.rowspan || 1}">
+                                    ${header.text || ''}
+                                </th>`;
+                    } else {
+                        html += `<th>${header}</th>`;
+                    }
+                });
+
+                html += '</tr>';
+            });
+
+            html += '</thead>';
+
+            // Dados
+            currentQuestion.table.rows.forEach(row => {
+                html += '<tr>';
+
+                row.forEach(value => {
+                    html += `<td>${value}</td>`;
+                });
+
+                html += '</tr>';
+            });
+
+            html += '</tbody></table>';
+
+            tableContainer.innerHTML = html;
+        }
+
         currentQuestionElement.textContent = `Questão ${currentQuestionIndex + 1}`;
 
         // Preencher opções
@@ -259,6 +341,10 @@ $(document).ready(function () {
 
         // Esconder botão próximo
         nextButton.classList.add('hidden');
+
+        // Esconder explicação da questão anterior
+        explanationContainer.classList.add('hidden');
+        explanationTextElement.textContent = '';
     }
 
     // Selecionar uma opção
@@ -294,6 +380,13 @@ $(document).ready(function () {
 
         // Mostrar botão próximo
         nextButton.classList.remove('hidden');
+
+        // Mostrar explicação da resposta correta, se houver
+        const explanation = filteredQuestions[currentQuestionIndex].explanation;
+        if (explanation) {
+            explanationTextElement.textContent = explanation;
+            explanationContainer.classList.remove('hidden');
+        }
 
         saveProgress(); // 🔹 salva após responder
 
@@ -335,8 +428,6 @@ $(document).ready(function () {
 
     // 🔹 Funções utilitárias para salvar e carregar progresso
     function saveProgress() {
-        if (!selectedDiscipline) return;
-
         const progress = {
             discipline: selectedDiscipline,
             currentQuestionIndex,

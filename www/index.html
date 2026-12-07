@@ -14,7 +14,7 @@
     <!-- Cabeçalho fixo -->
     <header class="app-header">
         <div class="container text-center">
-            <h1>CRC Simulado 2025</h1>
+            <h1>CRC Simulado 2027</h1>
         </div>
     </header>
 
@@ -32,8 +32,8 @@
                 <div class="app-logo">
                     <i class="fas fa-graduation-cap"></i>
                 </div>
-                <h1 class="app-title">CRC Simulado 2025</h1>
-                <p class="app-subtitle">Prepare-se para o exame do CRC com questões dos últimos 5 exames</p>
+                <h1 class="app-title">CRC Simulado 2027</h1>
+                <p class="app-subtitle">Prepare-se para o Exame de Suficiência do CRC 2027 com questões das provas de 2021 a 2026, incluindo as duas edições de 2026 (2026.1 e 2026.2).</p>
                 
                 <ul class="features-list">
                     <li><i class="fas fa-check-circle"></i> Questões atualizadas dos últimos exames CRC</li>
@@ -45,7 +45,7 @@
                 <button id="welcome-start-button" class="start-btn">Iniciar Simulado</button>
                 
                 <div class="mt-5">
-                    <p class="text-muted">© 2025 - CRC Questões - Sua preparação para o exame de CRC</p>
+                    <p class="text-muted">© 2026 - CRC Questões - Sua preparação para o exame de CRC</p>
                 </div>
             </div>
         </div>
@@ -58,7 +58,6 @@
                 <div class="disciplines-container" id="disciplines-container">
                     <!-- As opções de disciplina serão geradas pelo JavaScript -->
                 </div>
-                <button id="start-button" class="start-button" disabled>Iniciar Simulado</button>
             </div>
         </div>
         
@@ -77,6 +76,8 @@
                 
                 <div class="question-container">
                     <p class="question-text"></p>
+                    <div id="question-table-container" class="table-responsive mt-3"></div>
+                    <p id="after-table-text" class="mt-3"></p>
                     
                     <div class="options-container">
                         <div class="option" data-option="A">
@@ -96,8 +97,13 @@
                             <div class="option-text"></div>
                         </div>
                     </div>
+
+                    <div id="explanation-container" class="explanation-container hidden">
+                        <div class="explanation-title"><i class="fas fa-lightbulb"></i> Explicação</div>
+                        <p id="explanation-text"></p>
+                    </div>
                 </div>
-                
+
                 <button class="next-button hidden">Próxima</button>
             </div>
         </div>

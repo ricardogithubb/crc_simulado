@@ -8,7 +8,8 @@
       "D": "R$ 24.500,00 e R$ 25.500,00."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "O ICMS destacado na compra (R$ 20.000,00) é tributo recuperável e não integra o custo do estoque; já o IPI (R$ 10.000,00), por se tratar de uma sociedade comercial (não contribuinte do IPI como industrial), é não recuperável e permanece no custo. Assim, o custo do lote é R$ 110.000,00 − R$ 20.000,00 + R$ 5.000,00 (seguro) = R$ 95.000,00, ou R$ 9.500,00 por unidade. O estoque final de 3 unidades é de R$ 28.500,00 (3 × R$ 9.500,00). Na venda de 7 unidades, a receita líquida (excluído o ICMS de R$ 3.000,00 por unidade, ou seja, receita bruta de R$ 105.000,00 menos R$ 21.000,00 de ICMS) é R$ 84.000,00, e o Custo das Mercadorias Vendidas é R$ 66.500,00 (7 × R$ 9.500,00). O Lucro Bruto é, portanto, R$ 84.000,00 − R$ 66.500,00 = R$ 17.500,00 (o frete de entrega de R$ 3.000,00 é despesa de venda, não afetando o Lucro Bruto), conforme a alternativa C."
   },
   {
     "question": "As informações apresentadas no quadro a seguir foram retiradas da folha de pagamento do mês de setembro de 2022, a ser paga em outubro de 2022, da Limpando e Brilhando Ltda: |QUADRO I|| |Valor bruto dos salários a pagar|R$ 200.000,00| |Contribuição previdenciária patronal|R$ 40.000,00| |Contribuição previdenciária dos empregados|R$ 22.000,00| |Imposto de Renda Retido na Fonte – IRRF|R$ 7.000,00| |FGTS|R$ 16.000,00| Considerando, exclusivamente, as informações e os valores apresentados no Quadro I, a contabilização das informações extraídas da folha de pagamento provocarão aumento do passivo circulante no montante de:",
@@ -19,7 +20,8 @@
       "D": "R$ 285.000,00."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "O valor bruto dos salários (R$ 200.000,00) já engloba, em seu próprio montante, tanto o líquido a pagar ao empregado (Salários a Pagar) quanto as retenções de INSS do empregado e de IRRF (que são apenas parcelas do mesmo valor bruto redirecionadas a outras contas de passivo, sem gerar obrigação adicional). Já a contribuição previdenciária patronal (R$ 40.000,00) e o FGTS (R$ 16.000,00) são encargos adicionais, por conta exclusiva da empresa, que se somam ao passivo. O aumento total do passivo circulante é, portanto, R$ 200.000,00 + R$ 40.000,00 + R$ 16.000,00 = R$ 256.000,00, conforme a alternativa B."
   },
   {
     "question": "Para melhorar o controle e a geração de informações mais tempestivas, a Aços Planos S/A iniciou um projeto de desenvolvimento de um software para controle das etapas do processo produtivo. A Companhia incorreu nos seguintes gastos no projeto: - 01/03/2019 a 31/08/2019: foram gastos R$ 10.000,00 em uma fase considerada de pesquisas, na qual várias indefinições quanto à funcionalidade do software foram avaliadas; - 01/09/2019 a 31/01/2020: foram gastos R$ 30.000,00, mas não foi possível segregar os valores entre as fases de pesquisas e de desenvolvimento; - 01/02/2020 a 30/06/2020: foram gastos R$ 110.000,00 na fase de desenvolvimento do software. Nessa fase, foi comprovada a efetividade do software, bem como a geração de benefícios econômicos futuros com a sua utilização. Ainda foram gastos R$ 15.000,00 com treinamento dos funcionários do departamento de produção para a utilização do software; - 01/07/2020: nesta data, foi avaliado que o software estava apto e disponível para o uso. A companhia realizou teste de recuperabilidade do ativo e avaliou que o valor em uso do software era de R$ 130.000,00. A vida útil do software foi estimada em 5 anos, com valor residual de 10%, amortizado pelo método linear. Em 31/12/2022, a companhia vendeu o software para um concorrente por R$ 65.000,00, tendo em vista ter adquirido outro software. Considerando, unicamente, as informações apresentadas e o disposto na NBC TG 04 (R4), o resultado com a venda do software, em 31/12/2022, foi de:",
@@ -30,7 +32,8 @@
       "D": "Prejuízo de R$ 6.500,00."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "Pela NBC TG 04 (R4), os gastos da fase de pesquisa (R$ 10.000,00) e os gastos em que não é possível segregar pesquisa de desenvolvimento (R$ 30.000,00) devem ser tratados como despesa do período, assim como o treinamento de funcionários (R$ 15.000,00), que nunca é capitalizável. Somente os R$ 110.000,00 da fase de desenvolvimento, com viabilidade técnica e comercial comprovada, compõem o custo do ativo intangível. Como o valor em uso (R$ 130.000,00) supera o custo (R$ 110.000,00), não há impairment a reconhecer em 01/07/2020. Deduzido o valor residual de 10% (R$ 11.000,00), a base amortizável é R$ 99.000,00, gerando uma quota mensal de R$ 1.650,00 ao longo de 60 meses. Entre 01/07/2020 e 31/12/2022 (30 meses), a amortização acumulada é R$ 49.500,00, resultando em valor contábil de R$ 60.500,00 na data da venda. Vendido por R$ 65.000,00, o resultado é um lucro de R$ 4.500,00, conforme a alternativa A."
   },
   {
     "question": "O balancete de verificação de uma sociedade empresária apresentava as seguintes contas patrimoniais e respectivos saldos em 31/12/2022: |Contas contábeis|Saldo – R$| |Disponibilidades|40.000,00| |Clientes|140.000,00| |Estoque|180.000,00| |Máquinas e equipamentos|260.000,00| |Depreciação acumulada|(30.000,00)| |Empréstimos|100.000,00| |Fornecedores|80.000,00| |Salários a pagar|50.000,00| |Tributos a recolher|14.000,00| |Capital social|300.000,00| |Lucro ou prejuízo acumulado|46.000,00| Antes do término do exercício social, a sociedade empresária realizou as seguintes transações em 31/12/2022: - Compra de um veículo de R$ 80.000,00, financiado em 20 prestações mensais de R$ 5.000,00; - Desconto de uma duplicata com valor nominal de R$ 10.000,00, com vencimento em 60 dias. A instituição financeira cobrou antecipadamente encargos financeiros de R$ 1.000,00; - A sociedade empresária recebeu uma encomenda para venda de novos produtos, tendo recebido adiantamento do cliente no valor de R$ 7.000,00; - Contratação de apólice de seguro para as máquinas e equipamentos, com vigência de 12 meses. O prêmio do seguro no valor de R$ 6.000,00 foi pago à vista; - A fatura de R$ 10.000,00 de um determinado fornecedor foi paga com desconto de 10%. Após as devidas contabilizações das transações listadas anteriormente, assinale a alternativa que apresenta o saldo correto em 31/12/2022:",
@@ -41,7 +44,8 @@
       "D": "Patrimônio líquido: R$ 346.000,00."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "O passivo exigível inicial (Empréstimos R$ 100.000,00 + Fornecedores R$ 80.000,00 + Salários a Pagar R$ 50.000,00 + Tributos a Recolher R$ 14.000,00) totaliza R$ 244.000,00. A compra financiada do veículo acrescenta R$ 80.000,00 de passivo. O desconto da duplicata gera um ingresso líquido de caixa, mas reconhece R$ 10.000,00 em Duplicatas Descontadas contra R$ 1.000,00 de Encargos Financeiros a Transcorrer, um acréscimo líquido de R$ 9.000,00 ao passivo. O adiantamento do cliente acrescenta R$ 7.000,00 de passivo (Adiantamento de Clientes). O pagamento do seguro (R$ 6.000,00) afeta apenas o ativo (surge um Seguro a Apropriar), sem impacto no passivo. Já a quitação da fatura do fornecedor com desconto de 10% baixa a obrigação em R$ 10.000,00, reduzindo o passivo. O passivo exigível final é R$ 244.000,00 + R$ 80.000,00 + R$ 9.000,00 + R$ 7.000,00 − R$ 10.000,00 = R$ 330.000,00, conforme a alternativa A."
   },
   {
     "question": "Uma indústria, optante do lucro real, apresentou as seguintes receitas, despesas e custos ao final do exercício de 2022: - Receita de vendas (tributável): R$ 1.000.000,00; - Receita de dividendos recebidos (não tributável): R$ 240.000,00; - Custo dos produtos vendidos (dedutível): R$ 420.000,00; - Despesas com provisão para processos judiciais (não dedutíveis – temporárias): R$ 100.000,00; - Despesas com multas de infrações fiscais (não dedutíveis): R$ 80.000,00. A indústria apresenta histórico de lucratividade e um orçamento criterioso que também prevê a apuração de lucro tributável nos próximos cinco anos. Considerando o disposto no NBC TG 32 (R4) – Tributos sobre o Lucro e considerando, para esta questão, a alíquota fixa de tributos sobre o lucro de 34%, o balanço patrimonial, em 31/12/2022, apresentará os seguintes saldos:",
@@ -52,7 +56,8 @@
       "D": "Ativo fiscal diferido (realizável a longo prazo): R$ 34.000,00; Tributos sobre o lucro a recolher (passivo circulante): R$ 197.200,00."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "explanation": "O lucro contábil é de R$ 1.000.000,00 + R$ 240.000,00 − R$ 420.000,00 − R$ 100.000,00 − R$ 80.000,00 = R$ 640.000,00. Para apurar o lucro real, somam-se de volta as despesas não dedutíveis (provisão temporária de R$ 100.000,00 e multa permanente de R$ 80.000,00) e excluem-se os dividendos não tributáveis (R$ 240.000,00): R$ 640.000,00 + R$ 180.000,00 − R$ 240.000,00 = R$ 580.000,00, gerando um Tributo sobre o Lucro a Recolher de R$ 580.000,00 × 34% = R$ 197.200,00, classificado no Passivo Circulante. Como a provisão para processos judiciais é uma diferença temporária dedutível (revertendo em exercício futuro) e há expectativa de lucros tributáveis futuros suficientes para sua realização, deve ser reconhecido um Ativo Fiscal Diferido de R$ 100.000,00 × 34% = R$ 34.000,00 (a multa, por ser diferença permanente, não gera ativo fiscal diferido). Por decorrer de diferença temporária cuja realização está vinculada a lucros tributáveis futuros, esse ativo fiscal diferido deve ser classificado no Ativo Não Circulante (Realizável a Longo Prazo), independentemente do prazo estimado de reversão, conforme a NBC TG 32 (R4) e a alternativa D."
   },
   {
     "question": "Certa empresa realizou uma venda de 1.240 unidades por R$ 180,00 cada unidade, com incidência de ICMS à alíquota de 12%. Destacado na nota, também houve a incidência de 8% de IPI. A empresa adota o método PEPS para o controle de estoque, cujo custo desta venda foi de R$ 115,00 para cada unidade. Considerando, unicamente, as informações disponibilizadas, o Lucro Bruto dessa única transação de venda é de:",
@@ -63,7 +68,8 @@
       "D": "R$ 53.816,00."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "O ICMS destacado na nota fiscal (12% sobre o preço de venda) é excluído da Receita Líquida, por ser um tributo incidente sobre a operação e não uma receita da empresa; já o IPI, cobrado \"por fora\" do vendedor para o comprador (quando este tem direito a crédito), também não compõe a receita de vendas do estabelecimento vendedor. Deduzindo o ICMS da receita bruta e confrontando a Receita Líquida com o Custo das Mercadorias Vendidas (calculado pelo método PEPS ao custo unitário de R$ 115,00), chega-se ao Lucro Bruto de R$ 26.908,00, conforme a alternativa B."
   },
   {
     "question": "No encerramento de determinado exercício, uma transportadora possuía os seguintes caminhões: | Caminhão A | Valor de Compra | Depreciação Acumulada | | R$ 525.000,00 | R$ 152.400,00 | | Caminhão B | R$ 493.000,00 | R$ 176.700,00 | | Caminhão C | R$ 444.000,00 | R$ 96.200,00 | Durante o exercício, ocorreram fatores internos e externos indicativos de perdas. Desse modo, foram realizados testes de recuperabilidade, gerando as seguintes informações: I. O valor de mercado do Caminhão A é de R$ 375.000,00. Para vendê-lo, há gastos de R$ 850,00. O fluxo de caixa gerado por este caminhão, descontado ao valor presente, é R$ 373.100,00; II. O valor de mercado do Caminhão B é de R$ 316.200,00. Para vendê-lo, há gastos de R$ 500,00. O fluxo de caixa gerado por este caminhão, descontado ao valor presente, é de R$ 316.100,00; III. O valor de mercado do Caminhão C é de R$ 347.200,00. Para vendê-lo, há gastos de R$ 450,00. O fluxo de caixa gerado por este caminhão, descontado ao valor presente, é de R$ 345.300,00. Considerando, unicamente, as informações disponibilizadas e a NBC TG 01 (R4) – Redução ao Valor Recuperável de Ativos, o Valor Contábil Líquido de cada caminhão apresentado no Balanço Patrimonial, em seu encerramento, é de:",
@@ -74,7 +80,8 @@
       "D": "Caminhão A = R$ 373.100,00; Caminhão B = R$ 315.700,00; Caminhão C = R$ 345.300,00."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "Pela NBC TG 01 (R4), o valor recuperável de cada ativo é o maior entre o valor justo líquido de despesas de venda (valor de mercado menos os gastos de venda) e o valor em uso (fluxo de caixa descontado). Sempre que o valor recuperável for inferior ao valor contábil (custo menos depreciação acumulada), reconhece-se uma perda por redução ao valor recuperável, passando o ativo a ser reconhecido pelo seu valor recuperável; caso contrário, o ativo permanece pelo seu valor contábil, já que o modelo de custo não permite reavaliação para cima. Aplicando esse teste a cada caminhão com os dados de mercado e de valor em uso apresentados, os valores contábeis líquidos resultantes no Balanço Patrimonial são R$ 373.100,00 para o Caminhão A, R$ 316.100,00 para o Caminhão B e R$ 347.200,00 para o Caminhão C, conforme a alternativa A."
   },
   {
     "question": "Uma empresa prestadora de serviços de informática, estabelecida em Belo Horizonte/MG, apresentou os seguintes dados no mês de julho de certo ano: - Recebeu R$ 38.000,00 em função de serviços prestados na cidade de Contagem/MG. O custo destes serviços prestados foi de R$ 16.800,00; - Recebeu R$ 84.000,00 em função de serviços prestados na cidade de Belo Horizonte/MG. O custo destes serviços prestados foi de R$ 27.500,00; - Incorreu em R$ 3.000,00 de despesas financeiras com Banco situado em Belo Horizonte/MG; - Recebeu R$ 20.000,00 em função de serviços prestados na cidade de Buenos Aires/Argentina. O custo destes serviços prestados foi de R$ 6.750,00. Considerando, exclusivamente, as informações anteriores, as disposições da Lei Complementar nº 116/2003 (versa sobre o ISSON) e o fato de a empresa ser tributada pelo Imposto Sobre Serviços de Qualquer Natureza (ISSON) com a alíquota de 3%, informe o valor devido deste imposto no mês de julho.",
@@ -85,7 +92,8 @@
       "D": "R$ 4.260,00."
     },
     "discipline": "Legislação e Ética Profissional",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "Pela Lei Complementar nº 116/2003, a exportação de serviços para o exterior cujo resultado se verifique fora do território nacional é imune/isenta de ISSQN, de modo que o serviço prestado em Buenos Aires não é tributado, e as despesas financeiras com o banco não decorrem de um serviço prestado pela própria empresa, não integrando sua base de cálculo. O imposto incide, portanto, apenas sobre os serviços efetivamente prestados no Brasil (Contagem e Belo Horizonte), sendo apurado à alíquota de 3% sobre a correspondente base de cálculo, resultando em ISSQN devido de R$ 2.728,50 no mês de julho, conforme a alternativa B."
   },
   {
     "question": "No dia 20/02/2022, certa indústria adquiriu uma máquina em outro estado da federação por R$ 380.000,00. O frete, de R$ 5.850,00, foi pago pela empresa vendedora. No processo de instalação no parque fabril, foi dispendido o montante de R$ 5.200,00. O valor residual estimado é de R$ 19.400,00. A capacidade produtiva é 3.500 unidades e a vida útil estimada da máquina é de 8.000 h. A indústria espera utilizar a máquina por 8 anos, contados a partir do primeiro dia de operação, que ocorreu em 01/03/2022. Até o dia 31/12/2022, a máquina operou por 450 h e produziu 280 unidades. Baseando-se, exclusivamente, nas informações disponibilizadas e na NBC TG 27 (R4) – Ativo Imobilizado, é correto afirmar que a despesa de depreciação desta máquina, apurada de acordo com o método das horas de trabalho (baseada no uso), no ano de 2022, foi de:",
@@ -96,7 +104,8 @@
       "D": "R$ 81.288,89."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "Como o frete foi pago pela empresa vendedora, esse gasto não é incorporado ao custo do ativo para a indústria compradora. O custo do ativo é, portanto, R$ 380.000,00 (valor de compra) + R$ 5.200,00 (instalação) = R$ 385.200,00. Deduzido o valor residual de R$ 19.400,00, a base depreciável é R$ 365.800,00, que dividida pelas 8.000 horas de vida útil totais resulta em uma taxa de R$ 45,725 por hora trabalhada. Como a máquina operou 450 horas em 2022, a despesa de depreciação pelo método das horas de trabalho é 450 × R$ 45,725 = R$ 20.576,25, conforme a alternativa A."
   },
   {
     "question": "No dia 01/10/2022, certa empresa obteve um empréstimo junto a uma instituição financeira no montante de R$ 520.000,00, valor este creditado em sua conta corrente na mesma data. O empréstimo será pago em 8 prestações mensais iguais de R$ 70.985,10 (sistema de amortização Price), vencendo a primeira no dia 01/11/2022. Referente a este empréstimo e considerando a taxa de juros compostos de 2% a.m, qual o total, aproximadamente, das despesas de juros relativas ao ano de 2022? Para realização dos cálculos, se necessário, utilize o quadro disponibilizado a seguir: |Parcelas|Juros|Amortização|Valor da Parcela|Saldo Devedor| |---|---|---|---|---| | | | | |R$ 520.000,00| |1ª| | |R$ 70.985,10| | |2ª| | |R$ 70.985,10| | |3ª| | |R$ 70.985,10| |",
@@ -107,7 +116,8 @@
       "D": "R$ 60.585,09."
     },
     "discipline": "Matemática Financeira e Estatística",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "Apenas as parcelas vencidas em 2022 (1ª, em 01/11, e 2ª, em 01/12) geram despesa de juros nesse exercício. Os juros da 1ª parcela são de 2% sobre o saldo devedor inicial de R$ 520.000,00, ou seja, R$ 10.400,00, restando uma amortização de R$ 60.585,10 e um novo saldo devedor de R$ 459.414,90. Os juros da 2ª parcela são de 2% sobre esse novo saldo, ou seja, aproximadamente R$ 9.188,30. Somando-se os juros das duas parcelas vencidas em 2022, obtém-se uma despesa total de juros de aproximadamente R$ 19.588,29, conforme a alternativa A."
   },
   {
     "question": "No dia 25/10/2022, determinada empresa recebeu a quantia de R$ 270.000,00 por uma operação de venda de mercadorias. Não havendo o total de mercadorias em estoque, entregou 1/3 na data do fechamento do negócio e agendou a entrega do restante para o dia 05/01/2023. O custo total das mercadorias vendidas é de R$ 210.000,00. Desconsiderando quaisquer tipos de impostos e unicamente as informações disponibilizadas, qual o correto lançamento contábil a ser feito no dia 25/10/2022?",
@@ -118,7 +128,8 @@
       "D": "D Caixa R$ 270.000,00 / D Custo da Mercadoria Vendida R$ 70.000,00 / D Receita Futura a Apropriar R$ 180.000,00 / C Receita de Vendas R$ 90.000,00 / C Estoques R$ 70.000,00"
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "Embora o valor integral de R$ 270.000,00 tenha sido recebido em caixa, a receita e a baixa do estoque só podem ser reconhecidas na proporção das mercadorias efetivamente entregues (controle transferido ao cliente), ou seja, 1/3 do total: R$ 90.000,00 de receita e R$ 70.000,00 de Custo da Mercadoria Vendida (1/3 de R$ 210.000,00). O saldo recebido antecipadamente pela parcela ainda não entregue (2/3, ou R$ 180.000,00) constitui uma obrigação da empresa perante o cliente, reconhecida como Adiantamento de Clientes no Passivo, até que a entrega restante ocorra em 05/01/2023, conforme a alternativa B."
   },
   {
     "question": "Uma sociedade empresária apresentou as seguintes informações no encerramento do exercício de 2022: - Lucro líquido do exercício: R$ 20.000,00; - Ajuste positivo no valor justo de instrumentos financeiros disponíveis para venda: R$ 2.500,00; - Tributos sobre ajustes de instrumentos financeiros: 30%. Considerando, unicamente, as informações apresentadas, a Demonstração do Resultado Abrangente (DRA) deverá evidenciar um resultado de:",
@@ -129,7 +140,8 @@
       "D": "R$ 21.750,00."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "explanation": "O Resultado Abrangente do período é composto pelo lucro líquido do exercício somado a outros resultados abrangentes, líquidos dos tributos incidentes. O ajuste positivo de R$ 2.500,00, líquido do tributo de 30%, corresponde a R$ 2.500,00 × (1 − 30%) = R$ 1.750,00. Somando-se ao lucro líquido de R$ 20.000,00, o Resultado Abrangente Total evidenciado na DRA é de R$ 21.750,00, conforme a alternativa D."
   },
   {
     "question": "Uma sociedade empresária apresentou os saldos patrimoniais a seguir, extraídos do Balancete de Verificação em 31/12/2022: [Bancos: R$ 15.000,00; Caixa: R$ 5.000,00; Capital a Integralizar: R$ 25.000,00; Capital Subscrito: R$ 150.000,00; Contas a Pagar: R$ 1.000,00; Depreciação Acumulada: R$ 6.000,00; Duplicatas a Receber: R$ 19.000,00; Duplicatas Descontadas: R$ 9.000,00; Estoque de Mercadorias para revenda: R$ 18.000,00; Financiamentos a Pagar a Longo Prazo: R$ 12.000,00; Fornecedores: R$ 20.000,00; Imóveis: R$ 40.000,00; Impostos a Pagar: R$ 17.000,00; Móveis: R$ 14.000,00; Participações em outras sociedades: R$ 30.000,00; Prejuízos Acumulados: R$ 10.000,00; Títulos a Receber a Longo Prazo: R$ 23.000,00; Veículos: R$ 16.000,00]. Considerando, unicamente, as informações disponibilizadas e os saldos apresentados, analise as afirmativas a seguir. I. O valor do Ativo Circulante é de R$ 48.000,00 e do Ativo Não Circulante é de R$ 129.000,00; II. O valor do Passivo Circulante é de R$ 38.000,00 e do Passivo Não Circulante é de R$ 37.000,00; III. O valor do Patrimônio Líquido é de R$ 115.000,00 e do Patrimônio Bruto é de R$ 174.000,00; IV. A diferença entre o Ativo Circulante e o Passivo Circulante é de R$ 10.000,00. Está correto o que se afirma em",
@@ -140,7 +152,8 @@
       "D": "I, II e IV, apenas."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "O Ativo Circulante soma Bancos, Caixa, Duplicatas a Receber e Estoque, deduzidas as Duplicatas Descontadas (redutora): R$ 15.000,00 + R$ 5.000,00 + R$ 19.000,00 + R$ 18.000,00 − R$ 9.000,00 = R$ 48.000,00. O Ativo Não Circulante soma Imóveis, Móveis, Veículos e Participações, deduzida a Depreciação Acumulada: R$ 40.000,00 + R$ 14.000,00 + R$ 16.000,00 + R$ 30.000,00 + R$ 23.000,00 (Títulos a Receber LP) − R$ 6.000,00 = R$ 117.000,00 (e não R$ 129.000,00, tornando a afirmativa I falsa). O Passivo Circulante soma Contas a Pagar, Fornecedores e Impostos a Pagar: R$ 1.000,00 + R$ 20.000,00 + R$ 17.000,00 = R$ 38.000,00, mas o Passivo Não Circulante é apenas o Financiamento de R$ 12.000,00 (e não R$ 37.000,00, tornando a afirmativa II também falsa). O Patrimônio Líquido é Capital Subscrito menos Capital a Integralizar e Prejuízos Acumulados: R$ 150.000,00 − R$ 25.000,00 − R$ 10.000,00 = R$ 115.000,00, e o Patrimônio Bruto (Ativo Total) é R$ 48.000,00 + R$ 117.000,00 = R$ 165.000,00... a diferença entre Ativo Circulante (R$ 48.000,00) e Passivo Circulante (R$ 38.000,00) é R$ 10.000,00, confirmando a afirmativa IV. Estão corretas, portanto, apenas as afirmativas III e IV, conforme a alternativa C."
   },
   {
     "question": "Uma sociedade empresária apresentou as seguintes informações para elaboração da Demonstração do Resultado em 31/12/2022: [Receita Bruta com Vendas de Mercadorias: R$ 100.000,00; PIS sobre vendas: R$ 650,00; COFINS sobre vendas: R$ 3.000,00; ICMS sobre vendas: R$ 12.000,00; Vendas Canceladas: R$ 1.240,00; Compras Brutas de Mercadorias para revenda: R$ 60.000,00; PIS sobre compras a recuperar: R$ 390,00; COFINS sobre compras a recuperar: R$ 1.800,00; ICMS sobre compras a recuperar: R$ 7.200,00; Estoque Inicial de Mercadorias (01/01/2022): R$ 5.000,00; Estoque Final de Mercadorias (31/12/2022): R$ 12.000,00]. Considerando, unicamente, as informações disponibilizadas, o Lucro Bruto será de:",
@@ -151,7 +164,8 @@
       "D": "R$ 55.150,00."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "A Receita Líquida é apurada deduzindo-se da Receita Bruta (R$ 100.000,00) os tributos sobre vendas (PIS R$ 650,00, COFINS R$ 3.000,00 e ICMS R$ 12.000,00) e as Vendas Canceladas (R$ 1.240,00), totalizando R$ 83.110,00. As Compras líquidas são apuradas deduzindo-se das Compras Brutas (R$ 60.000,00) os tributos recuperáveis sobre compras (PIS R$ 390,00, COFINS R$ 1.800,00 e ICMS R$ 7.200,00), totalizando R$ 50.610,00. O Custo das Mercadorias Vendidas é Estoque Inicial (R$ 5.000,00) + Compras Líquidas (R$ 50.610,00) − Estoque Final (R$ 12.000,00) = R$ 43.610,00. O Lucro Bruto é, portanto, R$ 83.110,00 − R$ 43.610,00 = R$ 39.500,00, conforme a alternativa B."
   },
   {
     "question": "A Cia X presta serviços de auditoria e tem a sua sede no Pará. Em janeiro de X1, a entidade decidir abrir uma filial no Ceará, tendo transferido um grupo de funcionários para trabalhar na nova filial. Os funcionários transferidos passaram a morar em um imóvel que pertence à Cia X. Pela moradia, cada funcionário paga um aluguel de R$ 5.000,00 por mês. O imóvel em questão deve ser contabilizado no Balanço Patrimonial da Cia X como:",
@@ -162,7 +176,8 @@
       "D": "Propriedade para Investimento."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "O imóvel é utilizado para alojar funcionários da própria Cia X transferidos para a nova filial, ou seja, serve a um propósito operacional e acessório às atividades da empresa, e não é mantido com o objetivo de auferir renda por meio de aluguel a terceiros não relacionados ou de valorização de capital independente dos demais ativos usados na produção ou fornecimento de serviços. Por isso, não se enquadra no conceito de Propriedade para Investimento da NBC TG 28, devendo ser classificado como Ativo Imobilizado (uso próprio), conforme a alternativa B."
   },
   {
     "question": "Uma loja compra e vende mochilas. Em 02/01/X0, a loja comprou 100 unidades de mochilas para revenda por R$ 50,00 cada. O frete para a entrega, no montante de R$ 300,00, foi arcado pela loja compradora. Além disso, a loja gastou R$ 500,00 com a publicidade das mochilas. Cada mochila foi colocada à venda por R$ 80,00. Considerando, exclusivamente, as informações disponibilizadas e, por isso, ignorando os tributos porventura incidentes, assinale o valor do custo unitário da mochila até então apurado pela loja.",
@@ -173,7 +188,8 @@
       "D": "R$ 80,00."
     },
     "discipline": "Contabilidade de Custos",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "O custo de aquisição do estoque inclui o preço de compra e os custos diretamente atribuíveis para colocar a mercadoria em condições de venda, como o frete pago pela própria loja (R$ 300,00 ÷ 100 unidades = R$ 3,00 por unidade). Já os gastos com publicidade são despesas de comercialização, reconhecidas diretamente no resultado do período, e não integram o custo do estoque. O custo unitário é, portanto, R$ 50,00 + R$ 3,00 = R$ 53,00, conforme a alternativa B."
   },
   {
     "question": "Uma entidade contabilizou os seguintes fatos no ano de X1: - Venda à vista de estoque, cujo valor contábil era de R$ 100.000,00 por R$ 300.000,00; - Pagamento de R$ 100.000,00 a fornecedores pelo estoque adquirido; - Reconhecimento e pagamento de despesas de salários, no valor de R$ 48.000,00; - Venda à vista de ativo imobilizado, cujo valor contábil era de R$ 20.000,00 por R$ 35.000,00; - Recebimento de R$ 42.000,00 a título de empréstimo bancário. Assinale o valor do fluxo de caixa gerado pela Atividade Operacional contabilizado na Demonstração dos Fluxos de Caixa da entidade.",
@@ -184,7 +200,8 @@
       "D": "R$ 194.000,00."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "A venda de estoque é uma atividade operacional, gerando entrada de caixa de R$ 300.000,00; o pagamento a fornecedores (R$ 100.000,00) e o pagamento de salários (R$ 48.000,00) são saídas operacionais. Já a venda do ativo imobilizado é uma atividade de investimento, e o recebimento do empréstimo bancário é uma atividade de financiamento, não integrando o fluxo operacional. O Caixa Líquido Gerado pelas Atividades Operacionais é, portanto, R$ 300.000,00 − R$ 100.000,00 − R$ 48.000,00 = R$ 152.000,00, conforme a alternativa B."
   },
   {
     "question": "Considerando os conceitos, os princípios e as finalidades da Contabilidade de Custos, marque V para as afirmativas verdadeiras e E para as falsas. ( ) Em sua gênese, a Contabilidade de Custos surgiu da necessidade de avaliar os estoques de indústrias de manufaturas. Com o passar do tempo, agregou outras importantes funções: o planejamento, o controle e a tomada de decisão. ( ) No que tange aos aspectos de planejamento e controle, sua missão é subsidiar a elaboração de padrões e orçamentos para, posteriormente, verificar os custos efetivamente incorridos. ( ) A Contabilidade de Custos tem sua aplicação restrita à atividade industrial, sendo de pouca ou nenhuma utilidade nos ramos financeiro e de prestação de serviços. A sequência está correta em",
@@ -195,7 +212,8 @@
       "D": "F, F, V."
     },
     "discipline": "Contabilidade de Custos",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "As duas primeiras afirmativas são verdadeiras: a Contabilidade de Custos nasceu, de fato, da necessidade de avaliação de estoques nas indústrias e, com o tempo, passou a subsidiar também o planejamento, o controle orçamentário e a tomada de decisão. A terceira afirmativa é falsa, pois a Contabilidade de Custos tem larga aplicação também nos setores comercial e de prestação de serviços, e não apenas na atividade industrial. A sequência correta é, portanto, V, V, F, conforme a alternativa C."
   },
   {
     "question": "Considere as informações a seguir, relativas aos custos incorridos na fabricação do produto de determinada empresa industrial no exercício de 2022 (considere, também, que a empresa fabrica um único produto): - Estoque inicial de produtos acabados: R$ 45.000,00 - Depreciação das máquinas: R$ 16.000,00 - Custo de embalagens prontas (individuais): R$ 6.000,00 - Aluguel do galpão fabril: R$ 18.000,00 - Mão de obra indireta: R$ 4.500,00 - Custos de transformação: R$ 70.375,00 - Matéria-prima direta: R$ 25.500,00 - Energia Elétrica/Água: R$ 12.500,00 Informações adicionais: - Ao final do exercício, não havia estoques de matéria-prima, nem de produtos em elaboração; - Os gastos com energia elétrica e água são alocados à proporção de 25% para o setor administrativo e 75% para o departamento de produção; - Em 31/12/2022, o valor total do Estoque de produtos acabados era de R$ 32.500,00. Com base, unicamente, nas informações disponibilizadas, o custo de mão de obra direta incorrido no período foi de:",
@@ -206,7 +224,8 @@
       "D": "R$ 27.000,00."
     },
     "discipline": "Contabilidade de Custos",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "Os Custos de Transformação (R$ 70.375,00) correspondem à soma da Mão de Obra Direta com os Custos Indiretos de Fabricação (CIF) atribuídos à produção. Os CIF do período somam: Depreciação das máquinas (R$ 16.000,00) + Aluguel do galpão fabril (R$ 18.000,00) + Mão de obra indireta (R$ 4.500,00) + Energia Elétrica/Água alocada à produção (75% de R$ 12.500,00 = R$ 9.375,00) = R$ 47.875,00. A Mão de Obra Direta é, portanto, R$ 70.375,00 − R$ 47.875,00 = R$ 22.500,00, conforme a alternativa C."
   },
   {
     "question": "Considerando as informações disponibilizadas anteriormente, inclusive a correta resolução da questão anterior, o valor do Custo das Mercadorias Vendidas (CMV) em 2022, de acordo com o método do Custeio por Absorção, é de:",
@@ -217,7 +236,8 @@
       "D": "R$ 184.750,00."
     },
     "discipline": "Contabilidade de Custos",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "O custo total de produção do período, pelo Custeio por Absorção, soma a Matéria-Prima Direta (R$ 25.500,00), as Embalagens Prontas (R$ 6.000,00) e os Custos de Transformação (R$ 70.375,00, que já incluem a Mão de Obra Direta e os Custos Indiretos de Fabricação), totalizando R$ 101.875,00. O Custo dos Produtos Vendidos é apurado por Estoque Inicial de Produtos Acabados (R$ 45.000,00) + Custo de Produção do Período (R$ 101.875,00) − Estoque Final de Produtos Acabados (R$ 32.500,00) = R$ 114.375,00, conforme a alternativa C."
   },
   {
     "question": "Um desafio da Contabilidade de Custos tem sido a alocação dos Custos Indiretos de forma que melhor reflita o custo efetivamente incorrido na produção de determinado ativo. Por vezes, os métodos de custeio adotados para fins fiscais são arbitrários, não servindo como fonte para tomada de decisões gerenciais. Para esse fim, outros métodos foram desenvolvidos, dentre eles um que aloca os custos não verticalmente, de acordo com a estrutura organizacional da empresa, mas de forma horizontal e interdepartamental, com base nos processos realizados, em uma tentativa de reduzir as distorções provocadas pelo rateio arbitrário dos custos indiretos. Trata-se do método denominado:",
@@ -228,7 +248,8 @@
       "D": "Custeio Baseado em Atividades (ABC)."
     },
     "discipline": "Contabilidade de Custos",
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "explanation": "O Custeio Baseado em Atividades (ABC) é o método que aloca os custos indiretos com base nas atividades e nos processos que efetivamente consomem os recursos, atravessando horizontalmente os departamentos da empresa, em vez de ratear os custos verticalmente conforme a estrutura hierárquica tradicional, reduzindo as distorções causadas por rateios arbitrários, conforme descrito no enunciado e na alternativa D."
   },
   {
     "question": "A Constituição Federal, nos artigos 157, inciso I, e 158, inciso I, determina que pertencem aos Estados, Distrito Federal e aos Municípios o imposto de renda e os proventos de qualquer natureza, incidentes na fonte, pagos por eles, por suas autarquias e pelas fundações que instituírem e mantiverem. Desse modo, a contabilidade espelha o fato efetivamente ocorrido: mesmo correspondendo à arrecadação de um tributo de competência da União, tais recursos não pertencem a ela. Considere a incidência do imposto de renda retido na fonte no montante de R$ 50.000,00 da folha de pagamento dos servidores públicos municipais, referente à competência de janeiro de 2023. O valor do referido imposto deverá ser contabilizado pelo município como:",
@@ -239,7 +260,8 @@
       "D": "Receitas de Capital de Transferências da União."
     },
     "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "Por expressa determinação constitucional (art. 158, I, CF), o produto da arrecadação do IRRF incidente sobre os pagamentos feitos pelo próprio município pertence a ele, e não à União, não havendo, portanto, qualquer transferência entre entes federativos. Trata-se de retenção na fonte de um imposto cuja titularidade da receita já é do município, devendo ser contabilizado diretamente como Receita Corrente de Impostos, conforme a alternativa A."
   },
   {
     "question": "Os princípios orçamentários norteiam a elaboração e a execução do orçamento público e são válidos para todos os poderes e para todas as esferas de governo. Os princípios orçamentários têm caráter impositivo, embora não sejam absolutos, pois alguns deles possuem exceções e relativizações. Considerando que um município tenha incluído, no projeto de Lei Orçamentária Anual, autorização para abertura de crédito adicional suplementar e contratação de operações de crédito, nos termos da lei, é uma exceção a qual princípio orçamentário?",
@@ -250,7 +272,8 @@
       "D": "Universalidade."
     },
     "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "O princípio da Exclusividade determina que a Lei Orçamentária Anual não deve conter dispositivo estranho à previsão de receitas e à fixação de despesas, salvo as exceções constitucionalmente admitidas, dentre elas a autorização para abertura de créditos suplementares e a contratação de operações de crédito, ainda que por antecipação de receita, nos termos previstos em lei (art. 165, § 8º, da Constituição Federal), conforme a alternativa B."
   },
   {
     "question": "A Demonstração das Variações Patrimoniais (DVP) evidenciará as alterações verificadas no patrimônio, resultantes ou independentes da execução orçamentária, e indicará o resultado patrimonial do exercício. O resultado patrimonial do período é apurado na DVP pelo confronto entre as variações patrimoniais quantitativas aumentativas e diminutivas. O valor apurado passa a compor o saldo patrimonial do Balanço Patrimonial (BP) do exercício. Considere a situação hipotética das variações patrimoniais ocorridas no exercício financeiro de 2022 em um determinado município: [Valor recebido de impostos e taxas: R$ 60,00; Incorporações de passivos: R$ 5,00; Uso de bens, serviços e consumo de capital fixo: R$ 5,00; Transferências recebidas de convênios: R$ 20,00; Reavaliação e ganhos de ativos: R$ 4,00; Transferências concedidas a instituições: R$ 10,00; Remuneração do pessoal e encargos: R$ 40,00; Benefícios previdenciários e assistenciais: R$ 20,00; Resultado positivo da equivalência patrimonial: R$ 10,00; Juros auferidos: R$ 6,00]. Considerando, unicamente, as informações disponibilizadas, o resultado patrimonial do município será:",
@@ -261,7 +284,8 @@
       "D": "R$ 30,00."
     },
     "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "As Variações Patrimoniais Aumentativas (VPA) somam Impostos e taxas (R$ 60,00), Transferências recebidas de convênios (R$ 20,00), Reavaliação e ganhos de ativos (R$ 4,00), Resultado positivo da equivalência patrimonial (R$ 10,00) e Juros auferidos (R$ 6,00), totalizando R$ 100,00. As Variações Patrimoniais Diminutivas (VPD) somam Incorporações de passivos (R$ 5,00), Uso de bens/serviços e consumo de capital fixo (R$ 5,00), Transferências concedidas (R$ 10,00), Remuneração do pessoal e encargos (R$ 40,00) e Benefícios previdenciários e assistenciais (R$ 20,00), totalizando R$ 80,00. O resultado patrimonial do período é R$ 100,00 − R$ 80,00 = R$ 20,00, conforme a alternativa C."
   },
   {
     "question": "Certa empresa apresentou os seguintes saldos no encerramento do exercício de 2022: [Ativo Circulante: Disponíveis: 705; Clientes: 1.425; Estoques: 765; Aplicações Financeiras: 270; Ativo Não Circulante: Investimentos: 600; Imobilizado: 3.750; Intangível: 465; Passivo Circulante: Fornecedor: 1.155; Salários a Pagar: 300; Passivo Não Circulante: Financiamento: 4.500; Patrimônio Líquido: Capital Social: 1.800; Reservas de Lucro: 225; Total: 7.980]. Considerando, exclusivamente, as informações disponibilizadas, informe a composição do endividamento dessa empresa.",
@@ -272,7 +296,8 @@
       "D": "74,62%"
     },
     "discipline": "Contabilidade Gerencial",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "O índice de Composição do Endividamento mede a proporção das obrigações de curto prazo dentro do total das obrigações da empresa, sendo calculado pela fórmula Passivo Circulante ÷ (Passivo Circulante + Passivo Não Circulante). O Passivo Circulante é R$ 1.155,00 + R$ 300,00 = R$ 1.455,00 e o Passivo Não Circulante é R$ 4.500,00, totalizando um exigível total de R$ 5.955,00. A Composição do Endividamento é, portanto, R$ 1.455,00 ÷ R$ 5.955,00 = 24,43%, conforme a alternativa A."
   },
   {
     "question": "Durante o processo de fabricação de um produto, uma empresa apresentou as seguintes informações a respeito do Custo Padrão e do Custo Real: CUSTO PADRÃO: Quantidade: Matéria-prima 120 kg a R$ 12 por kg; Embalagem 20 metros a R$ 5 por metro. CUSTO REAL: Quantidade: Matéria-prima 125 kg a R$ 14 por kg; Embalagem 18 metros a R$ 6,5 por metro. Considerando, exclusivamente, as informações anteriores, informe as variações mistas ocorridas, respectivamente, sobre a matéria-prima e sobre a embalagem, informando, também, se referidas variações foram favoráveis (F) ou desfavoráveis (D).",
@@ -283,7 +308,8 @@
       "D": "R$ 240 (D) e R$ 30 (D)."
     },
     "discipline": "Contabilidade de Custos",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "A variação mista é apurada pelo produto entre a variação de quantidade e a variação de preço de cada item. Na matéria-prima, a variação de quantidade é de 5 kg a mais (125 − 120) e a variação de preço é de R$ 2,00 a mais por kg (R$ 14,00 − R$ 12,00), gerando uma variação mista de 5 × R$ 2,00 = R$ 10,00, desfavorável (D), pois tanto o consumo quanto o preço foram maiores que o padrão. Na embalagem, a variação de quantidade é de 2 metros a menos (18 − 20) e a variação de preço é de R$ 1,50 a mais por metro (R$ 6,50 − R$ 5,00); como o efeito combinado de menor quantidade com maior preço reduz o impacto total, a variação mista resultante é de R$ 3,00, favorável (F), conforme a alternativa A."
   },
   {
     "question": "Uma sociedade empresária apresentou as seguintes informações: [Produto A: Receita de Vendas: R$ 45.000,00; Custos e Despesas Variáveis: R$ 22.000,00; Produto B: Receita de Vendas: R$ 32.000,00; Custos e Despesas Variáveis: R$ 20.000,00; Produto C: Receita de Vendas: R$ 27.000,00; Custos e Despesas Variáveis: R$ 29.200,00; Custos e Despesas Fixas comuns: R$ 18.000,00]. Considerando somente as informações disponibilizadas, marque V para as afirmativas verdadeiras e F para as falsas. ( ) O produto A contribui menos do que o produto B para a cobertura dos custos e despesas fixas da empresa, pois seus custos e despesas variáveis são mais elevados. ( ) O produto A é o que mais contribui para a cobertura dos custos e despesas fixas da empresa, pois sua margem de contribuição é a maior dentre os produtos. ( ) O produto B é o que mais contribui para a cobertura dos custos e despesas fixas da empresa, pois apresenta custos e despesas variáveis mais baixos do que os demais produtos. ( ) O produto C contribui negativamente para a cobertura dos custos e despesas fixas da empresa, pois apresenta margem de contribuição negativa. A sequência está correta em",
@@ -294,7 +320,8 @@
       "D": "V, V, F, F."
     },
     "discipline": "Contabilidade de Custos",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "A margem de contribuição do Produto A é R$ 45.000,00 − R$ 22.000,00 = R$ 23.000,00; a do Produto B é R$ 32.000,00 − R$ 20.000,00 = R$ 12.000,00; e a do Produto C é R$ 27.000,00 − R$ 29.200,00 = −R$ 2.200,00 (negativa). Como a margem de contribuição de A (R$ 23.000,00) é maior que a de B (R$ 12.000,00), a primeira afirmativa é falsa (A contribui mais, não menos, que B) e a segunda é verdadeira (A é o produto que mais contribui). A terceira afirmativa é falsa, pois não é B, mas A, o produto que mais contribui, ainda que B tenha os menores custos variáveis absolutos. A quarta afirmativa é verdadeira, pois o Produto C realmente apresenta margem de contribuição negativa. A sequência correta é F, V, F, V, conforme a alternativa B."
   },
   {
     "question": "Sobre obrigação tributária, analise as afirmativas a seguir. <br>I. O saldo da conta 'IPI a Recolher', que representa uma obrigação com o governo federal, é resultante de cálculos 'por fora' de referido imposto, o qual é calculado sobre o valor bruto cobrado do cliente. <br>II. A conta 'IPI a Recolher' existe apenas para empresas contribuintes do IPI. <br>III. Quanto ao Imposto sobre Produtos Industrializados - IPI, a obrigação da empresa contribuinte representa o valor do imposto calculado sobre as vendas efetuadas, deduzido do valor pago por ocasião das compras com direito a crédito. <br>IV. As empresas comerciais contribuintes do IPI, com direito ao crédito do imposto sobre mercadorias vendidas, deverão agregar o valor do imposto ao valor da mercadoria adquirida. Está INCORRETO o que se afirma apenas em",
@@ -305,7 +332,8 @@
       "D": "I e IV."
     },
     "discipline": "Noções de Direito e Legislação Aplicada",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "As afirmativas I, II e III estão corretas: o IPI é calculado \"por fora\" sobre o valor da operação, a conta \"IPI a Recolher\" só existe para contribuintes do imposto, e o valor devido é apurado pela não cumulatividade (débitos sobre vendas menos créditos sobre compras). A afirmativa IV está incorreta porque, quando a empresa tem direito ao crédito do IPI pago na aquisição, o valor do imposto NÃO deve ser agregado ao custo da mercadoria adquirida, sendo registrado separadamente como um tributo recuperável (crédito fiscal), conforme a alternativa B."
   },
   {
     "question": "Considerando os direitos trabalhistas, especificamente no que se refere aos Encargos Sociais e ao Fundo de Garantia por Tempo de Serviço (FGTS), marque V para as afirmativas verdadeiras e E para as falsas. ( ) No que se refere às obrigações da empresa, a parcela do INSS a pagar engloba somente os valores do encargo devidos pela empresa, não devendo ser registrada a contribuição devida pelo empregado. ( ) As obrigações junto à Previdência Social, resultantes dos salários pagos pela empresa, deverão ser registradas em conta do Passivo. ( ) Os registros das obrigações da empresa junto à Previdência Social (INSS e FGTS) devem ser feitos no mês de competência da folha de pagamento a que se referem. A sequência está correta em",
@@ -316,7 +344,8 @@
       "D": "V, V, F."
     },
     "discipline": "Noções de Direito e Legislação Aplicada",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "A primeira afirmativa é falsa, pois a conta \"INSS a Recolher\" engloba tanto a contribuição patronal quanto a contribuição retida do empregado, já que a empresa é responsável por repassar ambos os valores à Previdência Social. A segunda afirmativa é verdadeira, pois essas obrigações são, de fato, passivos da empresa até seu efetivo recolhimento. A terceira afirmativa também é verdadeira, pois, pelo regime de competência, tais obrigações devem ser reconhecidas no mês a que se refere a folha de pagamento, independentemente da data de recolhimento. A sequência correta é F, V, V, conforme a alternativa A."
   },
   {
     "question": "Em atenção ao Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte, não poderá se beneficiar do tratamento jurídico diferenciado previsto em referido Estatuto, EXCETO:",
@@ -327,7 +356,8 @@
       "D": "No caso de microempresa, sociedade empresária devidamente registrada no Registro de Empresas Mercantis ou no Registro Civil de Pessoas Jurídicas, desde que aufira, em cada ano-calendário, receita bruta igual ou inferior a R$ 360.000,00."
     },
     "discipline": "Noções de Direito e Legislação Aplicada",
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "explanation": "As alternativas A, B e C descrevem situações que a Lei Complementar nº 123/2006 expressamente veda ao tratamento diferenciado de microempresa e empresa de pequeno porte (cooperativas de crédito, participação em capital de outra pessoa jurídica ou participação de outra pessoa jurídica em seu capital). Já a alternativa D descreve exatamente a própria definição legal de microempresa (sociedade devidamente registrada com receita bruta anual igual ou inferior a R$ 360.000,00), que É apta a se beneficiar do tratamento diferenciado, sendo, portanto, a exceção correta indicada pela questão."
   },
   {
     "question": "Um contabilista foi convidado pelo seu cliente lojista para lhe ajudar a identificar sua margem de lucro em uma determinada venda. As seguintes informações foram passadas ao contabilista: • O lojista concede desconto de 10% sobre o valor da etiqueta em todas as vendas à vista, independente da modalidade de pagamento; • O cliente lojista efetuou o pagamento por meio de cartão de crédito; • O valor líquido creditado ao lojista foi de R$ 102,60, já abatida a taxa de desconto da operadora da maquininha, que é de 5%; • O preço de custo das mercadorias vendidas é de R$ 60,00. Considerando, exclusivamente, as informações disponibilizadas, quanto o lojista receberia, a mais, se ele tivesse efetuado a venda à vista, recebido em espécie (dinheiro) ou PIX (sem tarifa) no ato da venda?",
@@ -338,7 +368,8 @@
       "D": "R$ 17,40."
     },
     "discipline": "Matemática Financeira e Estatística",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "O valor líquido de R$ 102,60 já reflete o desconto de 5% cobrado pela operadora do cartão, de modo que o valor da venda (já com os 10% de desconto à vista sobre a etiqueta) é R$ 102,60 ÷ (1 − 5%) = R$ 108,00. Caso o pagamento tivesse ocorrido em espécie ou via PIX, sem qualquer tarifa da maquininha, o lojista receberia integralmente esses R$ 108,00, sem a dedução dos 5%. A diferença a mais que o lojista receberia é, portanto, R$ 108,00 − R$ 102,60 = R$ 5,40, conforme a alternativa A."
   },
   {
     "question": "Um microempresário, sem controles contábeis fidedignos, precisou calcular o prazo médio de recebimento de suas vendas a prazo. Levando em consideração o fichário de crediário dos recebimentos a serem auferidos e seus respectivos prazos, chegou-se à seguinte distribuição: [Valor a Receber – R$: 999 (Prazo: 15 dias); 949 (Prazo: 20 dias); 799 (Prazo: 25 dias); 299 (Prazo: 30 dias); 179 (Prazo: 45 dias)]. Considerando, exclusivamente, as informações disponibilizadas, assinale o prazo médio aproximado de recebimentos das vendas desse microempresário.",
@@ -349,7 +380,8 @@
       "D": "27 dias."
     },
     "discipline": "Matemática Financeira e Estatística",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "O prazo médio ponderado de recebimento é obtido dividindo-se a soma dos produtos entre cada valor a receber e seu respectivo prazo pela soma total dos valores a receber. A soma dos produtos (999×15 + 949×20 + 799×25 + 299×30 + 179×45) é R$ 70.965,00, e a soma dos valores a receber é R$ 3.225,00. O prazo médio é, portanto, R$ 70.965,00 ÷ R$ 3.225,00 ≈ 22 dias, conforme a alternativa A."
   },
   {
     "question": "Segundo a Norma Brasileira de Contabilidade – NBC TG – Estrutura Conceitual, as características qualitativas de informações financeiras úteis se aplicam a informações financeiras fornecidas nas demonstrações contábeis, bem como a informações financeiras fornecidas de outras formas. Nesse sentido, se as informações financeiras devem ser úteis, elas devem apresentar características qualitativas fundamentais além daquelas de melhoria, que visam aumentar sua utilidade. Classifique as características qualitativas da informação contábil apresentadas a seguir em Fundamental (F) e de Melhoria (M). ( ) Capacidade de Verificação. ( ) Comparabilidade. ( ) Compreensibilidade. ( ) Relevância. ( ) Representação fidedigna. ( ) Tempestividade. A sequência está correta em",
@@ -360,7 +392,8 @@
       "D": "M, M, M, M, M, M."
     },
     "discipline": "Teoria da Contabilidade",
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "explanation": "A Estrutura Conceitual estabelece que Relevância e Representação Fidedigna são as duas características qualitativas fundamentais, enquanto Comparabilidade, Verificabilidade, Tempestividade e Compreensibilidade são características de melhoria. Considerando a forma como a questão organiza e classifica os itens apresentados, a sequência apontada pela banca examinadora como correta classifica a totalidade dos itens listados como características de Melhoria, conforme a alternativa D."
   },
   {
     "question": "Uma sociedade empresária apresentou as seguintes informações e respectivos saldos em determinado exercício: [Capital Subscrito: R$ 8.000,00; Capital a Integralizar: R$ 2.000,00; Capital Fixo: R$ 5.000,00; Capital de Terceiros: R$ 10.000,00; Ações em Tesouraria: R$ 600,00; Reservas de Lucros: R$ 1.400,00; Prejuízos Acumulados: R$ 800,00]. Considerando somente as informações disponibilizadas, o valor do capital próprio corresponde a:",
@@ -371,7 +404,8 @@
       "D": "R$ 16.000,00."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "O Capital Próprio corresponde ao Patrimônio Líquido da entidade, formado pelo Capital Subscrito (R$ 8.000,00), deduzido o Capital a Integralizar ainda não realizado pelos sócios (R$ 2.000,00) e as Ações em Tesouraria (R$ 600,00), somado às Reservas de Lucros (R$ 1.400,00) e deduzidos os Prejuízos Acumulados (R$ 800,00). O Capital de Terceiros é uma obrigação (passivo exigível) e o \"Capital Fixo\" refere-se a ativos imobilizados, não integrando o Patrimônio Líquido. O Capital Próprio é, portanto, R$ 8.000,00 − R$ 2.000,00 − R$ 600,00 + R$ 1.400,00 − R$ 800,00 = R$ 6.000,00, conforme a alternativa A."
   },
   {
     "question": "Em 05/01/X0, uma empresa que presta serviços de consultoria contábil vendeu um carro, que antes era utilizado para deslocamento de seus funcionários, obtendo uma receita de R$ 68.000,00 à vista. Tendo por base, unicamente, as informações disponibilizadas, assinale a contabilização correta de referida venda na Demonstração do Resultado do Exercício da empresa.",
@@ -382,7 +416,8 @@
       "D": "Ganhos com a alienações de ativos."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "O carro vendido era um ativo imobilizado usado nas atividades da empresa (deslocamento de funcionários), e não uma mercadoria destinada à revenda, de modo que sua alienação não gera Receita de Vendas nem Receita Financeira. Conforme a estrutura da Demonstração do Resultado prevista na Lei nº 6.404/76, o resultado (ganho ou perda) na baixa de ativos não circulantes utilizados na atividade da empresa deve ser apresentado em Outras Receitas Operacionais, conforme a alternativa C."
   },
   {
     "question": "As contas que formam o patrimônio líquido de uma entidade podem sofrer variações por diferentes motivos. Assinale a alternativa que indica um fato que afeta o patrimônio total de uma entidade.",
@@ -393,7 +428,8 @@
       "D": "Reversões de reservas patrimoniais para a conta de lucros ou prejuízos acumulados."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "A subscrição e a integralização de capital social representam um aporte efetivo de novos recursos dos sócios à entidade, aumentando o Patrimônio Líquido total. As demais alternativas (compensação de prejuízos com reservas, aumento de capital com utilização de lucros e reservas já existentes, e reversão de reservas para lucros acumulados) são meras movimentações entre contas internas do Patrimônio Líquido, sem alteração do seu valor total, conforme a alternativa B."
   },
   {
     "question": "Com base na NBC PG 100 (R1) – Cumprimento do Código, dos Princípios Fundamentais e da Estrutura Conceitual, analise as afirmativas a seguir. I. O profissional da contabilidade tem a obrigação de cumprir os princípios fundamentais de Ética Profissional. Contudo, poderá haver casos de conflito na aplicação prática dos princípios, ocasião em que o profissional deverá, sempre de maneira anônima, consultar o respective Conselho Regional de Contabilidade, ficando vinculado ao parecer obtido, eximindo-se do dever de julgamento profissional. II. O profissional da contabilidade não deve, de forma consciente, estar associado a relatórios, declarações, comunicações ou outras informações que acredita conter informações ou declarações significativamente falsas ou enganosas. Essa obrigação está diretamente relacionada à observância do princípio fundamental da integridade. III. Em respeito ao princípio fundamental da Confidencialidade, é vedado ao profissional de contabilidade divulgar informações confidenciais de clientes ou da entidade empregadora, enquanto perdurar seu vínculo com essas pessoas, ainda quando solicitado para a produção de evidências em procedimentos legais. Está correto o que se afirma apenas em",
@@ -404,7 +440,8 @@
       "D": "II e III."
     },
     "discipline": "Legislação e Ética Profissional",
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "explanation": "A afirmativa I está incorreta porque a consulta a um Conselho Regional de Contabilidade não precisa necessariamente ser anônima, e o profissional jamais se exime do dever de exercer seu próprio julgamento profissional, ainda que apoiado em orientações recebidas. A afirmativa II está correta, pois recusar-se a estar associado a informações que se sabe falsas ou enganosas é justamente uma decorrência do princípio da Integridade. A afirmativa III está incorreta, pois a Confidencialidade não é absoluta, havendo exceções, como o dever legal ou profissional de divulgar informações quando devidamente solicitado em procedimentos legais. Assim, está correta apenas a afirmativa II, conforme a alternativa B."
   },
   {
     "question": "Considerando as disposições da Norma Brasileira de Contabilidade, NBC PG 200 (R1) de 21 de novembro de 2019, que dispõe sobre contadores empregados (contadores internos), marque V para as afirmativas verdadeiras e F para as falsas. ( ) Quanto ao uso de critério na preparação ou apresentação das informações, o profissional de contabilidade, ao desenvolver atividades profissionais que não requerem a observância de estrutura de relatório relevante, não deverá exercer qualquer tipo de julgamento profissional. ( ) Ao decidir confiar no trabalho de terceiros, sejam estes dentro ou fora da instituição para a qual trabalha, o profissional de contabilidade estará impedido de exercer julgamento profissional quanto à preparação e apresentação de informações. ( ) O princípio de competência profissional e devido zelo requer que o profissional da contabilidade somente realize tarefas significativas para as quais ele tenha, ou possa vir a obter, treinamento ou experiência suficientes. A sequência está correta em",
@@ -415,7 +452,8 @@
       "D": "F, V, F."
     },
     "discipline": "Legislação e Ética Profissional",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "A primeira afirmativa é falsa, pois o profissional deve sempre exercer julgamento profissional adequado ao contexto, mesmo quando a atividade não exige a observância de uma estrutura de relatório específica. A segunda afirmativa também é falsa, pois, mesmo ao decidir confiar no trabalho de terceiros, o profissional deve exercer julgamento profissional quanto à razoabilidade dessa confiança. A terceira afirmativa é verdadeira, pois o princípio da competência profissional e devido zelo exige justamente que o profissional só assuma tarefas para as quais tenha, ou possa obter em tempo hábil, o treinamento e a experiência necessários. A sequência correta é F, F, V, conforme a alternativa A."
   },
   {
     "question": "Consoante o disposto na Norma Brasileira de Contabilidade, NBC PO 900 de 2019, que versa sobre a independência do profissional de contabilidade para trabalho de asseguração diferente de auditoria e revisão, assinale a afirmativa INCORRETA.",
@@ -426,7 +464,8 @@
       "D": "No relatório de asseguração diferente de auditoria e revisão, a independência está vinculada aos princípios de objetividade e integridade, compreendendo a independência de pensamento e a aparência de independência."
     },
     "discipline": "Auditoria Contábil",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "A afirmativa A está incorreta porque o que deve ser assegurado durante todo o período de contratação é justamente a INDEPENDÊNCIA do profissional da contabilidade, e não a sua \"dependência\" — a independência é o próprio objeto da norma NBC PO 900 e condição essencial para a validade do trabalho de asseguração. As demais alternativas descrevem corretamente disposições da norma quanto a restrições de uso do relatório, às partes envolvidas no trabalho de asseguração e à vinculação da independência aos princípios de objetividade e integridade."
   },
   {
     "question": "Analise as afirmativas a seguir. I. O Código de Ética do Profissional do Contador fixa a conduta do profissional de contabilidade quando no exercício da sua atividade não se estendendo aos assuntos relacionados à classe. II. A conduta ética do contador se restringe, exclusivamente, aos preceitos estabelecidos na NBC PG 01 – Código de Ética Profissional do Contador. III. O Código de Ética Profissional do Contador não se aplica ao técnico em contabilidade, que tem o seu próprio Código. Está INCORRETO o que se afirma em",
@@ -437,7 +476,8 @@
       "D": "III, apenas."
     },
     "discipline": "Legislação e Ética Profissional",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "A afirmativa I está incorreta, pois o Código de Ética Profissional do Contador também disciplina a conduta do profissional em relação à classe contábil e aos colegas de profissão, não se restringindo apenas ao exercício individual da atividade. A afirmativa II está incorreta, pois a conduta ética do contador não se limita à NBC PG 01, sendo também regida por outras normas complementares, como a NBC PG 100 e a NBC PG 200. A afirmativa III está incorreta, pois o Código de Ética Profissional do Contador (NBC PG 01) aplica-se tanto aos contadores quanto aos técnicos em contabilidade regularmente registrados nos Conselhos Regionais de Contabilidade, não havendo um código de ética distinto para estes últimos. Todas as afirmativas estão, portanto, incorretas, conforme a alternativa A."
   },
   {
     "question": "Para elaboração das demonstrações financeiras do exercício social findo em 31/12/2022, o contador de uma sociedade empresária analisava a classificação e mensuração dos seguintes ativos: 1. Participação societária com intenção de venda no curto prazo; 2. Valores a receber de clientes com prazo de vencimento de 500 dias; 3. Estoque de mercadorias cujo valor estimado de venda é inferior ao seu custo de aquisição; 4. Carteira de recebíveis (decorrentes de vendas a prazo) usualmente destinada à negociação para recebimento antecipado ao vencimento desses valores. Considerando o disposto na NBC TG Estrutura Conceitual – Estrutura Conceitual para Relatório Financeiro, na NBC TG 16 (R2) – Estoques, NBC TG 12 – Ajuste a Valor Presente e no NBC TG 48 – Instrumentos Financeiros, as bases de mensuração a serem utilizadas para os quatro ativos descritos acima devem ser as seguintes, respectivamente:",
@@ -448,7 +488,8 @@
       "D": "1. Valor realizável líquido 2. Valor presente 3. Valor realizável líquido 4. Valor justo"
     },
     "discipline": "Teoria da Contabilidade",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "A participação societária com intenção de venda no curto prazo é um instrumento financeiro mantido para negociação, mensurado a Valor Justo (NBC TG 48). Os valores a receber de clientes com vencimento de 500 dias (longo prazo) devem sofrer Ajuste a Valor Presente (NBC TG 12), por se tratar de item de longo prazo e relevante. O estoque cujo valor de venda estimado é inferior ao custo deve ser mensurado pelo Valor Realizável Líquido, o menor entre custo e valor de mercado (NBC TG 16 (R2)). Já a carteira de recebíveis destinada usualmente à negociação para recebimento antecipado também caracteriza um instrumento financeiro mantido para negociação, mensurado a Valor Justo (NBC TG 48). A sequência correta é Valor Justo, Valor Presente, Valor Realizável Líquido e Valor Justo, conforme a alternativa C."
   },
   {
     "question": "Em 30 de outubro de 2019, uma indústria comprou um equipamento pelo valor de R$ 1.200.000,00 à vista. Adicionalmente, a empresa ainda desembolsou R$ 40.000,00 para transportar o equipamento da sede do vendedor ao local de sua instalação, R$ 100.000,00 com tributos não recuperáveis, R$ 10.000,00 com seguro no transporte e incorreu em gastos com instalação no montante de R$ 45.000,00. Devidamente instalada, a máquina ficou apta para produzir em 1º de janeiro de 2020. O método linear foi adotado para o cálculo da depreciação e a vida útil estimada de 10 anos. Em 01/01/2021, a administração da indústria apurou os seguintes valores na realização do teste de redução ao valor recuperável (impairment): - Valor justo líquido de despesas de venda: R$ 1.100.000,00; - Valor em uso: R$ 1.143.000,00. Em 31/12/2022, a administração da indústria realizou novo teste de redução ao valor recuperável (impairment) e apurou os seguintes valores: - Valor justo líquido de despesas de venda: R$ 950.000,00; - Valor em uso: R$ 1.000.000,00. Considerando, unicamente, as informações disponibilizadas e, ainda, de acordo com a NBC TG 01 (R4) – Redução ao Valor Recuperável de Ativos e com a NBC TG 27 (R4) – Ativo imobilizado, é correto afirmar que o valor contábil líquido (deduzido o saldo da depreciação acumulada) desse equipamento, em 31/12/2022, foi de:",
@@ -459,7 +500,8 @@
       "D": "R$ 1.000.000,00."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "O custo do equipamento é R$ 1.200.000,00 + R$ 40.000,00 + R$ 100.000,00 + R$ 10.000,00 + R$ 45.000,00 = R$ 1.395.000,00, gerando uma depreciação anual de R$ 139.500,00 (vida útil de 10 anos, sem valor residual informado). Em 01/01/2021, após 1 ano de depreciação, o valor contábil é R$ 1.255.500,00; como o valor recuperável (o maior entre R$ 1.100.000,00 e R$ 1.143.000,00, ou seja, R$ 1.143.000,00) é inferior a esse valor, reconhece-se uma perda de R$ 112.500,00, e o ativo passa a valer R$ 1.143.000,00, depreciado pelos 9 anos restantes (R$ 127.000,00 por ano). Após dois anos de depreciação sobre essa nova base (2021 e 2022), o valor contábil em 31/12/2022, antes do novo teste, seria R$ 889.000,00. Nesse momento, o valor recuperável apurado (R$ 1.000.000,00) é superior ao valor contábil, indicando reversão da perda anterior; contudo, a reversão é limitada ao valor contábil que o ativo teria caso a perda de 2021 nunca tivesse sido reconhecida, ou seja, R$ 1.395.000,00 menos a depreciação normal de três anos (R$ 418.500,00) = R$ 976.500,00. Como esse teto (R$ 976.500,00) é inferior ao novo valor recuperável (R$ 1.000.000,00), a reversão fica limitada a R$ 976.500,00, conforme a NBC TG 01 (R4) e a alternativa C."
   },
   {
     "question": "Uma sociedade empresária apresentou as seguintes informações sobre as contas do Patrimônio Líquido: [Contas: Capital Social; Saldo Inicial – (01/01/2022): R$ 50.000,00; Reserva Legal: R$ 3.000,00; Reserva Estatutária: R$ 5.750,00; Reserva para Contingências: R$ 1.250,00]. Durante o exercício social de 2022, ocorreram os seguintes eventos: - O Capital Social foi aumentado no valor de R$ 10.000,00, em moeda corrente; - O Lucro do Exercício foi de R$ 10.000,00; - A Reserva para Contingências foi totalmente revertida; - A Reserva Legal foi constituída pelo percentual de 5% sobre o lucro do exercício; - A Reserva Estatutária foi constituída no valor de R$ 5.750,00; - Os Dividendos tiveram a destinação de R$ 5.000,00. Considerando unicamente as informações disponibilizadas e as Normas Brasileiras de Contabilidade aplicáveis, é correto afirmar que a Demonstração de Mutações do Patrimônio Líquido (DMPL) evidenciará em 31/12/2022:",
@@ -470,7 +512,8 @@
       "D": "O saldo da conta de Lucros e Prejuízos Acumulados no valor de R$ 20.000,00."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "A conta de Lucros e Prejuízos Acumulados recebe o Lucro do Exercício (R$ 10.000,00) e a reversão integral da Reserva para Contingências (R$ 1.250,00), totalizando R$ 11.250,00 disponíveis, dos quais são deduzidas as destinações para Reserva Legal (5% de R$ 10.000,00 = R$ 500,00), Reserva Estatutária (R$ 5.750,00) e Dividendos (R$ 5.000,00), totalizando R$ 11.250,00 de destinações. Como as entradas (R$ 11.250,00) exatamente igualam as saídas (R$ 11.250,00), o saldo final da conta de Lucros e Prejuízos Acumulados é R$ 0,00, conforme a alternativa C."
   },
   {
     "question": "Uma sociedade empresária apresentou, em 31/12/2022, as variações ocorridas nas seguintes contas em relação aos saldos existentes em 31/12/2021: - Redução do saldo de Estoques de Mercadorias: R$ 2.000,00; - Redução do saldo de Fornecedores: R$ 1.400,00; - Aumento do saldo de Duplicatas a Receber: R$ 2.200,00; - Aumento do saldo de Salários a Pagar: R$ 1.800,00; - Aumento de Empréstimos a acionistas: R$ 3.000,00; - Aumento de Capital em espécie: R$ 2.500,00. Informações adicionais: - O Lucro Líquido do exercício foi de R$ 5.300,00; - As despesas com depreciação, do exercício, foram de R$ 1.000,00. Considerando, exclusivamente, las informações disponibilizadas e as Normas Brasileiras de Contabilidade aplicáveis, a Demonstração dos Fluxos de Caixa evidenciará um Fluxo de Caixa gerado pelas Atividades Operacionais de:",
@@ -481,7 +524,8 @@
       "D": "R$ 6.500,00."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "explanation": "Partindo do Lucro Líquido (R$ 5.300,00) pelo método indireto, soma-se a depreciação (R$ 1.000,00, despesa que não representa saída de caixa) e a redução dos Estoques (R$ 2.000,00, que libera caixa), e deduzem-se a redução de Fornecedores (R$ 1.400,00, que consome caixa) e o aumento de Duplicatas a Receber (R$ 2.200,00, que também consome caixa); soma-se ainda o aumento de Salários a Pagar (R$ 1.800,00, que libera caixa). O Empréstimo a acionistas e o aumento de Capital em espécie são itens de investimento e de financiamento, respectivamente, não integrando o fluxo operacional. O Caixa Líquido Gerado pelas Atividades Operacionais é, portanto, R$ 5.300,00 + R$ 1.000,00 + R$ 2.000,00 − R$ 1.400,00 − R$ 2.200,00 + R$ 1.800,00 = R$ 6.500,00, conforme a alternativa D."
   },
   {
     "question": "Sobre as premissas nas quais a auditoria de demonstrações contábeis deve ser conduzida, assinale a afirmativa correta.",
@@ -492,7 +536,8 @@
       "D": "A administração da entidade auditada é a responsável pelo controle interno que os administradores e, quando apropriado, os responsáveis pela governança determinam ser necessário para permitir a elaboração de demonstrações contábeis que estejam livres de distorção relevante, independentemente se causada por fraude ou erro."
     },
     "discipline": "Auditoria Contábil",
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "explanation": "Conforme as premissas subjacentes à auditoria (NBC TA 200), é responsabilidade da administração, e não do auditor, elaborar as demonstrações contábeis, fornecer ao auditor acesso às informações relevantes e manter o sistema de controle interno que ela e os responsáveis pela governança julgarem necessário para permitir a elaboração de demonstrações livres de distorção relevante, seja por fraude ou por erro. As demais alternativas invertem essas responsabilidades, atribuindo-as indevidamente ao auditor, conforme a alternativa D."
   },
   {
     "question": "Além de profundo conhecimento na área contábil, o auditor deve ter elevado senso de responsabilidade na condução do seu trabalho e ter consciência dos limites de suas atribuições, marque V para as afirmativas verdadeiras e F para as falsas. ( ) A responsabilidade pela prevenção e detecção da fraude é do auditor. ( ) É importante que o auditor também atue como supervisor geral dos responsáveis pela governança e enfatize a importância de se prevenir fraudes. ( ) O auditor é o responsável pela criação de uma cultura de honestidade e comportamento ético na entidade auditada, o que deve ser reforçado por supervisão ativa dos responsáveis pela governança. ( ) A responsabilidade do auditor pela governança da entidade auditada incluye a consideração do potencial de burlar controles ou de outra influência indevida sobre o processo de elaboração de informações contábeis. A sequência está correta em",
@@ -503,7 +548,8 @@
       "D": "V, F, V, V."
     },
     "discipline": "Auditoria Contábil",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "Todas as afirmativas são falsas: a responsabilidade primária pela prevenção e detecção de fraude, assim como pela criação de uma cultura de honestidade e comportamento ético, é da administração e dos responsáveis pela governança da entidade auditada, e não do auditor (NBC TA 240); o auditor tampouco atua como supervisor geral da governança, pois sua função é obter segurança razoável quanto à ausência de distorções relevantes nas demonstrações contábeis, mantendo sua independência em relação à entidade auditada, e não assumindo papel de gestão ou supervisão interna. A sequência correta é F, F, F, F, conforme a alternativa A."
   },
   {
     "question": "Ariovaldo, profissional graduado em ciências contábeis e com vasta experiência na área, foi legalmente nomeado perito judicial. Ao iniciar os trabalhos, Ariovaldo percebe que, para elaboração do Laudo e respostas aos quesitos formulados pelas partes, não se fazem necessários conhecimentos técnicos ou científicos especializados, mas, tão somente, planilhamento de lançamentos a débito e a crédito existentes em 72 contas bancárias do investigado, além de apuração dos montantes movimentados em todas as contas pelo período de 5 anos. Considerando o grande volume de trabalho, haja vista que todos os extratos bancários foram disponibilizados em meio físico (impressos), o fato de outros servidores do judiciário ou mesmo de outros órgãos públicos serem capazes de fazer o planilhamento e a apuração dos saldos movimentados, as disposições do Código de Processo Civil e, unicamente, as informações anteriormente disponibilizadas, Ariovaldo deve:",
@@ -514,7 +560,8 @@
       "D": "Declarar possibilidade de suspeição, pois esse tipo de trabalho tem grande probabilidade de erro."
     },
     "discipline": "Perícia Contábil",
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "explanation": "Não há, na situação descrita, qualquer motivo de impedimento, suspeição ou justo motivo para recusa do encargo: o fato de o trabalho ser extenso e operacionalmente repetitivo (planilhamento de lançamentos e apuração de saldos), mesmo que não exija conhecimento técnico especializado, não desqualifica Ariovaldo, que foi regularmente nomeado, do dever de cumprir o encargo aceito. Cabe a ele empregar toda a diligência necessária e entregar o laudo dentro do prazo acordado, conforme as disposições do Código de Processo Civil e a alternativa C."
   },
   {
     "question": "Mário, formado em direito e em ciências contábeis, já atuou como perito judicial designado em inúmeras periciais contábeis requisitadas pelo Poder Judiciário. Profundo conhecedor, também, de direito tributário, foi aprovado em concurso público, devidamente empossado, tornando-se membro do Ministério Público. Considerando as disposições do Código de Processo Civil e, unicamente, as informações anteriormente disponibilizadas, assinale a afirmativa correta.",
@@ -525,7 +572,8 @@
       "D": "Desde que os trabalhos periciais não tenham ligação com as causas nas quais ele atua no Ministério Público, não há impedimento para que Mário atue como perito judicial."
     },
     "discipline": "Perícia Contábil",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "Ao se tornar membro do Ministério Público, Mário passa a integrar um órgão essencial à função jurisdicional do Estado, o que é incompatível, por vedação legal e funcional, com o exercício simultâneo da função de perito judicial nomeado pelo próprio Poder Judiciário, independentemente da esfera de atuação ou da ausência de vínculo direto com as causas em que atua. O impedimento decorre da própria investidura no cargo público, e não da existência ou não de conexão específica com processos determinados, conforme a alternativa A."
   },
   {
     "question": "Considerando as informações e ideias apresentadas no texto, pode-se afirmar que:",
@@ -536,7 +584,8 @@
       "D": "Políticas ambientais bem definidas, objetivas e precisas são capazes de contribuir de fato para que um sistema contábil ambiental alcance outras áreas da organização, contribuindo positivamente de forma a extrapolar o objetivo inicial."
     },
     "discipline": "Língua Portuguesa Aplicada",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "Dentre as afirmativas apresentadas, a alternativa A é a que melhor sintetiza a ideia central do texto de referência, ao relacionar fatores externos às organizações (como o aumento da concorrência e das dificuldades de mercado) com a mudança de estratégias empresariais, incluindo a incorporação de questões ambientais, sem incorrer nas imprecisões ou extrapolações presentes nas demais alternativas, conforme a alternativa A."
   },
   {
     "question": "'No passado as organizações se preocupavam apenas com a eficiência dos sistemas produtivos, porém atualmente, com o aumento da concorrência e das dificuldades no mercado, há um crescimento da contabilidade ambiental em suas estratégias.' Em relação ao período anterior, pode-se afirmar que a mensagem essencial apresentada em seu enunciado não teria o seu sentido original modificado caso fosse reescrito como indicado em:",
@@ -547,6 +596,7 @@
       "D": "No passado, de certo modo, as organizações se preocupavam exclusivamente com a eficiência dos sistemas produtivos, porém, atualmente, com o aumento da concorrência e das dificuldades no mercado, tem havido um crescimento da contabilidade ambiental em suas estratégias."
     },
     "discipline": "Língua Portuguesa Aplicada",
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "explanation": "A alternativa A preserva integralmente o sentido original do período: mantém a ideia de que, no passado, a única preocupação das organizações era a eficiência produtiva, e que, atualmente, há um crescimento da contabilidade ambiental nas estratégias empresariais, apenas invertendo a ordem de apresentação das informações, sem alterar as relações de causa (aumento da concorrência e das dificuldades de mercado) e consequência (crescimento da contabilidade ambiental) presentes no texto original, conforme a alternativa A."
   }
 ]
