@@ -1,626 +1,732 @@
 [
-    {
-      "question": "Assinale a alternativa em que a concordância verbal está correta:",
-      "options": {
-        "A": "Houveram diversas alterações nas NBCs recentemente.",
-        "B": "Fazem três anos que a norma foi revisada.",
-        "C": "Devem haver critérios objetivos para reconhecimento de receitas.",
-        "D": "Existem dúvidas frequentes sobre contabilização de arrendamentos."
-      },
-      "discipline": "Língua Portuguesa Aplicada",
-      "correctAnswer": "D",
-      "explanation": "O verbo 'existir', ao contrário de 'haver' (no sentido de existir) e de 'fazer' (indicando tempo decorrido), não é impessoal e concorda normalmente com o sujeito no plural: 'Existem dúvidas'. Por isso 'Houveram', 'Fazem três anos' e 'Devem haver' estão incorretos, pois esses verbos permanecem na 3ª pessoa do singular nesses usos."
+  {
+    "question": "Um cartaz, na porta de um supermercado, dizia: “Compre hoje! Amanhã pode estar mais caro!”\nEsse cartaz",
+    "options": {
+      "A": "aconselha o cliente a economizar.",
+      "B": "dá ordem ao cliente para ganhar tempo.",
+      "C": "chama a atenção do cliente para a possível falta de produtos.",
+      "D": "pretende ensinar o cliente a controlar seu orçamento."
     },
-    {
-      "question": "Assinale a opção em que a regência verbal está adequada:",
-      "options": {
-        "A": "Assisti o pronunciamento do CFC ontem.",
-        "B": "Assisti ao pronunciamento do CFC ontem.",
-        "C": "Visamos em apresentar as demonstrações hoje.",
-        "D": "Preferimos mais trabalhar com NBC TG 1000 do que CPC completo."
-      },
-      "discipline": "Língua Portuguesa Aplicada",
-      "correctAnswer": "B",
-      "explanation": "O verbo 'assistir', no sentido de 'ver, presenciar', é transitivo indireto e exige a preposição 'a', daí 'assistir ao pronunciamento'. As demais opções violam a regência padrão: 'visar' não se constrói com 'em', e 'preferir' não admite o comparativo 'mais... do que', exigindo apenas a preposição 'a' (preferir algo a outro)."
+    "discipline": "Língua Portuguesa Aplicada",
+    "correctAnswer": "A",
+    "explanation": "O cartaz sugere comprar hoje porque amanhã o preço pode subir, ou seja, aconselha o cliente a economizar. Não há ordem para ganhar tempo (B), menção à falta de produtos (C) nem intenção de ensinar controle de orçamento (D)."
+  },
+  {
+    "question": "Um famoso escritor falou sobre a leitura: “A leitura é para a mente o que a ginástica é para o corpo.”\nCom essa frase, o autor quer dizer que",
+    "options": {
+      "A": "exercícios físicos devem ser feitos todos os dias.",
+      "B": "a leitura, como a ginástica, deve ser feita diariamente.",
+      "C": "a leitura enriquece o nosso conhecimento.",
+      "D": "exercícios físicos e leitura fortalecem o corpo."
     },
-    {
-      "question": "Qual alternativa apresenta a acentuação correta segundo o Acordo Ortográfico?",
-      "options": {
-        "A": "Econômico, periódicos, país, idéia",
-        "B": "Economico, periódicos, país, ideia",
-        "C": "Econômico, periódicos, país, ideia",
-        "D": "Econômico, periodicos, paíz, ideia"
-      },
-      "discipline": "Língua Portuguesa Aplicada",
-      "correctAnswer": "C",
-      "explanation": "Pelo Acordo Ortográfico de 1990, o hiato tônico 'ei' em paroxítonas, como em 'ideia', deixou de ser acentuado, enquanto 'econômico' e 'periódicos', por serem proparoxítonas, mantêm acento obrigatório, e 'país' preserva o acento por se tratar de hiato tônico com 'i' isolado na sílaba. As demais alternativas apresentam erro de grafia ou de acentuação em pelo menos uma palavra."
+    "discipline": "Língua Portuguesa Aplicada",
+    "correctAnswer": "*",
+    "explanation": "Questão anulada pela banca no gabarito definitivo; qualquer resposta é considerada correta. A frase faz uma analogia: assim como a ginástica exercita e fortalece o corpo, a leitura exercita e fortalece a mente."
+  },
+  {
+    "question": "Uma caixa contém seis bolas brancas e quatro bolas azuis, todas de mesmo tamanho. Se sortearmos ao acaso 3 dessas bolas, sem reposição, a probabilidade de que todas sejam brancas é igual a",
+    "options": {
+      "A": "1/3.",
+      "B": "1/4.",
+      "C": "1/5.",
+      "D": "1/6."
     },
-    {
-      "question": "Em qual alternativa a pontuação contribui corretamente para a clareza do período?",
-      "options": {
-        "A": "O auditor, verificou, os saldos, e emitiu o relatório.",
-        "B": "O auditor verificou os saldos e emitiu o relatório.",
-        "C": "O auditor, verificou os saldos e, emitiu o relatório.",
-        "D": "O auditor verificou, os saldos e emitiu, o relatório."
-      },
-      "discipline": "Língua Portuguesa Aplicada",
-      "correctAnswer": "B",
-      "explanation": "A frase não insere vírgulas entre o sujeito ('o auditor') e o verbo, nem entre o verbo e seus complementos, respeitando a estrutura sintática da oração. As demais alternativas quebram indevidamente essa ligação, prejudicando a clareza e infringindo a regra de que sujeito, verbo e complemento não devem ser separados por vírgula sem justificativa sintática."
+    "discipline": "Matemática Financeira e Estatística",
+    "correctAnswer": "D",
+    "explanation": "Sem reposição: P = 6/10 × 5/9 × 4/8 = 120/720 = 1/6. Pelo mesmo raciocínio com combinações: C(6,3) ÷ C(10,3) = 20 ÷ 120 = 1/6."
+  },
+  {
+    "question": "Em 2023, uma universidade tradicional que, até então, só ofertava cursos presenciais de graduação, resolveu se arriscar em um novo projeto. Tratava-se da abertura de seu primeiro curso 100% à distância a ser disponibilizado ao mercado. Para tal, ainda em 2023, foram investidos R$ 100.000,00 para a estruturação do referido curso. Além disso, foram estimadas despesas e receitas anuais conforme dados apresentados na sequência:",
+    "options": {
+      "A": "2025.",
+      "B": "2026.",
+      "C": "2027.",
+      "D": "2028."
     },
-    {
-      "question": "Uma aplicação de R$ 10.000 rende 2% ao mês por 6 meses, capitalização composta. Montante?",
-      "options": {
-        "A": "R$ 10.000 × (1 + 0,02)^6",
-        "B": "R$ 10.000 × (1 + 0,12)",
-        "C": "R$ 10.000 × (1 + 0,02 × 6)",
-        "D": "R$ 10.000 × (1 − 0,02)^6"
-      },
-      "discipline": "Matemática Financeira e Estatística",
-      "correctAnswer": "A",
-      "explanation": "Em capitalização composta, o montante é obtido multiplicando-se o capital pelo fator (1+i)^n, em que i é a taxa por período e n o número de períodos de capitalização. Como a taxa é de 2% ao mês por 6 meses, o montante correto é M = 10.000 × (1,02)^6, e não uma multiplicação linear (juros simples) como sugerem as demais opções."
+    "discipline": "Matemática Financeira e Estatística",
+    "correctAnswer": "B",
+    "explanation": "Fluxos líquidos (receitas − despesas): 2024 = 15.000; 2025 = 35.000; 2026 = 50.000. Acumulado: 15.000 → 50.000 → 100.000. O investimento de R$ 100.000,00 é recuperado em 2026.",
+    "table": {
+      "headers": [
+        [
+          "Ano",
+          "Receitas",
+          "Despesas"
+        ]
+      ],
+      "rows": [
+        [
+          "2024",
+          "R$ 50.000,00",
+          "R$ 35.000,00"
+        ],
+        [
+          "2025",
+          "R$ 65.000,00",
+          "R$ 30.000,00"
+        ],
+        [
+          "2026",
+          "R$ 80.000,00",
+          "R$ 30.000,00"
+        ],
+        [
+          "2027",
+          "R$ 90.000,00",
+          "R$ 20.000,00"
+        ],
+        [
+          "2028",
+          "R$ 90.000,00",
+          "R$ 20.000,00"
+        ]
+      ]
     },
-    {
-      "question": "A média aritmética simples de 12, 18 e 30 é:",
-      "options": {
-        "A": "18",
-        "B": "20",
-        "C": "22",
-        "D": "24"
-      },
-      "discipline": "Matemática Financeira e Estatística",
-      "correctAnswer": "B",
-      "explanation": "A média aritmética simples é calculada somando-se os valores e dividindo-se pela quantidade de observações: (12 + 18 + 30) / 3 = 60 / 3 = 20."
+    "afterTableText": "Considerando as informações apresentadas, é possível determinar que o payback simples ocorreu em"
+  },
+  {
+    "question": "Avalie se os princípios da Administração Pública incluem:\nI. a legalidade;\nII. a moralidade;\nIII. a livre concorrência;\nIV. a publicidade.\nSão de fato princípios da Administração Pública os itens",
+    "options": {
+      "A": "I e II, apenas.",
+      "B": "II, III e IV, apenas.",
+      "C": "I, II e IV, apenas.",
+      "D": "I, II, III e IV."
     },
-    {
-      "question": "Para desconto comercial simples de 5% ao mês sobre R$ 2.000 em 2 meses, o valor do desconto é:",
-      "options": {
-        "A": "R$ 100",
-        "B": "R$ 200",
-        "C": "R$ 300",
-        "D": "R$ 400"
-      },
-      "discipline": "Matemática Financeira e Estatística",
-      "correctAnswer": "B",
-      "explanation": "No desconto comercial simples (por fora), o valor do desconto é dado pela fórmula D = N × i × n, em que N é o valor nominal, i é a taxa de desconto ao mês e n é o prazo em meses. Substituindo os dados do enunciado (N = R$ 2.000, i = 5% a.m., n = 2 meses), obtém-se D = 2.000 × 0,05 × 2 = R$ 200,00, correspondendo à alternativa B."
+    "discipline": "Noções de Direito e Legislação Aplicada",
+    "correctAnswer": "C",
+    "explanation": "O art. 37 da Constituição lista os princípios da Administração Pública: legalidade, impessoalidade, moralidade, publicidade e eficiência (LIMPE). A livre concorrência é princípio da ordem econômica (art. 170), não da Administração Pública."
+  },
+  {
+    "question": "Entre as limitações ao poder de tributar, previstas na Constituição Federal de 1988, estão os princípios gerais do Direito Tributário que, além de estabelecer limites ao poder de tributar, garantem segurança jurídica e justiça fiscal. Sobre esse tema, assinale a afirmativa correta.",
+    "options": {
+      "A": "O princípio da anterioridade nonagesimal ou noventena estabelece que nenhum tributo pode ser cobrado antes de decorridos 90 dias da data da publicação da sua instituição ou majoração, exceto as contribuições sociais, que podem ser exigidas imediatamente.",
+      "B": "O princípio da legalidade tributária determina que nenhum tributo pode ser instituído ou majorado sem previsão em lei complementar.",
+      "C": "O princípio da isonomia garante tratamento igualitário a todos que se encontram em situação equivalente, sendo proibida qualquer distinção em razão de ocupação profissional ou função por eles exercida, independentemente da denominação jurídica dos rendimentos, títulos ou direitos.",
+      "D": "O princípio da irretroatividade veda a aplicação da lei a ato ou fato pretérito, ainda que a lei seja expressamente interpretativa."
     },
-    {
-      "question": "O desvio-padrão mede:",
-      "options": {
-        "A": "A soma dos valores observados.",
-        "B": "A tendência central dos dados.",
-        "C": "A dispersão dos dados em relação à média.",
-        "D": "O erro absoluto de uma amostra."
-      },
-      "discipline": "Matemática Financeira e Estatística",
-      "correctAnswer": "C",
-      "explanation": "O desvio-padrão é uma medida de dispersão estatística que indica o quanto os valores de um conjunto de dados se afastam, em média, da média aritmética. Diferente de medidas de tendência central (como a própria média), ele quantifica a variabilidade ou a homogeneidade dos dados."
+    "discipline": "Noções de Direito e Legislação Aplicada",
+    "correctAnswer": "C",
+    "explanation": "A alternativa C reproduz o art. 150, II, da Constituição. A está errada: as contribuições sociais também se sujeitam à noventena (art. 195, § 6º). B está errada: a regra é a lei ordinária, e a lei complementar só é exigida em casos específicos. D está errada: a lei expressamente interpretativa pode retroagir (CTN, art. 106, I)."
+  },
+  {
+    "question": "A empresa Alfa Indústria Ltda. realizou, ao final do mês de julho, o levantamento de suas obrigações tributárias, verificando os seguintes tributos devidos:\n• ICMS (Imposto sobre Circulação de Mercadorias e Serviços): incidente sobre as operações de vendas realizadas no período.\n• ISS (Imposto sobre Serviços): devido pelos serviços prestados.\n• IRPJ (Imposto sobre a Renda das Pessoas Jurídicas): apurado sobre a renda tributável do exercício.\nCom base nessas informações, a contabilidade da empresa elaborou um demonstrativo das obrigações tributárias a pagar. De acordo com os conceitos de obrigação tributária e tributo, assinale a afirmativa correta.",
+    "options": {
+      "A": "O ISS e o ICMS são impostos de mesma competência tributária, pois ambos são devidos aos Estados.",
+      "B": "A obrigação tributária principal consiste no pagamento do tributo devido, enquanto a obrigação tributária acessória está relacionada a deveres instrumentais, como a emissão de notas fiscais e declarações ao Fisco.",
+      "C": "O IRPJ, por ser um imposto sobre a renda, é classificado como um tributo indireto, pois seu ônus pode ser repassado ao consumidor.",
+      "D": "O fato gerador do ICMS ocorre quando a empresa apura seus lucros ao final do exercício contábil."
     },
-    {
-      "question": "Sobre pessoa jurídica, assinale a correta:",
-      "options": {
-        "A": "Surge automaticamente com a inscrição no CNPJ.",
-        "B": "Necessita de registro do ato constitutivo no órgão competente.",
-        "C": "Depende de autorização judicial para existir.",
-        "D": "É sempre de direito público."
-      },
-      "discipline": "Noções de Direito e Legislação Aplicada",
-      "correctAnswer": "B",
-      "explanation": "Conforme o art. 45 do Código Civil, a existência legal das pessoas jurídicas de direito privado começa com a inscrição do ato constitutivo (contrato social, estatuto etc.) no respectivo registro competente, como a Junta Comercial ou o Cartório de Registro Civil de Pessoas Jurídicas. O CNPJ é um cadastro fiscal decorrente desse registro, e não o fato gerador da personalidade jurídica."
+    "discipline": "Noções de Direito e Legislação Aplicada",
+    "correctAnswer": "B",
+    "explanation": "Pelo CTN (art. 113), a obrigação principal tem por objeto o pagamento de tributo ou penalidade, e a acessória, as prestações de fazer ou não fazer no interesse da fiscalização (notas fiscais, declarações). A: o ISS é municipal e o ICMS estadual. C: o IRPJ é tributo direto. D: o fato gerador do ICMS é a circulação de mercadorias ou a prestação de certos serviços, não a apuração de lucro."
+  },
+  {
+    "question": "De acordo com o CÓDIGO DE ÉTICA PROFISSIONAL DO CONTADOR em seu item 3: “Este código de ética profissional do contador se aplica também ao _____, no exercício de suas prerrogativas profissionais.”\nA lacuna fica corretamente preenchida por",
+    "options": {
+      "A": "empresário contábil.",
+      "B": "técnico em contabilidade.",
+      "C": "administrador de empresas.",
+      "D": "gestor financeiro."
     },
-    {
-      "question": "Qual alternativa descreve corretamente a responsabilidade limitada de sócios?",
-      "options": {
-        "A": "Sempre respondem com bens pessoais por dívidas da sociedade.",
-        "B": "Jamais respondem por dívidas, mesmo com abuso.",
-        "C": "Respondem até o limite do capital integralizado, salvo desconsideração.",
-        "D": "Só respondem se houver lucro."
-      },
-      "discipline": "Noções de Direito e Legislação Aplicada",
-      "correctAnswer": "C",
-      "explanation": "Nas sociedades limitadas, a responsabilidade dos sócios é restrita ao valor do capital social que ainda não foi integralizado, respondendo todos solidariamente apenas por essa parcela pendente. Em casos de abuso da personalidade jurídica (desvio de finalidade ou confusão patrimonial), aplica-se a desconsideração da personalidade jurídica, alcançando o patrimônio pessoal dos sócios."
+    "discipline": "Legislação e Ética Profissional",
+    "correctAnswer": "B",
+    "explanation": "O item 3 da NBC PG 01 dispõe que o Código de Ética Profissional do Contador se aplica também aos técnicos em contabilidade, no exercício de suas prerrogativas profissionais."
+  },
+  {
+    "question": "A NBC PG 01 tem por objetivo fixar a conduta do contador, quando no exercício da sua atividade e nos assuntos relacionados à profissão e à classe. Com base na NBC PG 01 é correto afirmar que o contador pode",
+    "options": {
+      "A": "se utilizar de posição ocupada em entidades de classe para benefício próprio ou para proveito pessoal.",
+      "B": "fazer afirmações desproporcionais sobre os serviços que oferece, sua capacitação ou sobre a experiência que possui.",
+      "C": "se apropriar de trabalhos, iniciativas ou de soluções encontradas por colegas, que deles não tenha participado, apresentando-os como próprios.",
+      "D": "indicar, em qualquer modalidade ou veículo de comunicação, os títulos, as especializações, os serviços oferecidos, os trabalhos realizados e a relação de clientes, quando ela for autorizada por eles."
     },
-    {
-      "question": "A CLT trata principalmente de:",
-      "options": {
-        "A": "Tributos federais e estaduais.",
-        "B": "Direitos e deveres nas relações de trabalho.",
-        "C": "Constituição de sociedades anônimas.",
-        "D": "Registro de marcas e patentes."
-      },
-      "discipline": "Noções de Direito e Legislação Aplicada",
-      "correctAnswer": "B",
-      "explanation": "A Consolidação das Leis do Trabalho (Decreto-Lei nº 5.452/1943) reúne as normas que regem as relações individuais e coletivas de trabalho no Brasil, disciplinando direitos e deveres de empregados e empregadores. Os demais temas (tributos, sociedades anônimas, propriedade industrial) são regidos por outros diplomas legais específicos."
+    "discipline": "Legislação e Ética Profissional",
+    "correctAnswer": "D",
+    "explanation": "A NBC PG 01 permite ao contador divulgar títulos, especializações, serviços, trabalhos realizados e a relação de clientes, esta quando autorizada por eles. As alternativas A, B e C descrevem condutas expressamente vedadas pelo Código."
+  },
+  {
+    "question": "Para que um passivo se qualifique para reconhecimento, é necessário haver não somente uma obrigação presente, mas também a probabilidade de saída de recursos que incorporem benefícios econômicos para liquidar essa obrigação. No caso de uma Provisão, o reconhecimento se dá quando: (a) a entidade tem uma obrigação presente (legal ou não formalizada) como resultado de evento passado; (b) seja provável uma necessária saída de recursos que incorporem benefícios econômicos para liquidar a obrigação; e (c) possa ser feita uma estimativa confiável do valor da obrigação. Se essas condições não forem satisfeitas, nenhuma provisão deve ser reconhecida.\nEm relação ao reconhecimento de um PASSIVO CONTINGENTE, de acordo com a NBC TG 25 (R2), é correto afirmar que",
+    "options": {
+      "A": "não é reconhecido e nem divulgado em notas explicativas.",
+      "B": "não é reconhecido, mas é divulgado em notas explicativas.",
+      "C": "é reconhecido e divulgado em notas explicativas.",
+      "D": "é reconhecido, mas não é divulgado em notas explicativas."
     },
-    {
-      "question": "O Código Civil regula, entre outros temas:",
-      "options": {
-        "A": "Normas de auditoria independente.",
-        "B": "Procedimentos de execução fiscal.",
-        "C": "Direito das obrigações e das sociedades.",
-        "D": "Regimes aduaneiros especiais."
-      },
-      "discipline": "Noções de Direito e Legislação Aplicada",
-      "correctAnswer": "C",
-      "explanation": "O Código Civil (Lei nº 10.406/2002) disciplina, em sua Parte Especial, o Direito das Obrigações e o Direito de Empresa, incluindo a constituição, o funcionamento e a dissolução das sociedades. Auditoria, execução fiscal e regimes aduaneiros são disciplinados por normas próprias e específicas, alheias ao Código Civil."
+    "discipline": "Teoria da Contabilidade",
+    "correctAnswer": "*",
+    "explanation": "Questão anulada pela banca no gabarito definitivo; qualquer resposta é considerada correta. Pela NBC TG 25 (R2), o passivo contingente não é reconhecido no balanço e é divulgado em notas explicativas, salvo quando a possibilidade de saída de recursos for remota (caso em que nem é divulgado)."
+  },
+  {
+    "question": "Um supermercado funciona na região sul do país. Em maio de 2024, devido às fortes chuvas, o supermercado perdeu todo o seu estoque. Nas demonstrações contábeis mensais, em 31/05/24, o supermercado optou por baixar todo o estoque, mesmo sem ter recebido um laudo oficial, de modo a tornar as demonstrações mais úteis aos tomadores de decisões.\nA informação apresenta a seguinte característica qualitativa:",
+    "options": {
+      "A": "neutralidade.",
+      "B": "materialidade.",
+      "C": "verificabilidade.",
+      "D": "tempestividade."
     },
-    {
-      "question": "Segundo o Código de Ética Profissional do Contador, é vedado ao profissional:",
-      "options": {
-        "A": "Recusar trabalho por motivo justificado.",
-        "B": "Fazer publicidade com caráter meramente informativo.",
-        "C": "Exercer a profissão com independência.",
-        "D": "Concorrer deslealmente, aviltando honorários."
-      },
-      "discipline": "Legislação e Ética Profissional",
-      "correctAnswer": "D",
-      "explanation": "O Código de Ética Profissional do Contador veda expressamente a concorrência desleal, inclusive quanto ao valor dos honorários profissionais, por comprometer a dignidade da classe contábil. As demais alternativas descrevem condutas lícitas ou até exigidas do profissional, como recusar trabalho por justa causa, fazer publicidade meramente informativa e exercer a profissão com independência."
+    "discipline": "Teoria da Contabilidade",
+    "correctAnswer": "D",
+    "explanation": "Tempestividade é ter a informação disponível a tempo de influenciar as decisões. O supermercado registrou a perda já em maio, sem esperar o laudo, justamente para que a informação chegasse a tempo aos usuários."
+  },
+  {
+    "question": "De acordo com a NBC TG Estrutura Conceitual – ESTRUTURA CONCEITUAL PARA RELATÓRIO FINANCEIRO, as demonstrações contábeis consolidadas fornecem informações sobre os ativos, passivos, patrimônio líquido, receitas e despesas",
+    "options": {
+      "A": "apenas das controladas.",
+      "B": "apenas da controladora.",
+      "C": "da controladora e de suas controladas, como entidades independentes.",
+      "D": "da controladora e de suas controladas, como uma única entidade que reporta."
     },
-    {
-      "question": "A independência do auditor envolve, principalmente:",
-      "options": {
-        "A": "Ausência de conflitos de interesse e objetividade.",
-        "B": "Conhecimento de TI.",
-        "C": "Capacidade de liderança.",
-        "D": "Tempo de experiência."
-      },
-      "discipline": "Legislação e Ética Profissional",
-      "correctAnswer": "A",
-      "explanation": "A independência do auditor é um requisito ético e normativo essencial, caracterizada pela ausência de vínculos ou interesses que comprometam sua objetividade e pela capacidade de formar uma opinião imparcial sobre as demonstrações contábeis. Conhecimento técnico, liderança e experiência são qualidades desejáveis, mas não definem o conceito de independência."
+    "discipline": "Teoria da Contabilidade",
+    "correctAnswer": "D",
+    "explanation": "Segundo a Estrutura Conceitual, as demonstrações consolidadas apresentam a controladora e suas controladas como uma única entidade que reporta. Demonstrações apenas da controladora são as não consolidadas (individuais)."
+  },
+  {
+    "question": "De acordo com a NBC TG Estrutura Conceitual – ESTRUTURA CONCEITUAL PARA RELATÓRIO FINANCEIRO, patrimônio líquido é a participação nos ativos da entidade após",
+    "options": {
+      "A": "a dedução de seus passivos.",
+      "B": "a dedução de suas despesas.",
+      "C": "o acréscimo de suas receitas.",
+      "D": "o acréscimo de seus passivos."
     },
-    {
-      "question": "É obrigação do contador, segundo as normas profissionais:",
-      "options": {
-        "A": "Guardar sigilo sobre informações do cliente.",
-        "B": "Divulgar dados estratégicos se houver interesse público.",
-        "C": "Assumir responsabilidade ilimitada por atos de terceiros.",
-        "D": "Garantir lucro do cliente."
-      },
-      "discipline": "Legislação e Ética Profissional",
-      "correctAnswer": "A",
-      "explanation": "O sigilo profissional é um dos deveres fundamentais previstos no Código de Ética Profissional do Contador, exigindo que o profissional preserve as informações obtidas em razão do exercício de suas funções, salvo nas hipóteses de exceção previstas em lei. As demais alternativas descrevem obrigações inexistentes ou incompatíveis com a natureza da atividade contábil."
+    "discipline": "Teoria da Contabilidade",
+    "correctAnswer": "A",
+    "explanation": "Pela Estrutura Conceitual, patrimônio líquido é a participação residual nos ativos da entidade após a dedução de todos os seus passivos."
+  },
+  {
+    "question": "Segundo a NBC TG ESTRUTURA CONCEITUAL, para a representação dos relatórios financeiros ser fidedigna ela precisa ser",
+    "options": {
+      "A": "completa, neutra e isenta de erros.",
+      "B": "confiável, tempestiva e com erros mínimos.",
+      "C": "tempestiva, útil e comparável.",
+      "D": "consistente, completa e compreensível."
     },
-    {
-      "question": "Conflito de interesses ocorre quando:",
-      "options": {
-        "A": "O profissional assume prazos curtos.",
-        "B": "Há ameaça à objetividade por interesses pessoais.",
-        "C": "O cliente é pessoa jurídica.",
-        "D": "O relatório tem opinião sem ressalvas."
-      },
-      "discipline": "Legislação e Ética Profissional",
-      "correctAnswer": "B",
-      "explanation": "Configura-se conflito de interesses quando interesses pessoais, financeiros, familiares ou de relacionamento do profissional colocam em risco (ou aparentam colocar em risco) sua objetividade e imparcialidade no exercício da atividade. As demais situações descritas são circunstâncias neutras que não caracterizam, por si só, conflito de interesses."
+    "discipline": "Princípios de Contabilidade e Normas Brasileiras de Contabilidade",
+    "correctAnswer": "A",
+    "explanation": "A representação fidedigna exige que a informação seja completa, neutra e isenta de erros. Tempestividade, comparabilidade e compreensibilidade são características qualitativas de melhoria, não componentes da representação fidedigna."
+  },
+  {
+    "question": "Segundo a NBC TG 26 (R5) – APRESENTAÇÃO DAS DEMONSTRAÇÕES CONTÁBEIS, quando da elaboração de demonstrações contábeis, a administração deve avaliar a capacidade de a entidade continuar em operação no futuro previsível, o que significa que as demonstrações contábeis devem ser elaboradas no pressuposto da",
+    "options": {
+      "A": "continuidade, a menos que a administração tenha a intenção de liquidar a entidade ou cessar seus negócios, ou ainda não possua uma alternativa realista senão a descontinuidade de suas atividades.",
+      "B": "competência, sendo os itens reconhecidos como ativos, passivos, patrimônio líquido, receitas e despesas, inclusive para a demonstração de fluxo de caixa.",
+      "C": "materialidade e agregação, tendo a entidade que apresentar conjuntamente nas demonstrações contábeis cada classe material de itens semelhantes, aglutinando os de natureza ou função distinta mesmo que sejam materiais.",
+      "D": "compensação de valores, ativos e passivos ou receitas e despesas devem ser compensados, exceto quando permitido exclusivamente por norma."
     },
-    {
-      "question": "A entidade, como premissa da Teoria da Contabilidade, implica que:",
-      "options": {
-        "A": "Patrimônio dos sócios e da entidade podem se confundir.",
-        "B": "A contabilidade registra apenas transações em caixa.",
-        "C": "Há separação entre patrimônios da entidade e de seus proprietários.",
-        "D": "O reconhecimento se dá pelo regime de caixa."
-      },
-      "discipline": "Teoria da Contabilidade",
-      "correctAnswer": "C",
-      "explanation": "A premissa (postulado) da entidade estabelece que o patrimônio da empresa é autônomo e distinto do patrimônio de seus sócios ou proprietários, devendo a contabilidade ser elaborada sob a ótica exclusiva da entidade. Essa separação é a base para conceitos como capital social, distribuição de lucros e responsabilidade patrimonial."
+    "discipline": "Princípios de Contabilidade e Normas Brasileiras de Contabilidade",
+    "correctAnswer": "A",
+    "explanation": "A NBC TG 26 determina que as demonstrações sejam elaboradas no pressuposto da continuidade, salvo intenção de liquidar ou ausência de alternativa realista. B erra ao incluir a DFC no regime de competência; C erra ao aglutinar itens materiais de natureza distinta; D inverte a regra: a compensação é vedada, salvo quando exigida ou permitida por norma."
+  },
+  {
+    "question": "Sobre a classificação e mensuração de ativos não circulantes mantidos para a venda, de acordo com a NBC TG 31 (R4) – ATIVO NÃO CIRCULANTE MANTIDO PARA VENDA E OPERAÇÃO DESCONTINUADA, analise as seguintes afirmativas:\nI. Os ativos não circulantes mantidos para a venda, desde que satisfeitos os critérios de classificação, são realocados para o ativo circulante da entidade.\nII. A classificação, a apresentação e a mensuração requeridas pela NBC TG 31 aplicáveis a ativo não circulante classificado como mantido para venda também se aplicam a ativo não circulante que seja classificado como destinado a ser distribuído aos sócios na sua condição de proprietários.\nIII. O ativo não circulante mantido para venda será mensurado pelo maior entre o seu valor contábil e o valor justo menos as despesas de venda.\nEstá correto o que se afirma em",
+    "options": {
+      "A": "I, somente.",
+      "B": "I e II, somente.",
+      "C": "I, II e III.",
+      "D": "II, somente."
     },
-    {
-      "question": "O regime de competência determina que:",
-      "options": {
-        "A": "Receitas e despesas são reconhecidas quando recebidas/pagas.",
-        "B": "Receitas e despesas são reconhecidas quando incorridas, independentemente de caixa.",
-        "C": "Apenas receitas são pelo caixa; despesas, pela competência.",
-        "D": "Apenas despesas são pelo caixa; receitas, pela competência."
-      },
-      "discipline": "Teoria da Contabilidade",
-      "correctAnswer": "B",
-      "explanation": "Pelo regime de competência, receitas e despesas devem ser reconhecidas nos períodos em que são geradas ou incorridas, independentemente do momento em que ocorre o efetivo recebimento ou pagamento em caixa. Esse regime é o adotado pela contabilidade societária, em oposição ao regime de caixa, que só considera a movimentação financeira efetiva."
+    "discipline": "Princípios de Contabilidade e Normas Brasileiras de Contabilidade",
+    "correctAnswer": "B",
+    "explanation": "I e II estão corretas, segundo o gabarito definitivo: o ativo mantido para venda é apresentado separadamente no ativo circulante, e as regras da norma também se aplicam aos ativos destinados à distribuição aos sócios. III está errada: a mensuração é pelo MENOR entre o valor contábil e o valor justo menos as despesas de venda."
+  },
+  {
+    "question": "A NBC TG ESTRUTURA CONCEITUAL descreve uma série de conceitos utilizados para a elaboração de relatórios financeiros para fins gerais. Relacione cada elemento a seguir com sua correta definição segundo a Estrutura Conceitual.\nElementos:\na. Despesa\nb. Patrimônio Líquido\nc. Receita\nDefinições:\nI. Aumentos nos ativos, ou reduções nos passivos, que resultam em aumento no patrimônio líquido.\nII. Reduções nos ativos, ou aumentos nos passivos, que resultam em reduções no patrimônio líquido.\nIII. Participação residual nos ativos da entidade após a dedução de todos os seus passivos.\nOs elementos a, b e c correspondem, respectivamente, às definições",
+    "options": {
+      "A": "II – III – I.",
+      "B": "I – III – II.",
+      "C": "II – I – III.",
+      "D": "I – II – III."
     },
-    {
-      "question": "A característica qualitativa ‘relevância’ está associada a:",
-      "options": {
-        "A": "Ser livre de erro e viés.",
-        "B": "Materialidade e capacidade de influenciar decisões.",
-        "C": "Comparabilidade apenas histórica.",
-        "D": "Apresentação em moeda constante."
-      },
-      "discipline": "Teoria da Contabilidade",
-      "correctAnswer": "B",
-      "explanation": "Segundo a Estrutura Conceitual (CPC 00), a relevância é uma característica qualitativa fundamental relacionada à capacidade da informação de influenciar as decisões dos usuários, estando diretamente ligada ao conceito de materialidade, ou seja, à magnitude ou natureza do item capaz de afetar essa capacidade de influência. 'Ser livre de erro e viés' refere-se, na verdade, à representação fidedigna."
+    "discipline": "Princípios de Contabilidade e Normas Brasileiras de Contabilidade",
+    "correctAnswer": "A",
+    "explanation": "Despesa reduz o patrimônio líquido (II); patrimônio líquido é a participação residual após deduzir os passivos (III); receita aumenta o patrimônio líquido (I). Desconsideram-se, nos dois casos, as transações com os sócios."
+  },
+  {
+    "question": "De acordo com a NBC TG 25 (R2) – PROVISÕES, PASSIVOS CONTINGENTES E ATIVOS CONTINGENTES, provisão é um passivo de prazo incerto ou de valor incerto. Considere que a sociedade empresária Beta tenha recebido laudo de seu advogado sobre um provável pagamento de processo trabalhista, entretanto com mensuração ainda não confiável.\nNesse caso, o seu reconhecimento nas demonstrações financeiras deve ser",
+    "options": {
+      "A": "como apropriação por competência no balanço patrimonial.",
+      "B": "como provisão trabalhista no balanço patrimonial.",
+      "C": "não realizar reconhecimento de provisão trabalhista no balanço patrimonial e não divulgar em nota explicativa.",
+      "D": "não realizar reconhecimento de provisão trabalhista no balanço patrimonial, mas divulgar em nota explicativa como passivo contingente."
     },
-    {
-      "question": "A continuidade (going concern) pressupõe que:",
-      "options": {
-        "A": "A entidade será liquidada no curto prazo.",
-        "B": "Não há intenção, nem necessidade, de descontinuar operações.",
-        "C": "Os ativos devem ser mensurados pelo valor líquido de realização.",
-        "D": "A base de caixa deve substituir a competência."
-      },
-      "discipline": "Teoria da Contabilidade",
-      "correctAnswer": "B",
-      "explanation": "O pressuposto da continuidade estabelece que as demonstrações contábeis são elaboradas partindo-se do princípio de que a entidade continuará em operação em futuro previsível, sem intenção ou necessidade de liquidar suas atividades ou reduzi-las significativamente. É essa premissa que justifica, por exemplo, o uso do custo histórico em vez do valor de liquidação."
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "D",
+    "explanation": "A provisão só é reconhecida se houver estimativa confiável do valor. Sem ela, a obrigação provável não pode ser reconhecida e deve ser divulgada em nota explicativa como passivo contingente (NBC TG 25)."
+  },
+  {
+    "question": "De acordo com a NBC TG 09 (R1) – DEMONSTRAÇÃO DO VALOR ADICIONADO, a referida Demonstração (DVA) está relacionada com informações econômicas e com a comunicação de elementos ambientais, sociais e de governança (ASG), e tem por finalidade evidenciar a riqueza criada pela entidade e sua distribuição, durante determinado período. Nesse sentido, considerando que a sociedade empresária “B” possui reversão de perdas estimadas com créditos de liquidação duvidosa, essa informação deve ser apresentada, em sua DVA, do seguinte modo:",
+    "options": {
+      "A": "em remuneração de capitais próprios, na segunda parte da DVA.",
+      "B": "em remuneração de capitais de terceiros, na segunda parte da DVA.",
+      "C": "em valor adicionado recebido em transferência, na primeira parte da DVA.",
+      "D": "em riqueza criada pela própria entidade, na primeira parte da DVA."
     },
-    {
-      "question": "De acordo com a NBC TG 1000, valor justo é:",
-      "options": {
-        "A": "Valor de aquisição histórico.",
-        "B": "Valor que seria recebido pela venda de um ativo ou pago pela transferência de um passivo em transação não forçada entre participantes do mercado na data de mensuração.",
-        "C": "Valor presente de fluxos futuros obrigatoriamente comprovados.",
-        "D": "Valor contábil líquido de depreciação."
-      },
-      "discipline": "Princípios de Contabilidade e Normas Brasileiras de Contabilidade",
-      "correctAnswer": "B",
-      "explanation": "A definição de valor justo, alinhada ao CPC 46 (correspondente ao IFRS 13) e adotada pela NBC TG 1000, é exatamente o preço que seria recebido pela venda de um ativo ou pago pela transferência de um passivo em uma transação não forçada (ordenada) entre participantes do mercado na data de mensuração. As demais opções descrevem conceitos distintos, como custo histórico e valor contábil líquido."
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "D",
+    "explanation": "Na DVA, a constituição ou reversão de perdas estimadas com créditos de liquidação duvidosa compõe o grupo “Receitas”, que integra a riqueza criada pela própria entidade (primeira parte da DVA)."
+  },
+  {
+    "question": "A Demonstração do Valor Adicionado proporciona aos usuários das demonstrações contábeis informações relativas à riqueza criada pela entidade em determinado período e à forma como tais riquezas foram distribuídas. Na distribuição do valor adicionado, o total de “Remuneração de capitais próprios” deve ser igual",
+    "options": {
+      "A": "às reservas de lucro reportadas no Balanço Patrimonial.",
+      "B": "ao pagamento de dividendos reportado na Demonstração dos Fluxos de Caixa.",
+      "C": "ao resultado líquido do exercício reportado na Demonstração do Resultado do Período.",
+      "D": "à distribuição de dividendos reportada na Demonstração das Mutações do Patrimônio Líquido."
     },
-    {
-      "question": "Segundo as NBCs, a essência sobre a forma significa que:",
-      "options": {
-        "A": "A forma jurídica prevalece sempre.",
-        "B": "A substância econômica deve prevalecer sobre a forma legal.",
-        "C": "A forma fiscal determina o registro contábil.",
-        "D": "O contrato nunca impacta a classificação contábil."
-      },
-      "discipline": "Princípios de Contabilidade e Normas Brasileiras de Contabilidade",
-      "correctAnswer": "B",
-      "explanation": "O princípio da essência sobre a forma determina que os fatos contábeis sejam reconhecidos e evidenciados de acordo com sua realidade econômica e substância, ainda que a forma jurídica ou contratual sugira tratamento diverso. Isso é essencial, por exemplo, na classificação de arrendamentos e de instrumentos financeiros conforme sua natureza econômica real."
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "C",
+    "explanation": "A remuneração de capitais próprios na DVA reúne juros sobre o capital próprio, dividendos e lucros retidos (ou prejuízo do exercício), cuja soma é o resultado líquido do exercício apresentado na DRE."
+  },
+  {
+    "question": "Uma loja que vende produtos de escritório apresentava os seguintes saldos em 31/12/2023:\n• Custo da mercadoria vendida (inclui os valores dos impostos recuperáveis): R$ 80.000,00\n• Despesa de depreciação dos ativos imobilizados: R$ 15.000,00\n• Perdas estimadas com crédito de liquidação duvidosa: R$ 6.000,00\n• Perdas por desvalorização dos ativos imobilizados: R$ 10.000,00\n• Receita de contrato com clientes: R$ 200.000,00\nAssinale a opção que indica o saldo do valor adicionado líquido produzido pela loja, apresentado em sua Demonstração do Valor Adicionado em 31/12/2023.",
+    "options": {
+      "A": "R$ 89.000,00.",
+      "B": "R$ 114.000,00.",
+      "C": "R$ 104.000,00.",
+      "D": "R$ 194.000,00."
     },
-    {
-      "question": "A mensuração ao custo implica, em geral:",
-      "options": {
-        "A": "Registrar ativo pelo valor de reposição.",
-        "B": "Registrar ativo pelo preço de venda.",
-        "C": "Registrar ativo pelo valor pago na aquisição, ajustado conforme normas.",
-        "D": "Registrar ativo pelo valor justo sempre."
-      },
-      "discipline": "Princípios de Contabilidade e Normas Brasileiras de Contabilidade",
-      "correctAnswer": "C",
-      "explanation": "A mensuração ao custo histórico consiste em registrar o ativo pelo valor efetivamente pago (ou pelo valor justo da contraprestação dada) em sua aquisição, podendo esse valor ser posteriormente ajustado por depreciação, amortização, exaustão ou redução ao valor recuperável (impairment), conforme as normas contábeis aplicáveis. Não se confunde com valor de reposição, preço de venda ou valor justo, usados em outras bases de mensuração."
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "A",
+    "explanation": "Receitas: 200.000 − 6.000 (PECLD) = 194.000. Insumos: CMV 80.000 + perda por desvalorização de ativos 10.000 = 90.000. Valor adicionado bruto = 104.000. Menos depreciação 15.000 = valor adicionado líquido de R$ 89.000,00."
+  },
+  {
+    "question": "De acordo com a NBC TG 25 (R2) – PROVISÕES, PASSIVOS CONTINGENTES E ATIVOS CONTINGENTES, a entidade deve divulgar, em notas explicativas, para cada classe de passivo contingente na data do balanço, uma breve descrição da natureza do passivo contingente, a menos que a possibilidade de ocorrer qualquer desembolso na liquidação seja",
+    "options": {
+      "A": "remota.",
+      "B": "possível.",
+      "C": "provável.",
+      "D": "possível e provável."
     },
-    {
-      "question": "A estrutura conceitual destaca como características de melhoria:",
-      "options": {
-        "A": "Relevância e representação fidedigna.",
-        "B": "Comparabilidade, verificabilidade, tempestividade e compreensibilidade.",
-        "C": "Materialidade e prudência.",
-        "D": "Custo histórico e valor justo."
-      },
-      "discipline": "Princípios de Contabilidade e Normas Brasileiras de Contabilidade",
-      "correctAnswer": "B",
-      "explanation": "Segundo o CPC 00 (Estrutura Conceitual), as características qualitativas de melhoria são comparabilidade, verificabilidade, tempestividade e compreensibilidade, que aumentam a utilidade da informação contábil, complementando as características fundamentais. Relevância e representação fidedigna são, na verdade, as características qualitativas fundamentais, não de melhoria."
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "A",
+    "explanation": "Pela NBC TG 25, o passivo contingente é divulgado em nota explicativa, a menos que a possibilidade de saída de recursos seja remota."
+  },
+  {
+    "question": "A sociedade empresária Solar administra a carreira de influenciadores digitais. As empresas interessadas em divulgar o seu produto ou serviço por meio dos influenciadores devem pagar para a Solar R$ 20.000,00 por um pacote que consiste em oito inserções em redes socias, sendo quatro ao mês. Em 01/05/2024, a Cia Yellow assinou contrato e pagou, à vista, R$ 20.000,00 para a Cia Solar. Foram realizadas quatro inserções em junho e quatro em julho. A Cia Yellow estimou que, por conta da divulgação, o seu faturamento aumentou em R$ 15.000,00 em agosto e em R$ 18.000,00 em setembro.\nDe acordo com o Regime de Competência, a despesa com a divulgação deve ser reconhecida pela Cia Yellow do seguinte modo:",
+    "options": {
+      "A": "R$ 20.000,00 em maio.",
+      "B": "R$ 10.000,00 em junho e R$ 10.000,00 em julho.",
+      "C": "R$ 10.000,00 em agosto e R$ 10.000,00 em setembro.",
+      "D": "R$ 5.000,00 em cada um dos meses de junho a setembro."
     },
-    {
-      "question": "Uma compra de mercadorias à vista por R$ 5.000 impacta:",
-      "options": {
-        "A": "D − Caixa; C − Receita de Vendas",
-        "B": "D − Estoques; C − Caixa",
-        "C": "D − Despesa; C − Caixa",
-        "D": "D − Clientes; C − Caixa"
-      },
-      "discipline": "Contabilidade Geral",
-      "correctAnswer": "B",
-      "explanation": "A compra de mercadorias à vista aumenta o estoque (ativo) e reduz o disponível (Caixa), o que se registra a débito de Estoques e a crédito de Caixa, sem qualquer efeito sobre o resultado nesse momento (o custo só afetará o resultado quando as mercadorias forem vendidas)."
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "B",
+    "explanation": "A despesa é reconhecida quando o serviço é consumido: quatro inserções em junho e quatro em julho, ou seja, R$ 10.000,00 em cada mês. O pagamento em maio gera despesa antecipada (ativo), e o aumento de faturamento posterior não altera o momento da despesa."
+  },
+  {
+    "question": "Em 01/09/2024, uma sociedade empresária localizada em Belo Horizonte adquiriu aparelhos de informática de Manaus por R$ 40.000,00. O frete para a entrega por caminhão era de R$ 2.000,00. No entanto, para receber os aparelhos mais rápido, a sociedade empresária solicitou a entrega por avião e pagou o valor de R$ 5.500,00 pelo frete. A instalação dos aparelhos no escritório custou R$ 1.000,00. Ainda, foram gastos R$ 2.000,00 com testes para verificar se os aparelhos estavam funcionando corretamente.\nO valor dos aparelhos de informática a serem registrados no ativo imobilizado da sociedade empresária é de",
+    "options": {
+      "A": "R$ 43.000,00.",
+      "B": "R$ 45.000,00.",
+      "C": "R$ 46.500,00.",
+      "D": "R$ 48.500,00."
     },
-    {
-      "question": "A depreciação acumulada é classificada como:",
-      "options": {
-        "A": "Ativo circulante.",
-        "B": "Passivo não circulante.",
-        "C": "Redutora do ativo imobilizado.",
-        "D": "Despesa operacional."
-      },
-      "discipline": "Contabilidade Geral",
-      "correctAnswer": "C",
-      "explanation": "A depreciação acumulada é uma conta retificadora (redutora) do ativo imobilizado, apresentada no Balanço Patrimonial em subtração ao valor bruto dos bens depreciáveis, de modo a evidenciar o valor contábil líquido do ativo. A despesa de depreciação do período, essa sim, afeta o resultado, mas a conta acumulada permanece no ativo."
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "D",
+    "explanation": "O custo do imobilizado inclui o preço e os gastos necessários para colocá-lo em condições de uso: 40.000 + frete efetivamente pago 5.500 + instalação 1.000 + testes 2.000 = R$ 48.500,00."
+  },
+  {
+    "question": "Em janeiro de 2025, um artista, que possui uma empresa, estava em um evento estratégico em um resort na Bahia. Ao voltar da viagem, descobriu que um influenciador digital, que também estava no evento, divulgou fotos e vídeos do artista em redes sociais. A empresa do artista entrou na justiça por quebra de privacidade contra o resort e contra o influenciador, pedindo, respectivamente, R$ 10.000,00 e R$ 15.000,00. Os advogados da empresa do artista julgaram que as chances de ganho das causas eram, respectivamente, remota e possível.\nCom base no julgamento dos advogados, a empresa deve apresentar, em suas demonstrações contábeis, um ativo contingente",
+    "options": {
+      "A": "igual a zero.",
+      "B": "de R$ 10.000,00.",
+      "C": "de R$ 15.000,00.",
+      "D": "de R$ 25.000,00."
     },
-    {
-      "question": "Receita antecipada (contraprestação recebida antes do serviço) deve ser:",
-      "options": {
-        "A": "Reconhecida como receita imediatamente.",
-        "B": "Reconhecida como passivo (receita diferida) até a prestação do serviço.",
-        "C": "Reconhecida como ativo intangível.",
-        "D": "Reconhecida como ajuste de avaliação patrimonial."
-      },
-      "discipline": "Contabilidade Geral",
-      "correctAnswer": "B",
-      "explanation": "Quando a contraprestação é recebida antes do cumprimento da obrigação de desempenho, ainda não há receita, pois o serviço não foi prestado; o valor recebido deve ser reconhecido como passivo (receita diferida ou antecipada) e só será reconhecido como receita à medida que a obrigação for satisfeita, em conformidade com o regime de competência e o CPC 47."
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "A",
+    "explanation": "Ativo contingente nunca é reconhecido no balanço. Ele só é divulgado em nota quando a entrada de benefícios é provável. Com chances remota e possível, nada é reconhecido nem divulgado: o valor apresentado é zero."
+  },
+  {
+    "question": "A Cia Lua atua no setor de comércio de relógios e tem 20 empregados. Todos os anos, na primeira semana de janeiro, a empresa contrata uma equipe de médicos para ir ao escritório realizar exames de rotina em seus empregados. Em janeiro de 2025, os gastos com os médicos foram de R$ 6.000,00. Do valor, 20% são pagos pelos empregados, enquanto o restante é pago pela empresa.\nO impacto do atendimento médico na Demonstração do Resultado da Cia Lua em janeiro de 2025, de acordo com o Regime de Competência, foi de",
+    "options": {
+      "A": "-R$ 400,00.",
+      "B": "-R$ 500,00.",
+      "C": "-R$ 4.800,00.",
+      "D": "-R$ 6.000,00."
     },
-    {
-      "question": "A provisão para créditos de liquidação duvidosa (PCLD) é:",
-      "options": {
-        "A": "Redutora de receitas.",
-        "B": "Redutora de estoques.",
-        "C": "Redutora de clientes (contas a receber).",
-        "D": "Ajuste de passivo contingente."
-      },
-      "discipline": "Contabilidade Geral",
-      "correctAnswer": "C",
-      "explanation": "A PCLD é uma conta retificadora do ativo que reduz o saldo de Clientes (contas a receber), refletindo a estimativa de perdas esperadas com créditos que podem não ser recebidos. Isso está em linha com o princípio da prudência e com o CPC 48, que trata das perdas esperadas em instrumentos financeiros."
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "C",
+    "explanation": "A empresa arca com 80% do gasto: 6.000 × 80% = R$ 4.800,00, despesa de janeiro de 2025, quando o serviço foi prestado."
+  },
+  {
+    "question": "Em fevereiro de 2025, um hotel adquiriu um televisor de 98 polegadas para que os seus hospedes assistissem a cerimônia do Oscar, em março. O preço do televisor era de R$ 40.000,00. Na data da compra foi acordado com o fornecedor que o pagamento seria realizado por Pix e, em decorrência, o hotel obteve uma redução de 5% sobre o preço original.\nAssinale a opção que indica a contrapartida da diminuição de R$ 38.000,00 na conta “Disponibilidades”, nas demonstrações contábeis do hotel.",
+    "options": {
+      "A": "Ativo imobilizado de R$ 38.000,00.",
+      "B": "Ativo imobilizado de R$ 40.000,00 e receita financeira de R$ 2.000,00.",
+      "C": "Ativo imobilizado de R$ 40.000,00 e outras receitas de R$ 2.000,00.",
+      "D": "Ativo imobilizado de R$ 40.000,00 e retificação do ativo imobilizado de R$ 2.000,00."
     },
-    {
-      "question": "Custo direto é aquele que:",
-      "options": {
-        "A": "Não pode ser atribuído a um produto específico.",
-        "B": "É alocado por rateio arbitrário.",
-        "C": "Pode ser mensurado diretamente ao objeto de custo.",
-        "D": "É sempre fixo."
-      },
-      "discipline": "Contabilidade de Custos",
-      "correctAnswer": "C",
-      "explanation": "Custo direto é aquele que pode ser identificado e mensurado objetivamente em relação a um produto, serviço ou objeto de custo específico, sem necessidade de rateio ou critérios de apropriação indireta, como ocorre com a matéria-prima aplicada diretamente a um item. Não se confunde com custo fixo, que é uma classificação relacionada ao volume de produção, e não à forma de apropriação."
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "A",
+    "explanation": "O desconto obtido na data da compra (desconto comercial/incondicional) reduz o custo de aquisição. O imobilizado é registrado pelo valor efetivamente pago: R$ 38.000,00."
+  },
+  {
+    "question": "Uma empresa de doces e bolos possui em 31/12/X0 os seguintes saldos em seu Balanço Patrimonial:\n• Caixa e equivalentes de caixa: R$ 100.000,00;\n• Empréstimos a pagar de curto prazo: R$ 250.000,00;\n• Financiamentos a pagar de longo prazo: R$ 330.000,00;\n• Imobilizado: R$ 450.000,00;\n• Intangível: R$ 320.000,00;\n• Estoques: R$ 250.000,00;\n• Capital Social: R$ 540.000,00.\nCom base nesses saldos, o valor do ativo não circulante da empresa é",
+    "options": {
+      "A": "R$ 770.000,00.",
+      "B": "R$ 350.000,00.",
+      "C": "R$ 1.020.000,00.",
+      "D": "R$ 450.000,00."
     },
-    {
-      "question": "No custeio por absorção, os custos fixos de produção:",
-      "options": {
-        "A": "São tratados como despesas do período.",
-        "B": "São incorporados aos estoques e ao custo do produto vendido.",
-        "C": "Não impactam o resultado.",
-        "D": "São considerados perdas não operacionais."
-      },
-      "discipline": "Contabilidade de Custos",
-      "correctAnswer": "B",
-      "explanation": "No custeio por absorção, método exigido pela legislação societária e fiscal brasileira, todos os custos de produção, inclusive os fixos, são apropriados aos produtos fabricados e permanecem nos estoques até a venda, quando então compõem o Custo dos Produtos Vendidos (CPV) e afetam o resultado do período."
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "A",
+    "explanation": "Ativo não circulante = Imobilizado 450.000 + Intangível 320.000 = R$ 770.000,00. Caixa e estoques são ativo circulante; os demais itens são passivo ou patrimônio líquido."
+  },
+  {
+    "question": "A empresa ABC S.A. comprou materiais, em agosto de X1, com a finalidade de utilizá-los em suas atividades. O pagamento foi realizado em novembro de X1, e os materiais foram utilizados na prestação de serviços em setembro de X1.\nEsses materiais devem ser reconhecidos como despesa no mês de",
+    "options": {
+      "A": "novembro de X1.",
+      "B": "setembro de X1.",
+      "C": "agosto de X1.",
+      "D": "dezembro de X1."
     },
-    {
-      "question": "Ponto de equilíbrio contábil ocorre quando:",
-      "options": {
-        "A": "Receita = Custos variáveis",
-        "B": "Receita = Custos fixos",
-        "C": "Receita = Custos totais (fixos + variáveis)",
-        "D": "Margem de contribuição = 0 e lucro = 0"
-      },
-      "discipline": "Contabilidade de Custos",
-      "correctAnswer": "C",
-      "explanation": "O ponto de equilíbrio contábil é atingido quando a receita total se iguala aos custos e despesas totais (fixos e variáveis), fazendo com que o resultado contábil do período seja igual a zero, ou seja, não há lucro nem prejuízo — condição descrita pela alternativa C. Nesse ponto, a margem de contribuição total gerada pelas vendas iguala-se aos custos e despesas fixos, e não a zero, o que torna a alternativa D tecnicamente incorreta."
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "B",
+    "explanation": "Pelo regime de competência, a despesa ocorre quando o material é consumido na geração de receita: setembro de X1. Em agosto, a compra gera um ativo (estoque de materiais); novembro é apenas a data do pagamento."
+  },
+  {
+    "question": "Relacione as contas contábeis do balanço patrimonial apresentadas a seguir com seus respectivos grupos contábeis.\n1. Empréstimos a pagar após 12 meses.\n2. Contas a receber em 5 meses.\n3. Contas a pagar em 3 meses.\n4. Imóveis para uso por 10 anos.\n( ) Ativo Circulante.\n( ) Ativo Não Circulante.\n( ) Passivo Circulante.\n( ) Passivo Não Circulante.\nA relação correta, na ordem apresentada, é",
+    "options": {
+      "A": "4 – 2 – 1 – 3.",
+      "B": "2 – 4 – 3 – 1.",
+      "C": "3 – 1 – 2 – 4.",
+      "D": "1 – 3 – 4 – 2."
     },
-    {
-      "question": "Margem de contribuição é:",
-      "options": {
-        "A": "Preço de venda − custo variável.",
-        "B": "Preço de venda − custo fixo.",
-        "C": "Preço de venda − custo total.",
-        "D": "Preço de venda − despesa administrativa."
-      },
-      "discipline": "Contabilidade de Custos",
-      "correctAnswer": "A",
-      "explanation": "A margem de contribuição corresponde à diferença entre o preço de venda (ou receita unitária) e o custo (e despesa) variável unitário, representando o valor que cada unidade vendida contribui para cobrir os custos fixos e, uma vez superados estes, gerar lucro."
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "B",
+    "explanation": "Ativo circulante: contas a receber em 5 meses (2). Ativo não circulante: imóveis de uso (4). Passivo circulante: contas a pagar em 3 meses (3). Passivo não circulante: empréstimos após 12 meses (1). Sequência: 2 – 4 – 3 – 1."
+  },
+  {
+    "question": "Assinale a opção que contempla apenas componentes do Patrimônio Líquido, descritos na Lei nº 6.404/76 e alterações posteriores.",
+    "options": {
+      "A": "Capital Social – Investimentos – Ações em Tesouraria.",
+      "B": "Capital Social – Dividendos Obrigatórios a Pagar – Ajustes de Avaliação Patrimonial.",
+      "C": "Reservas de Capital – Reservas de Lucros – Ações em Tesouraria.",
+      "D": "Ajustes de Avaliação Patrimonial – Capital Social – Debêntures."
     },
-    {
-      "question": "O orçamento flexível:",
-      "options": {
-        "A": "Não se altera com o nível de atividade.",
-        "B": "Ajusta custos e receitas conforme o volume real.",
-        "C": "É proibido pelas NBCs.",
-        "D": "Serve apenas para empresas de serviços."
-      },
-      "discipline": "Contabilidade Gerencial",
-      "correctAnswer": "B",
-      "explanation": "O orçamento flexível é elaborado para diferentes níveis de atividade, permitindo ajustar os custos e receitas orçados conforme o volume real de produção ou vendas efetivamente alcançado, o que possibilita comparações mais justas entre o orçado e o realizado do que o orçamento estático."
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "C",
+    "explanation": "Pelo art. 178, § 2º, da Lei nº 6.404/76, o PL é formado por capital social, reservas de capital, ajustes de avaliação patrimonial, reservas de lucros, ações em tesouraria e prejuízos acumulados. Investimentos são ativo; dividendos a pagar e debêntures são passivo."
+  },
+  {
+    "question": "A companhia investidora Alfa S.A., obrigada legalmente a elaborar demonstrações financeiras consolidadas, possui a seguinte participação societária nas empresas:",
+    "options": {
+      "A": "R$ 100.000,00.",
+      "B": "R$ 310.000,00.",
+      "C": "R$ 760.000,00.",
+      "D": "R$ 1.525.000,00."
     },
-    {
-      "question": "Custeio ABC (Activity-Based Costing) busca:",
-      "options": {
-        "A": "Alocar custos apenas por volume de produção.",
-        "B": "Reduzir o número de centros de custos.",
-        "C": "Atribuir custos com base em direcionadores de atividades.",
-        "D": "Eliminar custos fixos."
-      },
-      "discipline": "Contabilidade Gerencial",
-      "correctAnswer": "C",
-      "explanation": "O custeio baseado em atividades (ABC) aloca os custos indiretos aos produtos ou serviços por meio de direcionadores de custo (cost drivers) que refletem o consumo real das atividades, em vez de utilizar apenas uma base de volume de produção, proporcionando maior precisão na apuração dos custos."
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "B",
+    "explanation": "Só as controladas são consolidadas. Participação dos não controladores: Kappa 10% × 1.000.000 = 100.000; Sigma 30% × 700.000 = 210.000. Total = R$ 310.000,00. A coligada (Zeta) e a investida sem influência (Delta) não são consolidadas.",
+    "table": {
+      "headers": [
+        [
+          "Investida",
+          "% de participação de Alfa S.A.",
+          "PL da investida em 31/12/2023"
+        ]
+      ],
+      "rows": [
+        [
+          "Kappa (controlada)",
+          "90",
+          "R$ 1.000.000,00"
+        ],
+        [
+          "Sigma (controlada)",
+          "70",
+          "R$ 700.000,00"
+        ],
+        [
+          "Zeta (coligada)",
+          "25",
+          "R$ 600.000,00"
+        ],
+        [
+          "Delta (sem influência significativa)",
+          "15",
+          "R$ 900.000,00"
+        ]
+      ]
     },
-    {
-      "question": "Indicadores-chave de desempenho (KPIs) servem para:",
-      "options": {
-        "A": "Registrar lançamentos contábeis.",
-        "B": "Mensurar fatores críticos ligados aos objetivos estratégicos.",
-        "C": "Apurar tributos diretamente.",
-        "D": "Substituir o Balanço Patrimonial."
-      },
-      "discipline": "Contabilidade Gerencial",
-      "correctAnswer": "B",
-      "explanation": "Os KPIs (indicadores-chave de desempenho) são métricas utilizadas para mensurar fatores críticos de sucesso vinculados aos objetivos estratégicos da organização, permitindo o acompanhamento e o controle do desempenho ao longo do tempo, e não têm relação direta com o registro contábil ou a apuração de tributos."
+    "afterTableText": "Com base exclusivamente nas informações acima, o montante registrado na conta de participação de acionistas não controladores no balanço consolidado da investidora Alfa S.A. em 31/12/2023 deverá ser de"
+  },
+  {
+    "question": "Uma empresa adquiriu uma máquina e registrou na contabilidade os seguintes dispêndios:\n• Preço de aquisição: R$ 500.000,00;\n• Imposto de importação: R$ 50.000,00 (não recuperável);\n• Preparação do local: R$ 100.000,00;\n• Custo com materiais consumido na realização de testes de funcionamento: R$ 50.000,00;\n• Honorários dos técnicos que realizaram os testes: R$ 60.000,00;\n• Vida útil estimada: 10 anos;\n• Valor residual: R$ 100.000,00.\nDe acordo com a NBC TG 27 (R4) – ATIVO IMOBILIZADO, o custo da máquina, ou seja, o valor contábil de registro inicial desse imobilizado, será de",
+    "options": {
+      "A": "R$ 500.000,00.",
+      "B": "R$ 550.000,00.",
+      "C": "R$ 650.000,00.",
+      "D": "R$ 760.000,00."
     },
-    {
-      "question": "Análise de variações (preço/quantidade) é útil para:",
-      "options": {
-        "A": "Avaliar desempenho comparando real vs. orçado.",
-        "B": "Definir a estrutura de capital.",
-        "C": "Reconhecer receita no IFRS 15.",
-        "D": "Aprovar demonstrações em assembleia."
-      },
-      "discipline": "Contabilidade Gerencial",
-      "correctAnswer": "A",
-      "explanation": "A análise de variações confronta os valores orçados (padrão) com os valores efetivamente realizados, decompondo as diferenças totais em variações de preço e de quantidade, o que auxilia a administração na avaliação do desempenho e na identificação das causas dos desvios observados."
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "D",
+    "explanation": "Integram o custo: preço 500.000 + imposto não recuperável 50.000 + preparação do local 100.000 + materiais dos testes 50.000 + honorários dos testes 60.000 = R$ 760.000,00. Vida útil e valor residual afetam apenas a depreciação."
+  },
+  {
+    "question": "Uma empresa adquiriu uma máquina em 01/01/2020 pelo custo total de R$ 240.000,00. No registro inicial da máquina no imobilizado, a empresa estimou a vida útil da máquina em 8 anos, sem valor residual. Na data da aquisição, a empresa iniciou a depreciação pelo método linear. Em 31/12/2024, a empresa reavaliou a vida útil para 10 anos, aumentando em 2 anos a vida útil inicialmente estimada. Além disso, verificou que o valor residual da máquina passou a ser de R$ 40.000,00.\nCom base exclusivamente nos dados acima apresentados, o valor anual da despesa de depreciação a ser contabilizada a partir das alterações ocorridas em 31/12/2024 deve ser de",
+    "options": {
+      "A": "R$ 40.000,00.",
+      "B": "R$ 30.000,00.",
+      "C": "R$ 18.000,00.",
+      "D": "R$ 10.000,00."
     },
-    {
-      "question": "No setor público, a evidenciação patrimonial segue, entre outras, as diretrizes do:",
-      "options": {
-        "A": "MCASP e NBC TSP.",
-        "B": "CLT e CPC 06.",
-        "C": "Lei das S.A. e CVM.",
-        "D": "COSIF exclusivo."
-      },
-      "discipline": "Contabilidade Aplicada ao Setor Público",
-      "correctAnswer": "A",
-      "explanation": "No setor público brasileiro, a evidenciação patrimonial e contábil é orientada pelo Manual de Contabilidade Aplicada ao Setor Público (MCASP) e pelas Normas Brasileiras de Contabilidade Aplicadas ao Setor Público (NBC TSP), que convergem os procedimentos contábeis governamentais aos padrões internacionais (IPSAS)."
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "D",
+    "explanation": "Depreciação de 2020 a 2024: 5 × 30.000 = 150.000; valor contábil = 90.000. Nova vida total de 10 anos → restam 5 anos. Nova depreciação anual = (90.000 − 40.000) ÷ 5 = R$ 10.000,00."
+  },
+  {
+    "question": "A Indústria Cadeiras Maceió Ltda. produz e comercializa cadeiras de escritório. No mês de setembro de X4, a empresa produziu 30.000 cadeiras e não possuía estoque inicial. No mês, vendeu 24.000 unidades a um preço unitário de R$ 100,00. Os custos variáveis totais, incluindo matéria-prima, mão de obra direta e outros custos variáveis, somaram R$ 1.800.000,00. Os custos fixos, compostos principalmente por aluguel da fábrica, depreciação do maquinário e salários fixos dos supervisores da produção, totalizaram R$ 200.000,00. As despesas fixas, como gastos com administração e vendas, somaram R$ 100.000,00.\nCom base nessas informações, o lucro obtido com as vendas, aplicando o método de custeio variável, foi de",
+    "options": {
+      "A": "R$ 660.000,00.",
+      "B": "R$ 960.000,00.",
+      "C": "R$ 700.000,00.",
+      "D": "R$ 300.000,00."
     },
-    {
-      "question": "Restos a pagar não processados referem-se a:",
-      "options": {
-        "A": "Despesas empenhadas e liquidadas, sem pagamento.",
-        "B": "Despesas empenhadas, ainda não liquidadas.",
-        "C": "Despesas pagas e não empenhadas.",
-        "D": "Receitas a recolher."
-      },
-      "discipline": "Contabilidade Aplicada ao Setor Público",
-      "correctAnswer": "B",
-      "explanation": "Restos a pagar não processados correspondem às despesas orçamentárias empenhadas, mas ainda não liquidadas, ou seja, cujo direito do credor ainda não foi verificado e atestado. Diferem dos restos a pagar processados, que já foram liquidados e aguardam apenas o pagamento."
+    "discipline": "Contabilidade de Custos",
+    "correctAnswer": "A",
+    "explanation": "Custo variável unitário = 1.800.000 ÷ 30.000 = 60. Receita = 24.000 × 100 = 2.400.000. Custo variável dos vendidos = 24.000 × 60 = 1.440.000. Margem de contribuição = 960.000. No custeio variável, custos e despesas fixos vão integralmente ao resultado: 960.000 − 200.000 − 100.000 = R$ 660.000,00."
+  },
+  {
+    "question": "Em janeiro de 2024, uma fábrica que produz bolas de futebol incorreu nos seguintes gastos: aluguel do imóvel e das máquinas: R$ 30.000,00; embalagens indispensáveis ao produto final: R$ 2.000,00; matéria-prima: R$ 10.000,00; seguro do imóvel: R$ 5.000,00.\nAssinale a opção que indica os custos fixos da fábrica no mês.",
+    "options": {
+      "A": "R$ 5.000,00.",
+      "B": "R$ 30.000,00.",
+      "C": "R$ 35.000,00.",
+      "D": "R$ 45.000,00."
     },
-    {
-      "question": "O regime contábil patrimonial no setor público significa:",
-      "options": {
-        "A": "Reconhecimento apenas pelo caixa.",
-        "B": "Reconhecimento pelo caixa para receita e competência para despesa.",
-        "C": "Reconhecimento por competência para ativos, passivos, receitas e despesas.",
-        "D": "Reconhecimento por competência apenas para investimentos."
-      },
-      "discipline": "Contabilidade Aplicada ao Setor Público",
-      "correctAnswer": "C",
-      "explanation": "O regime contábil patrimonial adotado no setor público brasileiro, em conformidade com as NBC TSP e o MCASP, determina o reconhecimento de ativos, passivos, receitas e despesas pelo regime de competência, superando o antigo modelo misto em que apenas as despesas seguiam a competência e as receitas o regime de caixa."
+    "discipline": "Contabilidade de Custos",
+    "correctAnswer": "C",
+    "explanation": "Custos fixos não variam com o volume produzido: aluguel 30.000 + seguro 5.000 = R$ 35.000,00. Embalagens e matéria-prima são custos variáveis."
+  },
+  {
+    "question": "Leia o fragmento a seguir:\n“Departamento é a unidade _____ administrativa para a Contabilidade de Custos, representada, na maioria dos casos, por pessoas e máquinas, em que se desenvolvem atividades _____.”\nAssinale a opção cujos itens completam corretamente as lacunas do fragmento.",
+    "options": {
+      "A": "padrão – heterogêneas",
+      "B": "mínima – homogêneas",
+      "C": "máxima – complementares",
+      "D": "padrão – complementares"
     },
-    {
-      "question": "A Demonstração das Variações Patrimoniais (DVP) evidencia:",
-      "options": {
-        "A": "Variações orçamentárias exclusivamente.",
-        "B": "Variações patrimoniais aumentativas e diminutivas.",
-        "C": "Somente restos a pagar processados.",
-        "D": "Somente mutações financeiras."
-      },
-      "discipline": "Contabilidade Aplicada ao Setor Público",
-      "correctAnswer": "B",
-      "explanation": "A Demonstração das Variações Patrimoniais (DVP) evidencia as variações patrimoniais quantitativas do período, classificadas em aumentativas (como receitas e ganhos) e diminutivas (como despesas e perdas), que afetam o patrimônio líquido da entidade pública, e não se limita a aspectos orçamentários ou puramente financeiros."
+    "discipline": "Contabilidade de Custos",
+    "correctAnswer": "B",
+    "explanation": "Na definição clássica (Eliseu Martins), departamento é a unidade mínima administrativa para a Contabilidade de Custos, representada por pessoas e máquinas, em que se desenvolvem atividades homogêneas."
+  },
+  {
+    "question": "Gasto pode ser definido como o sacrifício financeiro necessário para obter um produto ou serviço, representado pela entrega ou promessa de entrega de ativos. Assim, custos, despesas, investimentos e desembolsos são tipos de gastos. Em relação ao tema, analise as afirmativas a seguir.\nI. Custo é um gasto diretamente relacionado a um bem ou serviço utilizado na produção de outros bens e serviços.\nII. Despesa é um gasto com bens ou serviços consumidos direta ou indiretamente para obtenção de receitas.\nIII. Investimento é um gasto que se tornou um item do patrimônio líquido em função da expectativa de geração futura de caixa para a entidade ou em função de sua vida útil.\nIV. Desembolso é um gasto que ocorre quando bens ou serviços são consumidos de forma anormal e/ou involuntária que afetam diretamente o resultado da entidade.\nEstão corretas as afirmativas",
+    "options": {
+      "A": "III e IV, apenas.",
+      "B": "I, II e III, apenas.",
+      "C": "I e II, apenas.",
+      "D": "II, III e IV, apenas."
     },
-    {
-      "question": "A controladoria tem, como missão típica:",
-      "options": {
-        "A": "Auditar demonstrações contábeis.",
-        "B": "Definir políticas tributárias governamentais.",
-        "C": "Dar suporte à gestão para alcançar objetivos, integrando planejamento, execução e controle.",
-        "D": "Exercer função jurisdicional."
-      },
-      "discipline": "Controladoria",
-      "correctAnswer": "C",
-      "explanation": "A controladoria tem como missão típica dar suporte ao processo de gestão da entidade, integrando as funções de planejamento, execução e controle, de modo a assegurar a otimização do resultado econômico e o cumprimento dos objetivos organizacionais. Não se confunde com a auditoria (que examina e opina sobre demonstrações) nem com funções tributárias ou jurisdicionais."
+    "discipline": "Contabilidade de Custos",
+    "correctAnswer": "C",
+    "explanation": "I e II estão corretas. III está errada: investimento é o gasto ativado (registrado no ATIVO) por sua vida útil ou benefícios futuros, não no patrimônio líquido. IV está errada: isso é a definição de perda; desembolso é o pagamento resultante da aquisição do bem ou serviço."
+  },
+  {
+    "question": "Em 01/01/2024, uma loja de teclados apresentava os seguintes saldos em seu balanço patrimonial:\n• Disponibilidades: R$ 60.000,00;\n• Estoque: R$ 240.000,00;\n• Patrimônio Líquido: R$ 300.000,00.\nO estoque era composto por 400 unidades de teclado, sendo que cada uma era vendida por R$ 1.000,00. No primeiro semestre de 2024, os gastos fixos, considerando a loja e o escritório, foram os seguintes:\n• Aluguel: R$ 36.000,00;\n• Depreciação: R$ 30.000,00;\n• Salários: R$ 60.000,00.\nAlém disso, foi paga, antecipadamente, uma despesa de R$ 4.000,00 relacionada ao segundo semestre do ano.\nO ponto de equilíbrio contábil da loja, em unidades, no primeiro semestre de 2024, foi de",
+    "options": {
+      "A": "240.",
+      "B": "300.",
+      "C": "315.",
+      "D": "375."
     },
-    {
-      "question": "Balanced Scorecard (BSC) integra objetivos em quatro perspectivas tradicionais:",
-      "options": {
-        "A": "Financeira; Clientes; Processos Internos; Aprendizado e Crescimento.",
-        "B": "Financeira; Fiscal; Trabalhista; Ambiental.",
-        "C": "Produção; Vendas; Compras; RH.",
-        "D": "Contábil; Jurídica; Operacional; Societária."
-      },
-      "discipline": "Controladoria",
-      "correctAnswer": "A",
-      "explanation": "O Balanced Scorecard, criado por Kaplan e Norton, estrutura os objetivos estratégicos da organização em quatro perspectivas integradas: financeira, clientes, processos internos e aprendizado e crescimento, proporcionando uma visão balanceada entre indicadores financeiros e não financeiros de desempenho."
+    "discipline": "Contabilidade Gerencial",
+    "correctAnswer": "C",
+    "explanation": "Custo unitário = 240.000 ÷ 400 = 600; margem de contribuição unitária = 1.000 − 600 = 400. Gastos fixos do semestre = 36.000 + 30.000 + 60.000 = 126.000 (a despesa antecipada é do 2º semestre e não entra; a depreciação entra no PE contábil). PE = 126.000 ÷ 400 = 315 unidades."
+  },
+  {
+    "question": "Acerca do Modelo de Determinação do Preço de Transferência, avalie as afirmativas a seguir.\nI. No Modelo de Preço de Transferência Baseado em Custo Total Realizado (Full Cost), o bem/serviço é transferido pelo valor resultante do somatório dos custos totais incorridos (fixos e variáveis) dividido pelo volume de produção de um determinado período (custeio por absorção).\nII. No Modelo de Preço de Transferência Baseado em Negociação entre os Gestores, o bem/serviço é transferido pelo preço vigente no mercado, que pode ser um preço médio.\nIII. No Modelo de Preço de Transferência Baseado em Custo de Oportunidade, o preço do bem/serviço transferido estrutura-se a partir da premissa de que deveria refletir o valor do benefício possível de ser auferido na melhor alternativa econômica de obtenção dos insumos demandados.\nEstá correto o que se afirma em",
+    "options": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "I, II e III."
     },
-    {
-      "question": "Orçamento matricial (matricial budgeting) busca:",
-      "options": {
-        "A": "Eliminar o controle por centros de custo.",
-        "B": "Cruzar responsabilidades (funções x projetos) para melhor alocação.",
-        "C": "Focar apenas no curto prazo.",
-        "D": "Substituir a contabilidade financeira."
-      },
-      "discipline": "Controladoria",
-      "correctAnswer": "B",
-      "explanation": "O orçamento matricial cruza responsabilidades entre funções (categorias de gastos) e projetos ou eventos econômicos, atribuindo a diferentes gestores a corresponsabilidade por uma mesma linha de despesa, o que fortalece o controle cruzado, reduz desperdícios e melhora a alocação de recursos em relação ao orçamento tradicional por centro de custo isolado."
+    "discipline": "Contabilidade Gerencial",
+    "correctAnswer": "C",
+    "explanation": "I e III descrevem corretamente os modelos de custo total e de custo de oportunidade. II está errada: a transferência pelo preço vigente no mercado é o modelo baseado em preço de mercado; no modelo negociado, o preço resulta de acordo entre os gestores das áreas."
+  },
+  {
+    "question": "Analise as contas do Balanço Patrimonial a seguir:",
+    "options": {
+      "A": "2,00 e 1,00.",
+      "B": "1,00 e 2,00.",
+      "C": "1,00 e 2,60.",
+      "D": "2,00 e 0,75."
     },
-    {
-      "question": "Ciclo PDCA significa:",
-      "options": {
-        "A": "Plan, Do, Check, Act.",
-        "B": "Prepare, Deliver, Control, Audit.",
-        "C": "Plan, Drive, Control, Adjust.",
-        "D": "Project, Design, Control, Assess."
-      },
-      "discipline": "Controladoria",
-      "correctAnswer": "A",
-      "explanation": "O ciclo PDCA (Plan, Do, Check, Act — planejar, executar, verificar e agir corretivamente) é uma ferramenta de gestão da qualidade utilizada para promover a melhoria contínua de processos, aplicando-se também ao planejamento e controle orçamentário na controladoria."
+    "discipline": "Contabilidade Gerencial",
+    "correctAnswer": "B",
+    "explanation": "Ativo circulante = caixa 5.000 + aplicações 10.000 + contas a receber 15.000 + estoques 30.000 = 60.000. Passivo circulante = fornecedores 15.000 + impostos 5.000 + empréstimos de curto prazo 10.000 = 30.000. Liquidez corrente = 60.000 ÷ 30.000 = 2,00. Liquidez seca = (60.000 − 30.000) ÷ 30.000 = 1,00.",
+    "table": {
+      "headers": [
+        [
+          "Ativo",
+          "2023",
+          "Passivo",
+          "2023"
+        ]
+      ],
+      "rows": [
+        [
+          "Caixa",
+          "R$ 5.000,00",
+          "Fornecedores",
+          "R$ 15.000,00"
+        ],
+        [
+          "Aplicações financeiras",
+          "R$ 10.000,00",
+          "Impostos a pagar",
+          "R$ 5.000,00"
+        ],
+        [
+          "Contas a receber",
+          "R$ 15.000,00",
+          "Empréstimos de curto prazo",
+          "R$ 10.000,00"
+        ],
+        [
+          "Estoques",
+          "R$ 30.000,00",
+          "Empréstimos de longo prazo",
+          "R$ 20.000,00"
+        ],
+        [
+          "Imobilizado",
+          "R$ 10.000,00",
+          "Patrimônio líquido",
+          "R$ 80.000,00"
+        ],
+        [
+          "Intangível",
+          "R$ 50.000,00",
+          "",
+          ""
+        ],
+        [
+          "Investimentos",
+          "R$ 10.000,00",
+          "",
+          ""
+        ],
+        [
+          "TOTAL",
+          "R$ 130.000,00",
+          "TOTAL",
+          "R$ 130.000,00"
+        ]
+      ]
     },
-    {
-      "question": "Na auditoria, risco de auditoria é composto por:",
-      "options": {
-        "A": "Risco inerente × risco de controle × risco de detecção.",
-        "B": "Risco cambial × risco de crédito × risco de mercado.",
-        "C": "Risco político × risco país × risco legal.",
-        "D": "Risco financeiro × risco operacional × risco reputacional."
-      },
-      "discipline": "Auditoria Contábil",
-      "correctAnswer": "A",
-      "explanation": "Segundo o modelo de risco de auditoria previsto na NBC TA 200 (equivalente à ISA 200), o risco de auditoria resulta da combinação entre o risco inerente, o risco de controle e o risco de detecção (RA = RI × RC × RD), e não de riscos financeiros ou de mercado, que são objeto de outras análises."
+    "afterTableText": "O Índice de Liquidez Seca e o Índice de Liquidez Corrente são, respectivamente, iguais a"
+  },
+  {
+    "question": "A Lei Orçamentária Anual de cada ente federado deverá conter todas as receitas e despesas de todos os Poderes, órgãos, entidades, fundos e fundações instituídas e mantidas pelo Poder Público.\nEsse princípio orçamentário é denominado",
+    "options": {
+      "A": "Unidade.",
+      "B": "Universalidade.",
+      "C": "Exclusividade.",
+      "D": "Orçamento Bruto."
     },
-    {
-      "question": "Confirmação externa é um procedimento de:",
-      "options": {
-        "A": "Avaliação de controles.",
-        "B": "Teste substantivo de saldos e transações.",
-        "C": "Procedimento de revisão analítica apenas.",
-        "D": "Procedimento de amostragem estatística."
-      },
-      "discipline": "Auditoria Contábil",
-      "correctAnswer": "B",
-      "explanation": "A confirmação externa (circularização), tratada pela NBC TA 505, é um procedimento substantivo em que o auditor obtém, diretamente de terceiros, a confirmação de saldos ou transações (como contas a receber, a pagar ou saldos bancários), constituindo evidência de auditoria sobre a exatidão dos valores registrados, e não um teste de controles."
+    "discipline": "Contabilidade Aplicada ao Setor Público",
+    "correctAnswer": "B",
+    "explanation": "O princípio da universalidade exige que a LOA contenha todas as receitas e despesas de todos os Poderes, órgãos, entidades, fundos e fundações. Unidade = um único orçamento por ente; exclusividade = a LOA não contém matéria estranha; orçamento bruto = valores pelo total, sem deduções."
+  },
+  {
+    "question": "De acordo com a NBC TSP ESTRUTURA CONCEITUAL – ESTRUTURA CONCEITUAL PARA ELABORAÇÃO E DIVULGAÇÃO DE INFORMAÇÃO CONTÁBIL DE PROPÓSITO GERAL PELAS ENTIDADES DO SETOR PÚBLICO, as informações financeiras e não financeiras são relevantes quando",
+    "options": {
+      "A": "permitem que os usuários compreendam o seu significado.",
+      "B": "retratam a substância da transação, a qual pode não corresponder, necessariamente, à sua forma jurídica.",
+      "C": "são capazes de influenciar significativamente o cumprimento dos objetivos da elaboração e da divulgação da informação contábil.",
+      "D": "estão disponíveis aos usuários a tempo de serem úteis para fins de prestação de contas, responsabilização e tomada de decisão."
     },
-    {
-      "question": "Independência em aparência envolve:",
-      "options": {
-        "A": "A ausência de vínculos financeiros e pessoais percebidos por terceiros.",
-        "B": "Apenas a ausência de vínculo empregatício.",
-        "C": "Somente ausência de participação acionária.",
-        "D": "Apenas evitar relacionamento com fornecedores."
-      },
-      "discipline": "Auditoria Contábil",
-      "correctAnswer": "A",
-      "explanation": "A independência em aparência refere-se à percepção de terceiros bem informados de que não existem vínculos financeiros, familiares ou pessoais entre o auditor e o cliente que possam comprometer sua objetividade, complementando a independência real (de fato). Não se restringe a um único vínculo específico, como emprego ou participação acionária."
+    "discipline": "Contabilidade Aplicada ao Setor Público",
+    "correctAnswer": "C",
+    "explanation": "Relevância é a capacidade de influenciar significativamente o cumprimento dos objetivos da informação contábil. A descreve compreensibilidade; B, representação fidedigna; D, tempestividade."
+  },
+  {
+    "question": "Com relação aos usuários dos Relatórios Contábeis de Propósito Geral das Entidades do Setor Público (RCPGs), avalie as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n( ) Os RCPGs devem ser elaborados e divulgados, principalmente, para atender às necessidades de informações dos usuários dos serviços e dos provedores de recursos, quando estes detêm a prerrogativa de exigir que a entidade do setor público divulgue as informações que atendam às suas necessidades específicas.\n( ) Os membros do Poder Legislativo são também usuários primários dos RCPGs e utilizam extensiva e continuamente os relatórios enquanto atuam como representantes dos interesses dos usuários de serviços e dos provedores de recursos.\n( ) Alguns usuários dos serviços e alguns provedores de recursos que dependem dos RCPGs para obter informações que eles necessitam para os propósitos de prestação de contas e responsabilização e tomada de decisão podem não ser cidadãos, como, agências bilaterais ou multilaterais.\nDe acordo com a NBC TSP ESTRUTURA CONCEITUAL, as afirmativas são, respectivamente,",
+    "options": {
+      "A": "V – F – F.",
+      "B": "V – F – V.",
+      "C": "F – V – V.",
+      "D": "V – V – F."
     },
-    {
-      "question": "Relatório com ressalva é emitido quando:",
-      "options": {
-        "A": "Não há distorções relevantes.",
-        "B": "Há limitação de escopo generalizada.",
-        "C": "Há distorção relevante mas não generalizada.",
-        "D": "Conclui-se pela não divulgação de incerteza relevante."
-      },
-      "discipline": "Auditoria Contábil",
-      "correctAnswer": "C",
-      "explanation": "Conforme a NBC TA 705, o relatório com ressalva (opinião modificada) é emitido quando o auditor conclui que existem distorções relevantes, porém restritas a elementos, contas ou itens específicos das demonstrações contábeis (não generalizadas/pervasivas). Quando as distorções ou a limitação de escopo são generalizadas, o auditor emite opinião adversa ou se abstém de opinar."
+    "discipline": "Contabilidade Aplicada ao Setor Público",
+    "correctAnswer": "C",
+    "explanation": "A primeira é falsa: os RCPGs atendem principalmente aos usuários que NÃO têm a prerrogativa de exigir informações específicas. A segunda é verdadeira: o Legislativo é usuário primário. A terceira é verdadeira: há usuários e provedores que não são cidadãos, como agências bilaterais ou multilaterais."
+  },
+  {
+    "question": "Em 2022, uma entidade tinha o seu desempenho financeiro analisado com base no Retorno sobre o Investimento. Em 2023, a administração da entidade determinou que o seu desempenho passasse a ser avaliado com base no EVA (Valor Econômico Agregado).\nUma vantagem dessa substituição é a incorporação, na avaliação,",
+    "options": {
+      "A": "do custo de oportunidade.",
+      "B": "das receitas operacionais.",
+      "C": "das despesas operacionais.",
+      "D": "das receitas financeiras."
     },
-    {
-      "question": "O laudo pericial contábil deve conter, entre outros:",
-      "options": {
-        "A": "Opinião de auditor independente.",
-        "B": "Descrição dos procedimentos, fundamentação técnica e conclusões.",
-        "C": "Apenas resumo dos achados, sem anexos.",
-        "D": "Somente assinaturas das partes litigantes."
-      },
-      "discipline": "Perícia Contábil",
-      "correctAnswer": "B",
-      "explanation": "Conforme a NBC TP 01, o laudo pericial contábil deve conter, entre outros elementos, a descrição detalhada dos procedimentos periciais realizados, a fundamentação técnico-científica das conclusões e as respostas aos quesitos formulados, sendo elaborado e assinado exclusivamente pelo perito nomeado, e não pelas partes ou por auditor independente."
+    "discipline": "Controladoria",
+    "correctAnswer": "A",
+    "explanation": "O EVA deduz do lucro operacional o custo de todo o capital empregado, inclusive o capital próprio. Assim, incorpora o custo de oportunidade dos investidores, o que o ROI não faz."
+  },
+  {
+    "question": "A Administração de uma empresa, na elaboração de seu plano estratégico, deve, na medida do possível, observar alguns aspectos de formalidade necessários dado a sua relevância e seu impacto nas operações da empresa. A respeito desse tema, avalie as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n( ) O Plano Estratégico deve ser executado pela Controladoria sob o comando da alta administração da empresa.\n( ) Uma vez elaborado e aprovado, o Plano Estratégico não deve ser alterado ou ajustado.\n( ) Planejamento Estratégico é a atividade que se ocupa da implementação do Plano Estratégico e assegura que os recursos necessários foram obtidos e também que estão sendo usados de maneira eficiente.\n( ) A elaboração de um Planejamento Estratégico deve levar em consideração que todas as decisões são interdependentes, sejam elas simples ou complexas. Assim, um dos principais desafios dessa atividade é um ajustamento dessa cadeia sistêmica de decisões e a avaliação de suas consequências.\nAs afirmativas são, respectivamente,",
+    "options": {
+      "A": "F – V – V – F.",
+      "B": "F – V – F – V.",
+      "C": "V – F – F – V.",
+      "D": "V – F – V – F."
     },
-    {
-      "question": "O perito contador deve observar, primordialmente:",
-      "options": {
-        "A": "Independência, imparcialidade e competência técnica.",
-        "B": "Defesa dos interesses do contratante em qualquer situação.",
-        "C": "Sigilo apenas quando o juiz exigir.",
-        "D": "Ausência de fundamentação técnica."
-      },
-      "discipline": "Perícia Contábil",
-      "correctAnswer": "A",
-      "explanation": "O perito contador, como auxiliar da justiça, deve pautar sua atuação pela independência, imparcialidade e competência técnica, apresentando conclusões fundamentadas exclusivamente em critérios técnicos e científicos, sem se vincular aos interesses de quem o contratou ou nomeou."
+    "discipline": "Controladoria",
+    "correctAnswer": "C",
+    "explanation": "A primeira é verdadeira, segundo o gabarito. A segunda é falsa: o plano deve ser revisto e ajustado quando o ambiente muda. A terceira é falsa: a implementação e o uso eficiente dos recursos são objeto do controle estratégico, não do planejamento. A quarta é verdadeira: as decisões são interdependentes."
+  },
+  {
+    "question": "Uma empresa de auditoria independente precisou contratar o trabalho de um especialista na área de Tecnologia da Informação. Após receber as conclusões do especialista, foi constatado que esse trabalho era adequado para fins da auditoria.\nCom base na NBC TA 620 – UTILIZAÇÃO DO TRABALHO DE ESPECIALISTAS, assinale a afirmativa correta acerca da responsabilidade do auditor ao emitir a sua opinião.",
+    "options": {
+      "A": "O auditor tem sua responsabilidade dividida com o especialista em todo o trabalho.",
+      "B": "O auditor é o único responsável por expressar opinião de auditoria, e essa responsabilidade não é reduzida pelo trabalho de especialista contratado pelo auditor.",
+      "C": "O auditor é responsável pela parte contábil, e o especialista, pelo trabalho que fez.",
+      "D": "O auditor, modificando sua opinião em virtude do trabalho do especialista, não terá nenhuma responsabilidade, sendo a responsabilidade transferida ao especialista."
     },
-    {
-      "question": "Quesitos são:",
-      "options": {
-        "A": "Honorários definidos pelo perito.",
-        "B": "Perguntas formuladas pelas partes ou pelo juízo para elucidar pontos técnicos.",
-        "C": "Laudos preliminares do assistente técnico.",
-        "D": "Pareceres de auditoria."
-      },
-      "discipline": "Perícia Contábil",
-      "correctAnswer": "B",
-      "explanation": "Quesitos são as perguntas técnicas formuladas pelas partes do processo ou pelo próprio juízo, a serem respondidas pelo perito no curso dos trabalhos periciais, com o objetivo de esclarecer pontos controvertidos de natureza contábil relevantes para a decisão da causa."
+    "discipline": "Auditoria Contábil",
+    "correctAnswer": "B",
+    "explanation": "A NBC TA 620 estabelece que o auditor tem responsabilidade exclusiva pela opinião expressa, e essa responsabilidade não é reduzida pela utilização do trabalho de especialista."
+  },
+  {
+    "question": "No exercício de 2024, uma sociedade empresária foi incluída em um Plano de Refinanciamento de Impostos. O fato foi apropriadamente divulgado nas demonstrações contábeis. Mesmo sendo divulgado o Plano de Refinanciamento de Impostos, o auditor julgou que o assunto é de importância fundamental para o entendimento pelos usuários das demonstrações contábeis.\nAssim, o auditor independente incluirá, em seu relatório,",
+    "options": {
+      "A": "uma ressalva.",
+      "B": "um fato relevante.",
+      "C": "um parágrafo de ênfase.",
+      "D": "um parágrafo de outros assuntos."
     },
-    {
-      "question": "Assistente técnico é:",
-      "options": {
-        "A": "Perito nomeado pelo juízo.",
-        "B": "Profissional indicado por uma das partes para acompanhar os trabalhos periciais.",
-        "C": "Servidor do cartório.",
-        "D": "Testemunha técnica do Ministério Público."
-      },
-      "discipline": "Perícia Contábil",
-      "correctAnswer": "B",
-      "explanation": "O assistente técnico é o profissional de confiança indicado por uma das partes do processo para acompanhar e fiscalizar os trabalhos periciais, podendo apresentar quesitos suplementares e parecer técnico próprio, diferindo do perito nomeado pelo juízo, que atua com imparcialidade em relação a todas as partes."
-    }
+    "discipline": "Auditoria Contábil",
+    "correctAnswer": "C",
+    "explanation": "Pela NBC TA 706, o parágrafo de ênfase chama a atenção para assunto apropriadamente apresentado ou divulgado nas demonstrações que, no julgamento do auditor, é fundamental para o entendimento dos usuários. Não há distorção que justifique ressalva; o parágrafo de outros assuntos trata de matéria não apresentada nas demonstrações."
+  },
+  {
+    "question": "Julgue as afirmativas a seguir, com base na NBC TP 01 (R1) – PERÍCIA CONTÁBIL.\nI. Concluídos os trabalhos periciais, o perito nomeado deve apresentar laudo pericial contábil, e o assistente técnico deve oferecer seu parecer pericial contábil, obedecendo aos respectivos prazos legais e/ou contratuais.\nII. O assistente técnico não pode validar o laudo pericial quando o documento tiver sido elaborado por leigo ou profissional de outra área, devendo, nesse caso, oferecer o parecer pericial contábil sobre a matéria periciada.\nIII. Mesmo quando assinado em conjunto por peritos, a responsabilidade acerca do laudo pericial contábil é exclusiva do perito nomeado, não sendo passível a assunção de responsabilidade solidária pelos demais peritos assinantes no documento.\nIV. As respostas aos quesitos devem ser objetivas, completas e não lacônicas.\nEstão corretas as afirmativas",
+    "options": {
+      "A": "III e IV, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e IV, apenas."
+    },
+    "discipline": "Perícia Contábil",
+    "correctAnswer": "D",
+    "explanation": "Pelo gabarito definitivo, estão corretas II e IV: o assistente técnico não pode validar laudo elaborado por leigo ou profissional de outra área, e as respostas aos quesitos devem ser objetivas, completas e não lacônicas. III está errada: quando o laudo é assinado em conjunto, todos os signatários respondem solidariamente. A banca considerou I incorreta por não reproduzir a redação da norma."
+  },
+  {
+    "question": "A Norma Brasileira de Contabilidade Profissional – Perito (NBC PP 01) estabelece as diretrizes e os requisitos para a atuação dos contadores como peritos, incluindo qualificações, deveres, responsabilidades, normas de conduta e as situações que podem acarretar impedimento ou suspeição. Analise as afirmativas a seguir, com base na NBC PP 01, e assinale (V) para a afirmativa verdadeira e (F) para a falsa.\n( ) Em casos de impedimento ou suspeição, o perito contábil tem a opção de continuar no caso desde que obtenha o consentimento expresso de todas as partes envolvidas e da autoridade competente.\n( ) A NBC PP 01 permite que o perito utilize documentos externos aos autos processuais como elementos de prova, desde que previamente acordado com as partes e autorizado pelo juiz ou autoridade competente.\n( ) O perito contábil deve elaborar a proposta de honorários periciais considerando não apenas os custos e o tempo necessário para a execução dos trabalhos, mas também levando em conta a relevância e o risco envolvidos no objeto da perícia.\nAs afirmativas são, respectivamente,",
+    "options": {
+      "A": "F – F – V.",
+      "B": "V – F – F.",
+      "C": "F – V – F.",
+      "D": "V – V – V."
+    },
+    "discipline": "Perícia Contábil",
+    "correctAnswer": "A",
+    "explanation": "A primeira é falsa: havendo impedimento ou suspeição, o perito deve se declarar impedido ou suspeito, e o consentimento das partes não afasta essa situação. A segunda é falsa: a norma não condiciona a busca de documentos a acordo prévio com as partes. A terceira é verdadeira: a proposta de honorários considera relevância, vulto, risco e complexidade, além do tempo e dos custos."
+  }
 ]

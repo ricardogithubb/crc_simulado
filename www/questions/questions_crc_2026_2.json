@@ -31,7 +31,7 @@
       "C": "19º pagamento.",
       "D": "20º pagamento."
     },
-    "discipline": "Matemática Financeira",
+    "discipline": "Matemática Financeira e Estatística",
     "correctAnswer": "B",
     "explanation": "Amortização constante = 500.000 / 40 = R$ 12.500. Na parcela k, o saldo anterior é 500.000 − 12.500 × (k − 1) e os juros são 2% desse saldo. Assim, Pk = 12.500 + 10.000 − 250 × (k − 1). Fazendo 22.500 − 250 × (k − 1) = 18.250, obtém-se k − 1 = 17, logo k = 18."
   },
@@ -43,7 +43,7 @@
       "C": "R$ 28.160,00.",
       "D": "R$ 29.160,00."
     },
-    "discipline": "Matemática Financeira",
+    "discipline": "Matemática Financeira e Estatística",
     "correctAnswer": "D",
     "explanation": "M = C × (1 + i)^n = 25.000 × (1,08)² = 25.000 × 1,1664 = R$ 29.160,00."
   },
@@ -55,7 +55,7 @@
       "C": "público integrante da Administração Indireta, foi criada por lei específica.",
       "D": "privado integrante da Administração Indireta, foi criada por lei específica."
     },
-    "discipline": "Direito Administrativo",
+    "discipline": "Noções de Direito e Legislação Aplicada",
     "correctAnswer": "C",
     "explanation": "Autarquias são pessoas jurídicas de direito público integrantes da Administração Indireta e, nos termos do art. 37, XIX, da CF, são criadas diretamente por lei específica (diferentemente das empresas públicas e sociedades de economia mista, cuja criação é apenas autorizada por lei)."
   },
@@ -67,7 +67,7 @@
       "C": "o objeto do ato administrativo punitivo.",
       "D": "o móvel do ato administrativo punitivo."
     },
-    "discipline": "Direito Administrativo",
+    "discipline": "Noções de Direito e Legislação Aplicada",
     "correctAnswer": "B",
     "explanation": "Motivo é a situação de fato e de direito que autoriza ou exige a prática do ato. A infração funcional é o pressuposto fático que fundamenta a punição, sendo, portanto, o motivo. O objeto é a própria suspensão; a finalidade é o interesse público (disciplina do serviço); o móvel é a intenção do agente."
   },
@@ -79,7 +79,7 @@
       "C": "legalidade.",
       "D": "eficiência."
     },
-    "discipline": "Direito Administrativo",
+    "discipline": "Noções de Direito e Legislação Aplicada",
     "correctAnswer": "D",
     "explanation": "O princípio da eficiência foi inserido no caput do art. 37 da CF pela EC nº 19/1998 (Reforma Administrativa), marco da transição para a Administração Pública gerencial, voltada a resultados e à realização célere e adequada das finalidades públicas."
   },
@@ -91,7 +91,7 @@
       "C": "deve adaptar o nível de transparência das informações à conveniência da administração.",
       "D": "tem a função social de produzir informações úteis, fidedignas e transparentes para os diversos usuários, preservando o interesse público e a confiança na profissão contábil."
     },
-    "discipline": "Ética Profissional",
+    "discipline": "Legislação e Ética Profissional",
     "correctAnswer": "D",
     "explanation": "O Código de Ética e a NBC PG 100 destacam a responsabilidade do contador de atuar no interesse público, com integridade e objetividade. A Contabilidade tem função social de produzir informações úteis e fidedignas aos diversos usuários; omitir detalhes para evitar questionamentos de credores e investidores violaria esses princípios."
   },
@@ -103,7 +103,7 @@
       "C": "impessoal e delegável, exigindo supervisão seletiva, inobservância das normas profissionais e embate com a fiscalização a respeito do interesse público.",
       "D": "pessoal e indelegável, exigindo supervisão efetiva, observância das normas profissionais e cooperação com a fiscalização para preservar o interesse público."
     },
-    "discipline": "Ética Profissional",
+    "discipline": "Legislação e Ética Profissional",
     "correctAnswer": "D",
     "explanation": "A responsabilidade técnica é pessoal e indelegável, não se limitando ao contrato com o cliente: alcança o interesse público. Exige supervisão efetiva dos trabalhos, cumprimento das normas e colaboração com a fiscalização. A opção A erra ao restringi-la ao vínculo contratual."
   },
@@ -115,7 +115,7 @@
       "C": "F – F – V.",
       "D": "V – V – F."
     },
-    "discipline": "Ética Profissional",
+    "discipline": "Legislação e Ética Profissional",
     "correctAnswer": "A",
     "explanation": "F: os peritos inscritos no CNPC também estão obrigados à EPC. V: a norma exige o mínimo de 40 pontos anuais, com parte mínima em aquisição de conhecimento, de modo que 35 pontos são insuficientes. V: a comprovação deve ser enviada até 31 de janeiro do ano subsequente, logo o envio em 20 de fevereiro foi intempestivo."
   },
@@ -163,7 +163,7 @@
       "C": "é um evento subsequente que representa condição surgida após a data-base, devendo ser divulgado em nota explicativa.",
       "D": "é um evento subsequente que exige ajuste nas demonstrações contábeis, pois evidencia uma condição existente na data-base."
     },
-    "discipline": "Contabilidade Societária",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "C",
     "explanation": "O incêndio ocorreu entre a data-base e a autorização para emissão, sendo evento subsequente. Como a condição surgiu após a data-base, é um evento que não origina ajuste; por ser relevante, deve ser divulgado em nota explicativa (natureza e estimativa do efeito financeiro)."
   },
@@ -175,7 +175,7 @@
       "C": "reconhecer uma perda por desvalorização no valor de R$ 5.000,00, para ajustar o valor contábil ao valor recuperável.",
       "D": "ajustar o valor do ativo para R$ 130.000,00, em observância ao princípio da prudência."
     },
-    "discipline": "Contabilidade Societária",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "C",
     "explanation": "Valor recuperável é o MAIOR entre o valor justo líquido de despesas de venda (130.000) e o valor em uso (145.000), ou seja, R$ 145.000. Como o valor contábil (150.000) supera o recuperável, reconhece-se perda de 150.000 − 145.000 = R$ 5.000."
   },
@@ -187,7 +187,7 @@
       "C": "R$ 200.000,00.",
       "D": "R$ 210.000,00."
     },
-    "discipline": "Contabilidade Societária",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "A",
     "explanation": "Compõem o custo: preço de compra (200.000) + frete e seguro (10.000) + preparação do local (15.000) + testes de funcionamento (3.000) = R$ 228.000. Gastos com treinamento de pessoal não integram o custo do imobilizado, sendo reconhecidos como despesa."
   },
@@ -199,7 +199,7 @@
       "C": "A empresa não amortiza a marca de vida útil indefinida, mas realiza anualmente o teste de redução ao valor recuperável desse ativo.",
       "D": "A empresa utiliza as taxas de depreciação definidas pela legislação fiscal para registrar a depreciação das máquinas nas demonstrações contábeis societárias."
     },
-    "discipline": "Contabilidade Societária",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "C",
     "explanation": "Intangível com vida útil indefinida não é amortizado, mas deve ser testado anualmente quanto ao valor recuperável (e sempre que houver indícios). A amortização começa quando o ativo está disponível para uso (A); não há taxa fixa para vida indefinida (B); a depreciação societária deve refletir a vida útil econômica, não taxas fiscais (D)."
   },
@@ -211,7 +211,7 @@
       "C": "R$ 82.000,00.",
       "D": "R$ 104.000,00."
     },
-    "discipline": "Contabilidade de Custos e Estoques",
+    "discipline": "Contabilidade de Custos",
     "correctAnswer": "A",
     "explanation": "O custo de aquisição exclui tributos recuperáveis e inclui o frete: 100.000 − 18.000 (ICMS recuperável) + 4.000 (frete) = R$ 86.000."
   },
@@ -223,7 +223,7 @@
       "C": "CASO 1: Não reconhecer e nem divulgar em notas explicativas; CASO 2: Não reconhecer no Passivo, apenas divulgar como passivo contingente em nota explicativa; CASO 3: Reconhecer provisão no Passivo.",
       "D": "CASO 1: Reconhecer a provisão no Passivo; CASO 2: Não reconhecer e nem divulgar em notas explicativas; CASO 3: Não reconhecer e nem divulgar em notas explicativas."
     },
-    "discipline": "Contabilidade Societária",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "A",
     "explanation": "Perda provável com estimativa confiável: reconhece-se provisão e divulga-se. Perda possível: passivo contingente, apenas divulgado em nota explicativa. Perda remota: não se reconhece nem se divulga."
   },
@@ -247,7 +247,7 @@
       "C": "Débito – Passivo Circulante – Salários a Pagar (R$ 100.000,00); Crédito – Despesa com Salários (R$ 85.000,00); Crédito – Passivo Circulante – INSS a Recolher (R$ 11.000,00), e Crédito – Passivo Circulante – IRRF a Recolher (R$ 4.000,00).",
       "D": "Débito – Despesa com Salários (R$ 100.000,00); Crédito – Passivo Circulante – Salários a Pagar (R$ 85.000,00); Crédito – Passivo Circulante – INSS a Recolher (R$ 11.000,00), e Crédito – Passivo Circulante – IRRF a Recolher (R$ 4.000,00)."
     },
-    "discipline": "Escrituração Contábil",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "D",
     "explanation": "A despesa corresponde ao salário bruto (R$ 100.000). As retenções são obrigações da empresa perante os órgãos (INSS e IRRF a recolher), e o líquido devido aos empregados é 100.000 − 11.000 − 4.000 = R$ 85.000, em Salários a Pagar no Passivo Circulante."
   },
@@ -271,7 +271,7 @@
       "C": "permaneceu o mesmo, assim como o saldo das contas.",
       "D": "permaneceu o mesmo, mas houve modificações nos saldos das contas."
     },
-    "discipline": "Demonstrações Contábeis",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "A",
     "explanation": "Ao reconhecer os dividendos mínimos obrigatórios, a entidade debita o PL (lucros acumulados) e credita Dividendos a Pagar no passivo. Assim, o patrimônio líquido total diminui em R$ 50.000 em 31/12/2025, ainda que o pagamento ocorra apenas em 2026."
   },
@@ -283,7 +283,7 @@
       "C": "consumiu líquido R$ 8.000,00.",
       "D": "consumiu líquido R$ 10.000,00."
     },
-    "discipline": "Demonstrações Contábeis",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "C",
     "explanation": "Na atividade de investimento entram os fluxos efetivos de caixa: saída de R$ 50.000 na compra e entrada de R$ 42.000 na venda, consumindo líquido R$ 8.000. A depreciação (R$ 10.000) e o ganho na venda (R$ 2.000) não são fluxos de caixa."
   },
@@ -295,7 +295,7 @@
       "C": "não reconheceu perda de recuperabilidade de seus ativos.",
       "D": "tem todo o serviço realizado por mão de obra contratada."
     },
-    "discipline": "Demonstrações Contábeis",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "B",
     "explanation": "O Valor Adicionado Recebido em Transferência inclui resultado de equivalência patrimonial, receitas financeiras, aluguéis e royalties recebidos. Sem saldo nesse item, um indicativo possível é a ausência de investimentos em controladas e coligadas (não há equivalência patrimonial)."
   },
@@ -307,7 +307,7 @@
       "C": "R$ 33.000,00.",
       "D": "R$ 38.000,00."
     },
-    "discipline": "Contabilidade Societária",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "A",
     "explanation": "Ativos líquidos identificáveis a valor justo: disponibilidades 12.000 + terrenos 45.000 + marca 18.000 = R$ 75.000. Goodwill = 90.000 − 75.000 = R$ 15.000. A força de trabalho treinada não é ativo identificável separadamente, sendo incluída no goodwill."
   },
@@ -331,7 +331,7 @@
       "C": "R$ 120.000,00.",
       "D": "R$ 150.000,00."
     },
-    "discipline": "Contabilidade Societária",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "A",
     "explanation": "Lucro total na venda intragrupo: 500.000 − 350.000 = R$ 150.000. Como 40% das mercadorias ainda estão no estoque da controlada, o lucro não realizado a eliminar é 40% × 150.000 = R$ 60.000."
   },
@@ -355,7 +355,7 @@
       "C": "Débito: Duplicatas a pagar R$ 11.000,00; Crédito: Despesas com juros R$ 500,00; Crédito: Bancos R$ 10.500,00",
       "D": "Débito: Bancos R$ 10.500,00; Crédito: Duplicatas a pagar R$ 10.000,00; Crédito: Despesas com juros R$ 500,00"
     },
-    "discipline": "Escrituração Contábil",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "A",
     "explanation": "A baixa da obrigação ocorre pelo valor nominal (débito em Duplicatas a Pagar R$ 10.000), os juros de mora são despesa financeira (débito R$ 500) e a saída de recursos é registrada a crédito de Bancos pelo total pago (R$ 10.500)."
   },
@@ -367,7 +367,7 @@
       "C": "R$ 95.000,00.",
       "D": "R$ 97.000,00."
     },
-    "discipline": "Demonstrações Contábeis",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "B",
     "explanation": "Ativo Circulante: caixa 15.000 + duplicatas a receber 45.000 − PECLD 2.000 + estoques 25.000 + adiantamento a fornecedor 10.000 = R$ 93.000. Adiantamento de clientes e fornecedores são passivos; veículos são ativo não circulante (imobilizado)."
   },
@@ -379,7 +379,7 @@
       "C": "R$ 11.473,33.",
       "D": "R$ 11.000,00."
     },
-    "discipline": "Contabilidade Societária",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "C",
     "explanation": "De fev. a out./2025 (9 meses): (410.000 − 50.000) / 360 meses = R$ 1.000/mês → R$ 9.000. Valor contábil em 01/11/2025: 401.000. Nova base: (401.000 − 30.000) / 300 meses = R$ 1.236,67/mês; nov. e dez. → R$ 2.473,33. Total 2025: 9.000 + 2.473,33 = R$ 11.473,33."
   },
@@ -391,7 +391,7 @@
       "C": "R$ 24.000,00.",
       "D": "R$ 25.000,00."
     },
-    "discipline": "Contabilidade de Custos e Estoques",
+    "discipline": "Contabilidade de Custos",
     "correctAnswer": "C",
     "explanation": "Dia 2: 200 un. por R$ 18.000 (média R$ 90). Dia 10: baixa de 100 × 90 → 100 un. / R$ 9.000. Dia 15: +24.000 → 300 un. / R$ 33.000 (média R$ 110). Dia 20: baixa de 200 × 110 → 100 un. / R$ 11.000. Dia 25: +13.000 → 200 un. / R$ 24.000."
   },
@@ -611,7 +611,7 @@
       "C": "vertical da Demonstração do Resultado.",
       "D": "horizontal da Demonstração do Resultado."
     },
-    "discipline": "Análise das Demonstrações Contábeis",
+    "discipline": "Contabilidade Gerencial",
     "correctAnswer": "C",
     "explanation": "A análise vertical da DRE expressa cada item como percentual da receita de vendas, mostrando diretamente a relação entre CMV e receita no mesmo período. A análise horizontal compara a evolução das contas ao longo do tempo."
   },
@@ -623,7 +623,7 @@
       "C": "2,6 e 1,1.",
       "D": "2,0 e 1,5."
     },
-    "discipline": "Análise das Demonstrações Contábeis",
+    "discipline": "Contabilidade Gerencial",
     "correctAnswer": "D",
     "explanation": "Liquidez Geral = (AC + RLP) / (PC + PNC). 2024: 2.000.000 / (400.000 + 100.000 + 500.000) = 2,0. 2025: 3.000.000 / (1.100.000 + 500.000 + 400.000) = 1,5.",
     "table": {
@@ -707,7 +707,7 @@
       "C": "compreensibilidade.",
       "D": "verificabilidade."
     },
-    "discipline": "Contabilidade Pública",
+    "discipline": "Contabilidade Aplicada ao Setor Público",
     "correctAnswer": "B",
     "explanation": "Pela NBC TSP Estrutura Conceitual, a representação fidedigna exige que a informação seja completa, neutra e livre de erro material. A dificuldade em atender a esses atributos compromete justamente essa característica."
   },
@@ -719,7 +719,7 @@
       "C": "unidade ou totalidade; anualidade ou periodicidade; e universalidade.",
       "D": "legalidade; orçamento bruto; e unidade ou totalidade."
     },
-    "discipline": "Contabilidade Pública",
+    "discipline": "Contabilidade Aplicada ao Setor Público",
     "correctAnswer": "C",
     "explanation": "Caso 1: dois orçamentos para o mesmo ente e exercício violam a unidade ou totalidade (um único orçamento por ente). Caso 2: LOA para dois anos viola a anualidade ou periodicidade. Caso 3: omitir receitas e despesas de uma fundação viola a universalidade (a LOA deve conter todas as receitas e despesas dos Poderes, órgãos e entidades)."
   },
@@ -731,7 +731,7 @@
       "C": "incentivada.",
       "D": "obrigatória."
     },
-    "discipline": "Contabilidade Pública",
+    "discipline": "Contabilidade Aplicada ao Setor Público",
     "correctAnswer": "B",
     "explanation": "Pela NBC TSP 03, passivo contingente é divulgado em notas explicativas, salvo quando a possibilidade de saída de recursos for remota. Sendo remota, a divulgação é dispensada."
   },
@@ -743,7 +743,7 @@
       "C": "II, III e IV, apenas.",
       "D": "I, III e IV, apenas."
     },
-    "discipline": "Contabilidade Pública",
+    "discipline": "Contabilidade Aplicada ao Setor Público",
     "correctAnswer": "B",
     "explanation": "I: correta (art. 58 da Lei nº 4.320/1964). II: correta (art. 63). III: incorreta – o art. 62 determina que o pagamento só será efetuado após a regular liquidação. IV: correta – a execução segue empenho, liquidação e pagamento."
   },
@@ -767,7 +767,7 @@
       "C": "certo, pois o objetivo da auditoria é obter segurança razoável de que as demonstrações contábeis como um todo estão livres de distorção relevante.",
       "D": "errado, pois cabe à auditoria externa auxiliar a Administração na elaboração das demonstrações contábeis."
     },
-    "discipline": "Auditoria",
+    "discipline": "Auditoria Contábil",
     "correctAnswer": "C",
     "explanation": "Segundo a NBC TA 200, o objetivo da auditoria é aumentar o grau de confiança dos usuários nas demonstrações contábeis, obtendo segurança razoável de que estão livres de distorção relevante, seja por fraude ou erro. A auditoria não garante a viabilidade do negócio nem elabora as demonstrações."
   },
@@ -779,7 +779,7 @@
       "C": "fornecer ao auditor informações e explicações adicionais sobre os assuntos que deram origem às modificações previstas.",
       "D": "contratar outra firma de auditoria para fornecer um relatório com informações e explicações que deram origem às modificações previstas."
     },
-    "discipline": "Auditoria",
+    "discipline": "Auditoria Contábil",
     "correctAnswer": "C",
     "explanation": "A NBC TA 705 explica que a comunicação prévia permite ao auditor notificar os responsáveis pela governança sobre a modificação prevista e seus motivos, e a eles fornecer informações e explicações adicionais sobre os assuntos que deram origem à modificação."
   },
@@ -791,7 +791,7 @@
       "C": "abstenção de opinião, em razão da incerteza quanto à continuidade operacional.",
       "D": "parágrafo de ênfase, chamando a atenção para a nota explicativa que descreve a incerteza relacionada à continuidade operacional."
     },
-    "discipline": "Auditoria",
+    "discipline": "Auditoria Contábil",
     "correctAnswer": "D",
     "explanation": "Com incerteza relevante sobre continuidade operacional adequadamente divulgada, a opinião não é modificada; o auditor inclui no relatório seção específica (“Incerteza relevante relacionada com a continuidade operacional”), chamando atenção para a nota explicativa – tratada pela banca como parágrafo de ênfase. Ressalva, opinião adversa ou abstenção não se aplicam."
   },

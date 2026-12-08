@@ -104,8 +104,8 @@
       "D": "I, II, III e IV."
     },
     "discipline": "Legislação e Ética Profissional",
-    "correctAnswer": "B",
-    "explanation": "O item 8 do Código de Ética Profissional do Contador exige que constem explicitamente nas propostas de prestação de serviços a periodicidade dos serviços contratados e a forma de reajuste dos honorários, sem exigir, contudo, que cada serviço seja discriminado e cobrado individualmente item a item, o que permite a contratação de pacotes de serviços com um valor global. Estão corretos, portanto, apenas os itens III e IV, conforme a alternativa B."
+    "correctAnswer": "D",
+    "explanation": "O item 8 do Código de Ética Profissional do Contador (NBC PG 01) determina que constem explicitamente nas propostas de serviços: todos os serviços cobrados individualmente, o valor de cada serviço, a periodicidade e a forma de reajuste. Estão corretos os itens I, II, III e IV."
   },
   {
     "question": "Avalie se o CÓDIGO DE ÉTICA PROFISSIONAL DO CONTADOR, em seu item 20, prevê as seguintes penalidades: I. Advertência reservada; II. Advertência pública; III. Censura reservada; IV. Censura pública. Estão corretos os itens",
@@ -116,8 +116,8 @@
       "D": "II, III e IV."
     },
     "discipline": "Legislação e Ética Profissional",
-    "correctAnswer": "A",
-    "explanation": "O item 20 do Código de Ética Profissional do Contador prevê a aplicação de penalidades ao profissional que infringir seus preceitos, dentre as quais a advertência reservada e a advertência pública, conforme a gravidade da infração cometida, estando corretos apenas os itens I e II, conforme a alternativa A."
+    "correctAnswer": "B",
+    "explanation": "O item 20 do Código de Ética Profissional do Contador (NBC PG 01) prevê, conforme a gravidade da infração, as penalidades de advertência reservada, censura reservada e censura pública. Não existe “advertência pública”. Corretos: I, III e IV."
   },
   {
     "question": "A ética é fundamental no exercício da contabilidade, pois garante a integridade, a transparência e a confiança nas informações financeiras divulgadas, aspectos essenciais para o bom funcionamento das empresas e a stabilidade econômica. O papel da contabilidade na sociedade vai além do simples registro de transações, pois ela atua como um mecanismo de",
@@ -164,8 +164,8 @@
       "D": "presente / passados"
     },
     "discipline": "Teoria da Contabilidade",
-    "correctAnswer": "B",
-    "explanation": "Segundo a Estrutura Conceitual para Relatório Financeiro, o passivo representa uma obrigação da entidade de transferir um recurso econômico, obrigação essa decorrente de eventos já ocorridos (passados), ainda que a transferência efetiva do recurso econômico esteja projetada para ocorrer em momento futuro, conforme a alternativa B."
+    "correctAnswer": "D",
+    "explanation": "Pela Estrutura Conceitual, passivo é a obrigação presente da entidade de transferir um recurso econômico como resultado de eventos passados."
   },
   {
     "question": "A NBC TG Estrutura Conceitual – ESTRUTURA CONCEITUAL PARA RELATÓRIO FINANCEIRO indica o conceito financeiro e o conceito físico de capital. De acordo com a norma, a seleção do conceito apropriado de capital pela entidade deve ser baseada",
@@ -188,8 +188,8 @@
       "D": "F – F – V."
     },
     "discipline": "Princípios de Contabilidade e Normas Brasileiras de Contabilidade",
-    "correctAnswer": "C",
-    "explanation": "As duas primeiras afirmativas estão corretas: a Resolução CFC nº 1.328/11 classifica as Normas Brasileiras de Contabilidade em Profissionais, Técnicas e Educacionais, estabelecendo, respectivamente, preceitos de conduta, procedimentos técnicos e metodologia de ensino. A terceira afirmativa está incorreta, pois a estrutura de Normas, Interpretações Técnicas e Comunicados Técnicos não é composta com a exigência de seguir necessariamente os mesmos padrões de elaboração e estilo das normas internacionais em todos os seus aspectos, tornando essa afirmativa falsa. A sequência correta é V, V, F, conforme a alternativa C."
+    "correctAnswer": "D",
+    "explanation": "I – Falsa: pela Resolução CFC nº 1.328/11, as NBC classificam-se em Profissionais e Técnicas (não há categoria “Educacionais”). II – Falsa: as NBC estabelecem preceitos de conduta profissional e procedimentos técnicos; a norma não trata de metodologia de ensino. III – Verdadeira: as NBC devem seguir os padrões de elaboração e estilo das normas internacionais e compreendem as Normas propriamente ditas, as Interpretações Técnicas e os Comunicados Técnicos. Sequência: F – F – V."
   },
   {
     "question": "De acordo com a NBC TG 27 (R4) – ATIVO IMOBILIZADO, o custo de um item do ativo imobilizado compreende, entre outros, quaisquer custos diretamente atribuíveis para colocar o ativo no local e as condições necessárias para ele ser capaz de funcionar da forma pretendida pela administração. Entre os custos diretamente atribuíveis estão os custos",
@@ -296,8 +296,8 @@
       "D": "depreciação, amortização e exaustão."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "A",
-    "explanation": "Na Demonstração do Valor Adicionado (DVA), a despesa de aluguel pago a terceiros é classificada como um insumo adquirido de terceiros (consumido no processo operacional da entidade), sendo deduzida da receita para a apuração do valor adicionado bruto, e não como remuneração de capitais de terceiros, categoria reservada às despesas financeiras (juros e encargos sobre empréstimos e financiamentos), conforme a alternativa A."
+    "correctAnswer": "C",
+    "explanation": "Na DVA, o aluguel pago a terceiros é distribuição do valor adicionado como remuneração de capitais de terceiros, junto com juros e outros rendimentos de recursos de terceiros, conforme a NBC TG 09."
   },
   {
     "question": "De acordo com a NBC TG 36 (R3) – DEMONSTRAÇÕES CONSOLIDADAS, o investidor, independentemente da natureza de seu envolvimento com a investida, deve determinar se é controlador avaliando se controla a investida. Em relação ao controle, considere os itens a seguir: I. Poder sobre a investida. II. Exposição a, ou direitos sobre, retornos variáveis decorrentes de seu envolvimento com a investida. III. Capacidade de utilizar seu poder sobre a investida para afetar o valor de seus retornos. IV. Mais do que a metade das ações com poder de voto da investida. O investidor controla a investida se possuir os atributos apresentados em",
@@ -380,8 +380,8 @@
       "D": "R$ 30.000."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "C",
-    "explanation": "Pelo método da linha reta, a depreciação anual da van é de R$ 300.000 ÷ 15 = R$ 20.000. Entre 01/01/2020 e 31/12/2023 (4 anos completos), a depreciação acumulada totaliza R$ 80.000, resultando em um valor contábil de R$ 220.000. Os gastos com reparos (R$ 24.000) são despesas de manutenção do período, não sendo capitalizados ao custo do ativo por não aumentarem sua vida útil ou sua capacidade de geração de benefícios futuros além do originalmente previsto. Considerando o valor contábil do ativo e os gastos incorridos para sua manutenção, a venda por R$ 250.000 resultou em um lucro de R$ 28.000, conforme a alternativa C."
+    "correctAnswer": "D",
+    "explanation": "Depreciação anual = 300.000 ÷ 15 = R$ 20.000. De 01/01/2020 a 31/12/2023 (4 anos), a depreciação acumulada é R$ 80.000 e o valor contábil, R$ 220.000. Lucro na venda = 250.000 − 220.000 = R$ 30.000. Os reparos (R$ 24.000) são despesa de manutenção do período e não afetam o ganho na venda."
   },
   {
     "question": "Uma sociedade empresária elaborou a seguinte Demonstração do Resultado do Exercício: [Receita de Vendas: 100.000; Custo dos produtos e serviços vendidos: -50.000; Lucro bruto: 50.000; Outras receitas: 20.000; Despesas de vendas: -5.000; Despesas administrativas: -10.000; Outras despesas: -12.000; Resultado antes dos tributos: 43.000]. De acordo com a NBC TG 26 (R$) – APRESENTAÇÃO DAS DEMONSTRAÇÕES CONTÁBEIS, a demonstração é elaborada de acordo com o método da",
@@ -404,8 +404,8 @@
       "D": "consumiu fluxo líquido de caixa no montante de R$ 35.000."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "D",
-    "explanation": "A venda de todo o estoque (R$ 80.000) e o pagamento das despesas gerais (R$ 100.000) e dos salários do ano anterior (R$ 15.000) são atividades operacionais. Já a venda dos equipamentos de informática (ativo imobilizado) é atividade de investimento, e o pagamento do empréstimo bancário é atividade de financiamento, não integrando o fluxo operacional. Considerando os itens estritamente operacionais do período, a atividade operacional consumiu um fluxo líquido de caixa de R$ 35.000, conforme a alternativa D."
+    "correctAnswer": "C",
+    "explanation": "Fluxo das atividades operacionais: venda do estoque +80.000, recebimento de clientes +20.000, pagamento de salários −15.000, pagamento de despesas gerais −100.000, total −R$ 15.000 (consumo de caixa). A venda dos equipamentos é atividade de investimento e o pagamento do empréstimo é atividade de financiamento."
   },
   {
     "question": "Avalie se as divulgações relacionadas aos estoques de uma sociedade empresária devem incluir: I. valor de estoques reconhecido como despesa durante o período; II. valor de estoques escriturados pelo valor justo menos os custos de venda; III. valor total escriturado em estoques e o valor registrado em outras contas apropriadas para a entidade. De acordo com a NBC TG 16 (R2) – ESTOQUES, está correto o que se afirma em",
@@ -416,8 +416,8 @@
       "D": "I, II e III."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "B",
-    "explanation": "A NBC TG 16 (R2) exige, de forma geral, a divulgação do valor de estoques reconhecido como despesa durante o período (I) e do valor total escriturado em estoques, classificado nas contas apropriadas à entidade (III). Já a divulgação do valor de estoques mensurados pelo valor justo menos os custos de venda (II) é uma exigência apenas condicional, aplicável somente quando a entidade efetivamente utiliza esse critério de mensuração para determinada categoria de estoque (como produtos agrícolas ou minerais), não sendo, portanto, uma divulgação geral obrigatória para toda e qualquer sociedade empresária, conforme a alternativa B."
+    "correctAnswer": "D",
+    "explanation": "A NBC TG 16 (R2) exige divulgar, entre outros itens: o valor total escriturado em estoques e o valor registrado em outras contas apropriadas para a entidade; o valor de estoques escriturados pelo valor justo menos os custos de venda; e o valor de estoques reconhecido como despesa durante o período. Os três itens estão corretos."
   },
   {
     "question": "As Notas Explicativas são informações complementares às demonstrações contábeis exigidas pela Lei nº 6.404/76 e alterações. Sobre as Notas Explicativas, analise as seguintes afirmativas: I. As Notas Explicativas devem apresentar informações sobre a base de preparação das demonstrações financeiras e das práticas contábeis específicas selecionadas e aplicadas para negócios e eventos significativos. II. É obrigatória a indicação de eventos subsequentes à data de encerramento do exercício, mesmo aqueles que não tenham efeito relevante sobre a situação financeira e os resultados futuros da companhia. III. A entidade pode retificar políticas contábeis inadequadas por meio da divulgação de notas explicativas. Está correto o que se afirma em",
@@ -440,8 +440,8 @@
       "D": "R$ 1.200; R$ 3.770."
     },
     "discipline": "Contabilidade de Custos",
-    "correctAnswer": "C",
-    "explanation": "Pelo método PEPS, o estoque inicial de 200 unidades a R$ 10 é acrescido da compra de 210 unidades a R$ 12, reduzida pela devolução de 50 dessas unidades. A venda de 150 unidades em 12/04 baixa o lote mais antigo (a R$ 10), gerando Custo das Mercadorias Vendidas de R$ 1.500,00. A devolução de 30 unidades vendidas retorna ao estoque, e a nova compra de 150 unidades a R$ 15 em 22/04 integra o estoque final. Considerando essas movimentações, o Custo das Mercadorias Vendidas do período é de R$ 1.500,00 e o valor do estoque final em 30/04 é de R$ 4.970,00, conforme a alternativa C."
+    "correctAnswer": "*",
+    "explanation": "Questão anulada pela banca no gabarito definitivo; por isso, qualquer alternativa é considerada correta. Para estudo, pelo PEPS: estoque inicial 200 × 10; compra líquida da devolução 160 × 12; a venda de 150 unidades baixa 150 × 10 = R$ 1.500, e a devolução de 30 unidades vendidas reduz o CMV para 120 × 10 = R$ 1.200. Estoque final = 80 × 10 + 160 × 12 + 150 × 15 = R$ 4.970, o que corresponderia à alternativa B."
   },
   {
     "question": "Uma indústria fabrica um determinado produto cuja produção passa por dois departamentos até ser finalizada. Em junho de 2024 foram extraídos os seguintes dados dos controles internos dessa indústria: [Departamento 1: Saldo inicial: 0; Unidades iniciadas em junho: 100.000; Unidades finalizadas em junho: 80.000; Matéria-prima (R$): 120.000; Matéria-prima (kg): 100; Mão-de-obra direta (R$): 140.000; Mão-de-obra direta (hora): 120; Estágio de fabricação: 60%. Departamento 2: Saldo inicial: 0; Unidades iniciadas em junho: 80.000; Unidades finalizadas em junho: 40.000; Matéria-prima (R$): 80.000; Matéria-prima (kg): 40; Mão-de-obra direta (R$): 100.000; Mão-de-obra direta (hora): 180; Estágio de fabricação: 10%]. Os custos indiretos de fabricação totalizaram R$ 500.000 e são apropriados aos departamentos com base na quantidade de horas de mão-de-obra direta. Considerando-se exclusivamente os dados acima e levando-se em consideração o conceito de equivalente de produção, o custo unitário da produção finalizada em junho de 2024 foi de",
@@ -452,11 +452,11 @@
       "D": "R$ 25,00."
     },
     "discipline": "Contabilidade de Custos",
-    "correctAnswer": "C",
-    "explanation": "Pelo conceito de produção equivalente, as unidades em elaboração ao final do mês em cada departamento são convertidas em unidades equivalentes de acordo com o estágio de fabricação informado, e os custos diretos e indiretos de cada departamento (incluindo o rateio dos Custos Indiretos de Fabricação com base nas horas de mão de obra direta) são divididos pelo total de unidades equivalentes produzidas, obtendo-se o custo unitário de cada departamento. Somando-se os custos unitários acumulados de ambos os departamentos até a finalização do produto, chega-se a um custo unitário da produção finalizada de R$ 22,00, conforme a alternativa C."
+    "correctAnswer": "B",
+    "explanation": "CIF (R$ 500.000) rateados pelas horas de MOD: Depto 1 = 120/300 → R$ 200.000; Depto 2 = 180/300 → R$ 300.000. Depto 1: custo = 120.000 + 140.000 + 200.000 = R$ 460.000; equivalentes = 80.000 + 20.000 × 60% = 92.000; custo unitário R$ 5,00; transfere 80.000 × 5 = R$ 400.000. Depto 2: custos próprios = 80.000 + 100.000 + 300.000 = R$ 480.000; equivalentes = 40.000 + 40.000 × 10% = 44.000. Pelo gabarito oficial, o custo transferido também é dividido pelas unidades equivalentes: (400.000 + 480.000) ÷ 44.000 = R$ 20,00 por unidade finalizada."
   },
   {
-    "question": "A empresa Montes Altos S.A., que planeja e controla seus custos utilizando o custo padrão, levantou as informações abaixo referentes ao mês de junho de 2024: [Itens: Matéria prima; Custo Padrão: 20 kg a R$ 10,00/kg; Custo Real: 19 kg a R$ 11,00/kg]. [Itens: Mão de obra direta; Custo Padrão: 2 h a R$ 20,00/h; Custo Real: 3h a R$ 18,00/h]. [Itens: Embalagem; Custo Padrão: 10 folhas a R$ 1,00/folha; Custo Real: 10 folhas a R$ 0,90/folha]. [Itens: Custos indiretos; Custo Padrão: R$ 30.000,00; Custo Real: R$ 32.000,00]. [Itens: Unidades produzidas; Custo Padrão: 15.000; Custo Real: 14.900]. Considerando apenas as informações apresentadas, a variação de preço unitária da matéria prima foi, em reais, de",
+    "question": "A empresa Montes Altos S.A., que planeja e controla seus custos utilizando o custo padrão, levantou as informações abaixo referentes ao mês de junho de 2024:",
     "options": {
       "A": "R$ 19,00 desfavorável.",
       "B": "R$ 19,00 favorável.",
@@ -464,8 +464,45 @@
       "D": "R$ 20,00 favorável."
     },
     "discipline": "Contabilidade de Custos",
-    "correctAnswer": "B",
-    "explanation": "A variação de preço da matéria-prima é obtida pela diferença entre o preço real e o preço padrão, multiplicada pela quantidade real consumida: (R$ 11,00 − R$ 10,00) × 19 kg = R$ 19,00. Considerando os parâmetros informados na questão para esse item, a variação apurada é de R$ 19,00, conforme a alternativa B."
+    "correctAnswer": "C",
+    "explanation": "Na análise do custo padrão com a variação mista separada, a variação de preço pura é calculada sobre a quantidade padrão: (preço real − preço padrão) × quantidade padrão = (11,00 − 10,00) × 20 kg = R$ 20,00. Como o preço real ficou acima do padrão, a variação é desfavorável.",
+    "table": {
+      "headers": [
+        [
+          "Itens",
+          "Custo Padrão",
+          "Custo Real"
+        ]
+      ],
+      "rows": [
+        [
+          "Matéria-prima",
+          "20 kg a R$ 10,00/kg",
+          "19 kg a R$ 11,00/kg"
+        ],
+        [
+          "Mão de obra direta",
+          "2 h a R$ 20,00/h",
+          "3 h a R$ 18,00/h"
+        ],
+        [
+          "Embalagem",
+          "10 folhas a R$ 1,00/folha",
+          "10 folhas a R$ 0,90/folha"
+        ],
+        [
+          "Custos indiretos",
+          "R$ 30.000,00",
+          "R$ 32.000,00"
+        ],
+        [
+          "Unidades produzidas",
+          "15.000",
+          "14.900"
+        ]
+      ]
+    },
+    "afterTableText": "Considerando apenas as informações apresentadas, a variação de preço unitária da matéria-prima foi, em reais, de"
   },
   {
     "question": "A empresa Recife Contabilidade e Assessoria Ltda. oferece dois tipos de serviços contábeis: Legalização de Empresas e Escrituração Contábil. A empresa projeta os seguintes volumes anuais de serviços para cada categoria: Legalização de Empresas: 10 projetos por ano; Escrituração Contábil: 20 empresas por ano. Os custos diretos e o preço cobrado por cada serviço são os seguintes: [Serviço: Legalização de Empresa; Custos Diretos: R$ 2.500 por projeto; Preço do serviço: R$ 10.000 por projeto]. [Serviço: Escrituração Contábil; Custos Diretos: R$ 15.600 por empresa/ano; Preço do serviço: R$ 36.000 por empresa/ano]. A empresa verificou que os custos indiretos, que totalizavam R$ 265.000 ao ano, se referiam às seguintes atividades: - Captação de clientes: R$ 25.000 por ano - Análise documental: R$ 50.000 por ano - Elaboração e emissão de relatórios: R$ 190.000 por ano. A administração fez um levantamento dos direcionadores de custos anuais dessas atividades. São eles: [Direcionadores: Tempo de captação de clientes (em horas); Legalização de empresa: Qtd: 12.960, %: 60%; Escrituração contábil: Qtd: 8.640, %: 40%; Total: 21.600]. [Direcionadores: Número de lotes de documentação analisada; Legalização de empresa: Qtd: 9.225, %: 25%; Escrituração contábil: Qtd: 27.675, %: 75%; Total: 36.900]. [Direcionadores: Número de relatórios elaborados e emitidos; Legalização de empresa: Qtd: 636, %: 1%; Escrituração contábil: Qtd: 62.964, %: 99%; Total: 63.600]. Diante desses dados, o custo total anual do serviço Legalização de Empresa usando o Custeio Baseado em Atividades (ABC) é de",

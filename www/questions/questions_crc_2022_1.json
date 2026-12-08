@@ -56,8 +56,8 @@
       "D": "R$ 26.800,00"
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "B",
-    "explanation": "A base depreciável do ativo corresponde a R$ 24.000,00 (custo de R$ 40.000,00 menos o valor residual estimado de R$ 16.000,00, este último considerado material e, por isso, relevante para o cálculo, conforme a NBC TG 27 (R4)). Pelo método das quotas constantes, ao longo dos 60 meses (5 anos) de vida útil, a quota mensal de depreciação é de R$ 400,00 (R$ 24.000,00 ÷ 60). Ao final do 33º mês de uso, o valor já apropriado como depreciação totaliza R$ 13.200,00 (33 × R$ 400,00), conforme a alternativa B."
+    "correctAnswer": "D",
+    "explanation": "Base depreciável = custo (R$ 40.000,00) − valor residual (R$ 16.000,00) = R$ 24.000,00. Depreciação mensal pelas quotas constantes = R$ 24.000,00 ÷ 60 meses = R$ 400,00. Após 33 meses, a depreciação acumulada é 33 × R$ 400,00 = R$ 13.200,00, de modo que o valor contábil do ativo é R$ 40.000,00 − R$ 13.200,00 = R$ 26.800,00."
   },
   {
     "question": "Passando por necessidades de caixa, uma sociedade empresária realizou as seguintes operações junto ao Banco A no dia 01/04/2022: Captação de empréstimo: Valor do principal: R$ 100.000,00. Data de vencimento do empréstimo: 01/04/2023 (pagamento do principal acrescido de juros/encargos financeiros). Juros/encargos financeiros devidos: R$ 26.824,18. Desconto de duplicata antes de seu vencimento: Valor da duplicata no vencimento: R$ 30.000,00. Data de vencimento da duplicata: 01/10/2022. Juros/Encargos financeiros devidos em virtude da taxa de desconto simples comercial cobrada pelo banco: R$ 3.600,00. Outras informações: - O valor do empréstimo e o valor líquido da operação de desconto de duplicata foram creditados ainda no dia 01/04/2022, na conta corrente da sociedade empresária no Banco A. - O exercício social da sociedade empresária ocorre de 01/01 a 31/12 a cada ano. - A sociedade empresária adota o ano comercial de 360 dias em todas as suas transações financeiras. Considerando exclusivamente as informações apresentadas, assinale a alternativa com os lançamentos contábeis que a sociedade empresária deverá realizar para refletirem, em 01/04/2022, o reconhecimento initial das transações de captação do empréstimo e de desconto de duplicata. (Desconsidere qualquer incidência de impostos.)",
@@ -139,7 +139,7 @@
       "C": "ICMS a Recuperar de R$ 2.516,40.",
       "D": "ICMS a Recuperar de R$ 3.816,40."
     },
-    "discipline": "Legislação Tributária",
+    "discipline": "Noções de Direito e Legislação Aplicada",
     "correctAnswer": "A",
     "explanation": "O ICMS é apurado pelo confronto entre débitos e créditos. O débito de ICMS sobre as vendas é de R$ 50.960,00 × 18% = R$ 9.172,80. Os créditos de ICMS incluem tanto a compra de mercadorias (R$ 36.400,00 × 18% = R$ 6.552,00) quanto o serviço de transporte vinculado à aquisição (R$ 580,00 × 18% = R$ 104,40), além do saldo credor anterior de R$ 1.300,00, totalizando R$ 7.956,40 de créditos. Como o débito (R$ 9.172,80) supera os créditos (R$ 7.956,40), a empresa apura ICMS a Recolher de R$ 1.216,40, conforme a alternativa A."
   },
@@ -156,7 +156,7 @@
     "explanation": "A Receita Líquida é apurada por R$ 300.000,00 − R$ 54.000,00 (tributos sobre faturamento) − R$ 1.500,00 (cancelamento de vendas) = R$ 244.500,00. Deduzindo-se o Custo das Mercadorias Vendidas (R$ 150.000,00), obtém-se o Lucro Bruto de R$ 94.500,00. Após as despesas comerciais (R$ 15.000,00) e administrativas (R$ 38.000,00), chega-se a R$ 41.500,00, ao qual se soma o resultado financeiro líquido positivo de R$ 9.500,00 (R$ 16.000,00 de receitas financeiras menos R$ 6.500,00 de despesas financeiras), totalizando um Resultado Antes dos Tributos sobre o Lucro de R$ 51.000,00. Deduzindo-se o Imposto de Renda e a Contribuição Social (R$ 16.500,00), o Resultado Líquido do exercício é de R$ 34.500,00, conforme a alternativa B."
   },
   {
-    "question": "Uma sociedade empresária iniciou suas atividades em janeiro de 2021 e, ao final de dezembro de 2021, apresentou o seguinte Balancete de Verificação: [Contas com saldos...] Considerando somente os dados apresentados e de acordo com a NBC TG 16 (R5) – Apresentação das Demonstrações Contábeis e a Lei nº 6.404/76 – Lei das Sociedades por Ações, após a apuração do resultado do exercício serão evidenciados no Balanço Patrimonial em 31/12/2021:",
+    "question": "Uma sociedade empresária iniciou suas atividades em janeiro de 2021 e, ao final de dezembro de 2021, apresentou o seguinte Balancete de Verificação:",
     "options": {
       "A": "Ativo Circulante de R$ 31.900,00 e Passivo Circulante de R$ 9.100,00.",
       "B": "Passivo Circulante de R$ 15.500,00 e Patrimônio Líquido de R$ 30.000,00.",
@@ -165,7 +165,144 @@
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "A",
-    "explanation": "A partir do Balancete de Verificação, as contas patrimoniais devem ser classificadas em Ativo Circulante, Ativo Não Circulante, Passivo Circulante, Passivo Não Circulante e Patrimônio Líquido, segundo os critérios de conversibilidade e exigibilidade em até doze meses previstos na NBC TG 26 (R5) e na Lei nº 6.404/76, e o resultado do exercício deve ser apurado e incorporado ao Patrimônio Líquido antes da elaboração do Balanço. Com base nos saldos apresentados no Balancete, a reclassificação resulta em Ativo Circulante de R$ 31.900,00 e Passivo Circulante de R$ 9.100,00, conforme a alternativa A."
+    "explanation": "Ativo Circulante = caixa 3.500 + bancos 9.200 + duplicatas 4.600 + adiantamento a fornecedores 6.500 + mercadorias 6.800 + impostos a recuperar 1.300 = R$ 31.900,00.\nPassivo Circulante = fornecedores 2.100 + contas a pagar 2.600 + duplicatas descontadas 1.100 + impostos a recolher 1.500 + adiantamentos 1.800 = R$ 9.100,00.\nConferência das demais alternativas: lucro = 200.000 − 17.000 − 105.000 − 49.000 − 7.600 − 14.000 = 7.400, logo PL = 37.400; Passivo Não Circulante = 18.000; Ativo Não Circulante = 37.800 − 5.200 = 32.600.",
+    "table": {
+      "headers": [
+        [
+          "Contas",
+          "Saldo devedor (R$)",
+          "Saldo credor (R$)"
+        ]
+      ],
+      "rows": [
+        [
+          "Caixa",
+          "3.500,00",
+          ""
+        ],
+        [
+          "Bancos conta Movimento",
+          "9.200,00",
+          ""
+        ],
+        [
+          "Duplicatas a Receber",
+          "4.600,00",
+          ""
+        ],
+        [
+          "Adiantamento a Fornecedores",
+          "6.500,00",
+          ""
+        ],
+        [
+          "Mercadorias para Revenda",
+          "6.800,00",
+          ""
+        ],
+        [
+          "Impostos a Recuperar",
+          "1.300,00",
+          ""
+        ],
+        [
+          "Móveis e Utensílios",
+          "18.200,00",
+          ""
+        ],
+        [
+          "Veículos",
+          "19.600,00",
+          ""
+        ],
+        [
+          "Depreciação Acumulada de Móveis",
+          "",
+          "3.200,00"
+        ],
+        [
+          "Depreciação Acumulada de Veículos",
+          "",
+          "2.000,00"
+        ],
+        [
+          "Fornecedores",
+          "",
+          "2.100,00"
+        ],
+        [
+          "Contas a Pagar",
+          "",
+          "2.600,00"
+        ],
+        [
+          "Duplicatas Descontadas",
+          "",
+          "1.100,00"
+        ],
+        [
+          "Impostos a Recolher",
+          "",
+          "1.500,00"
+        ],
+        [
+          "Adiantamento de Duplicatas a Receber",
+          "",
+          "1.800,00"
+        ],
+        [
+          "Empréstimos a Pagar – Longo Prazo",
+          "",
+          "6.400,00"
+        ],
+        [
+          "Títulos a Pagar – Longo Prazo",
+          "",
+          "11.600,00"
+        ],
+        [
+          "Capital Social",
+          "",
+          "30.000,00"
+        ],
+        [
+          "Receita de Vendas",
+          "",
+          "200.000,00"
+        ],
+        [
+          "Impostos sobre Vendas",
+          "17.000,00",
+          ""
+        ],
+        [
+          "Custo da Mercadoria Vendida",
+          "105.000,00",
+          ""
+        ],
+        [
+          "Despesas Administrativas",
+          "49.000,00",
+          ""
+        ],
+        [
+          "Despesas Financeiras",
+          "7.600,00",
+          ""
+        ],
+        [
+          "IR e CSLL sobre lucro do exercício",
+          "14.000,00",
+          ""
+        ],
+        [
+          "TOTAL",
+          "262.300,00",
+          "262.300,00"
+        ]
+      ]
+    },
+    "afterTableText": "Considerando somente os dados apresentados e de acordo com a NBC TG 26 (R5) – Apresentação das Demonstrações Contábeis e a Lei nº 6.404/76 – Lei das Sociedades por Ações, após a apuração do resultado do exercício serão evidenciados no Balanço Patrimonial em 31/12/2021:"
   },
   {
     "question": "Uma companhia aérea foi acionada na Justiça por um passageiro que teve sua bagagem extraviada. Os contadores da companhia aérea julgaram que a perda da causa na Justiça era provável e conseguiam estimar o valor da obrigação de modo confiável. Assinale, a seguir, o tratamento contábil da causa pela contabilidade da companhia aérea.",
@@ -212,11 +349,11 @@
       "D": "R$ 5.400,00; R$ 12.900,00; R$ 9.100,00"
     },
     "discipline": "Contabilidade de Custos",
-    "correctAnswer": "D",
-    "explanation": "Pelo Custeio por Absorção (NBC TG 16 (R2)), os custos diretos e indiretos de produção de cada mês são apropriados às unidades produzidas naquele período, formando o custo unitário de cada lote mensal. Como a empresa utiliza o critério PEPS, o Custo dos Produtos Vendidos de cada mês baixa primeiro as unidades mais antigas em estoque (ao seu custo unitário de produção) e, em seguida, as unidades produzidas no próprio mês de venda, quando necessário. Aplicando esse critério às quantidades produzidas e vendidas informadas para janeiro, fevereiro e março, os Custos dos Produtos Vendidos apurados são, respectivamente, R$ 5.400,00, R$ 12.900,00 e R$ 9.100,00, conforme a alternativa D."
+    "correctAnswer": "A",
+    "explanation": "Custo unitário de cada mês (Custeio por Absorção) = custo direto unitário + custos indiretos ÷ unidades produzidas. Janeiro: 12 + 6.000/400 = R$ 27,00; fevereiro: 11 + 8.000/200 = R$ 51,00; março: 10 + 9.000/300 = R$ 40,00. Pelo PEPS: janeiro vende 200 × 27 = R$ 5.400,00 (restam 200 × 27). Fevereiro vende 300: 200 × 27 + 100 × 51 = R$ 10.500,00 (restam 100 × 51). Março vende 200: 100 × 51 + 100 × 40 = R$ 9.100,00."
   },
   {
-    "question": "Em uma cooperativa fabrica-se pedaços de metal e de madeira para a indústria de construção civil que produz casas populares. Nessa cooperativa trabalham pessoas de forma autônoma, que ganham por unidade produzida. Para a apuração do resultado no ano de 2021 foram levantadas as seguintes informações: [ITENS e VALORES...] Considerando o sistema de custeio aceito pela legislação do Imposto de Renda e, exclusivamente, as informações disponibilizadas, qual o montante dos Custos Variáveis utilizados na produção e o Custo de Produtos Vendidos, respectivamente?",
+    "question": "Em uma cooperativa fabrica-se pedaços de metal e de madeira para a indústria de construção civil que produz casas populares. Nessa cooperativa trabalham pessoas de forma autônoma, que ganham por unidade produzida. Para a apuração do resultado no ano de 2021 foram levantadas as seguintes informações:",
     "options": {
       "A": "R$ 90.000,00 e R$ 221.550,00",
       "B": "R$ 179.250,00 e R$ 200.000,00",
@@ -224,8 +361,103 @@
       "D": "R$ 204.250,00 e R$ 211.550,00"
     },
     "discipline": "Contabilidade de Custos",
-    "correctAnswer": "D",
-    "explanation": "A legislação do Imposto de Renda exige a adoção do Custeio por Absorção, no qual tanto os custos diretos/variáveis (como a mão de obra remunerada por unidade produzida pelos cooperados) quanto os custos fixos indiretos de produção, rateados às unidades produzidas, compõem o custo dos produtos. Já o montante de Custos Variáveis considera exclusivamente os itens que oscilam proporcionalmente ao volume produzido. Aplicando essa distinção às informações apresentadas, o montante de Custos Variáveis totaliza R$ 204.250,00 e o Custo dos Produtos Vendidos, apurado pelo Custeio por Absorção, totaliza R$ 211.550,00, conforme a alternativa D."
+    "correctAnswer": "B",
+    "explanation": "Materiais diretos consumidos = 10.000 + 80.000 − 5.000 = R$ 85.000. Custos variáveis = materiais diretos (85.000) + mão de obra direta (50.000) + lixa (1.250) + manuseio de materiais (25.000) + lubrificantes (3.000) + mão de obra indireta (15.000) = R$ 179.250. Custos fixos de produção = aluguel da fábrica (5.000) + depreciação (10.000) + impostos (1.000) + seguro (1.300) = R$ 17.300. Custo de produção = R$ 196.550; custo dos produtos acabados = 196.550 + 25.000 − 10.000 = R$ 211.550; CPV = 211.550 + 10.000 − 21.550 = R$ 200.000. As despesas de marketing, distribuição e atendimento não entram no custo (Custeio por Absorção, exigido pelo Imposto de Renda).",
+    "table": {
+      "headers": [
+        [
+          "Itens",
+          "Valor (R$)"
+        ]
+      ],
+      "rows": [
+        [
+          "Lixa",
+          "1.250,00"
+        ],
+        [
+          "Custos de manuseio de materiais",
+          "25.000,00"
+        ],
+        [
+          "Lubrificantes e líquidos refrigerantes",
+          "3.000,00"
+        ],
+        [
+          "Mão de obra indireta – diversos",
+          "15.000,00"
+        ],
+        [
+          "Mão de obra direta",
+          "50.000,00"
+        ],
+        [
+          "Materiais diretos 1º de janeiro de 2021",
+          "10.000,00"
+        ],
+        [
+          "Materiais diretos 31 de dezembro de 2021",
+          "5.000,00"
+        ],
+        [
+          "Produtos acabados 1º de janeiro de 2021",
+          "10.000,00"
+        ],
+        [
+          "Produtos acabados 31 de dezembro de 2021",
+          "21.550,00"
+        ],
+        [
+          "Produtos em fabricação 1º de janeiro de 2021",
+          "25.000,00"
+        ],
+        [
+          "Produtos em fabricação 31 de dezembro de 2021",
+          "10.000,00"
+        ],
+        [
+          "Custos de aluguel da fábrica",
+          "5.000,00"
+        ],
+        [
+          "Depreciação – equipamento utilizado na produção",
+          "10.000,00"
+        ],
+        [
+          "Impostos sobre o equipamento da fábrica",
+          "1.000,00"
+        ],
+        [
+          "Seguro contra incêndio sobre o equipamento da fábrica",
+          "1.300,00"
+        ],
+        [
+          "Materiais diretos comprados",
+          "80.000,00"
+        ],
+        [
+          "Receitas",
+          "750.000,00"
+        ],
+        [
+          "Promoção de marketing",
+          "10.000,00"
+        ],
+        [
+          "Salários de marketing",
+          "30.000,00"
+        ],
+        [
+          "Despesas de distribuição",
+          "5.000,00"
+        ],
+        [
+          "Despesas de atendimento ao cliente",
+          "10.000,00"
+        ]
+      ]
+    },
+    "afterTableText": "Informações adicionais:\na) O Custeio por Absorção ou “Custeio Integral” é método derivado da aplicação dos Princípios Fundamentais de Contabilidade.\nb) Quando um bem está ligado diretamente à produção da empresa, ele é chamado de custo.\nConsiderando o sistema de custeio aceito pela legislação do Imposto de Renda e, exclusivamente, as informações disponibilizadas, qual o montante dos Custos Variáveis utilizados na produção e o Custo de Produtos Vendidos, respectivamente?"
   },
   {
     "question": "Diante da pandemia de Coronavírus, no ano de 2020, houve um crescimento do e-commerce (comércio eletrônico – pela internet). Miriam pretende analisar a possibilidade de se tornar vendedora de um aplicativo para utilização doméstica e o administrador de um site, que a convidou para fazer parte do negócio, lhe apresentou as seguintes propostas: A) Primeira proposta: Miriam pagará uma taxa fixa de R$ 15.000,00. B) Segunda proposta: Miriam pagará uma taxa fixa de R$ 10.000,00 mais 5% da receita obtida. C) Terceira proposta: Miriam pagará somente 45% das receitas obtidas. Informações adicionais: a) O preço de venda do aplicativo a ser adotado por Miriam é de R$200,00. b) O custo Unitário do Produto Vendido é de R$60,00. c) A possibilidade de venda de 500 unidades é de 10%. d) A possibilidade de venda de 100 unidades é de 90%. Em dúvida sobre qual seria a melhor opção, Miriam recorre aos serviços de um profissional de contabilidade, que, ao efetuar os cálculos pela média ponderada dos resultados possíveis e considerar o Sistema de Custeio Variável, afirmou que para maximizar o resultado, a melhor opção será:",
@@ -236,8 +468,8 @@
       "D": "Nenhuma, pois todas as propostas apresentam o mesmo resultado."
     },
     "discipline": "Contabilidade de Custos",
-    "correctAnswer": "A",
-    "explanation": "Pelo Sistema de Custeio Variável, calcula-se a margem de contribuição unitária (preço de venda menos custo variável unitário) e aplica-se a quantidade esperada de vendas, ponderada pelas probabilidades informadas (10% para 500 unidades e 90% para 100 unidades), deduzindo-se de cada proposta o respectivo custo da taxa cobrada pelo administrador do site (fixa, fixa mais percentual sobre a receita, ou puramente percentual). Ao comparar o resultado líquido esperado de cada uma das três propostas com base nesses parâmetros, a proposta com taxa fixa de R$ 15.000,00 é a que maximiza o resultado esperado de Miriam, conforme a alternativa A."
+    "correctAnswer": "B",
+    "explanation": "Quantidade esperada = 10% × 500 + 90% × 100 = 140 unidades. Receita = 140 × 200 = R$ 28.000; custo variável = 140 × 60 = R$ 8.400; margem de contribuição = R$ 19.600. Resultado de cada proposta: 1ª) 19.600 − 15.000 = R$ 4.600; 2ª) 19.600 − 10.000 − 5% × 28.000 = R$ 8.200; 3ª) 19.600 − 45% × 28.000 = R$ 7.000. A segunda proposta maximiza o resultado."
   },
   {
     "question": "Pedro é o responsável pelo gerenciamento de custos de uma empresa e está testando três sistemas de custeio: Custeio Baseado em Atividades, Custeio Variável e por Absorção. Pedro observou que, caso venda todas as suas unidades produzidas, o sistema de custeio que fornecerá o menor lucro será:",
@@ -296,20 +528,87 @@
       "D": "R$ 300.000,00"
     },
     "discipline": "Contabilidade de Custos",
-    "correctAnswer": "B",
-    "explanation": "A margem de contribuição unitária é obtida deduzindo-se do preço de venda (R$ 20,00) o custo variável (R$ 10,00) e a comissão sobre vendas (20% de R$ 20,00 = R$ 4,00). Os custos e despesas fixos totais do período somam R$ 60.000,00 + R$ 30.000,00 = R$ 90.000,00. Dividindo-se os custos fixos totais pela margem de contribuição percentual, obtém-se o ponto de equilíbrio contábil em reais, que corresponde a R$ 180.000,00, conforme a alternativa B."
+    "correctAnswer": "D",
+    "explanation": "Margem de contribuição unitária = 20,00 − 10,00 − 20% × 20,00 = R$ 6,00, ou 30% do preço. Custos e despesas fixos = 60.000 + 30.000 = R$ 90.000. Ponto de equilíbrio contábil em reais = 90.000 ÷ 30% = R$ 300.000,00."
   },
   {
-    "question": "Em 31/12/2021, uma empresa apresentava o seguinte Balanço Patrimonial: [Dados do Balanço...] Assinale, a seguir, a alternativa que indica o Índice de Liquidez Geral da empresa em 31/12/2021.",
+    "question": "Em 31/12/2021, uma empresa apresentava o seguinte Balanço Patrimonial:",
     "options": {
       "A": "0,97",
       "B": "1,23",
       "C": "1,00",
       "D": "1,85"
     },
-    "discipline": "Análise das Demonstrações Contábeis",
+    "discipline": "Contabilidade Gerencial",
     "correctAnswer": "A",
-    "explanation": "O Índice de Liquidez Geral é calculado pela razão entre a soma do Ativo Circulante e do Ativo Realizável a Longo Prazo e a soma do Passivo Circulante e do Passivo Não Circulante, indicando a capacidade da empresa de honrar suas obrigações de curto e de longo prazo com os recursos que possui disponíveis e a realizar. Aplicando essa fórmula aos saldos do Balanço Patrimonial apresentado, o índice resultante é de 0,97, conforme a alternativa A, o que indica que os recursos circulantes e realizáveis a longo prazo são levemente insuficientes para cobrir a totalidade das obrigações da empresa."
+    "explanation": "Liquidez Geral = (Ativo Circulante + Realizável a Longo Prazo) ÷ (Passivo Circulante + Passivo Não Circulante) = (24.000 + 10.000) ÷ (13.000 + 22.000) = 34.000 ÷ 35.000 ≈ 0,97.\nO índice abaixo de 1 indica que os recursos de curto e longo prazo não cobrem todas as obrigações.",
+    "table": {
+      "headers": [
+        [
+          "Ativo",
+          "R$",
+          "Passivo e PL",
+          "R$"
+        ]
+      ],
+      "rows": [
+        [
+          "Ativo Circulante",
+          "24.000,00",
+          "Passivo Circulante",
+          "13.000,00"
+        ],
+        [
+          "Caixa",
+          "16.000,00",
+          "Salários a pagar",
+          "5.000,00"
+        ],
+        [
+          "Estoques",
+          "8.000,00",
+          "Fornecedores",
+          "8.000,00"
+        ],
+        [
+          "Ativo Não Circulante",
+          "33.000,00",
+          "Passivo Não Circulante",
+          "22.000,00"
+        ],
+        [
+          "Ativo Realizável a Longo Prazo – Contas a Receber",
+          "10.000,00",
+          "Contas a pagar",
+          "22.000,00"
+        ],
+        [
+          "Ativo Imobilizado – Terreno",
+          "23.000,00",
+          "Patrimônio Líquido",
+          "22.000,00"
+        ],
+        [
+          "",
+          "",
+          "Capital Social",
+          "30.000,00"
+        ],
+        [
+          "",
+          "",
+          "Prejuízo Acumulado",
+          "(8.000,00)"
+        ],
+        [
+          "ATIVO TOTAL",
+          "57.000,00",
+          "PASSIVO + PL",
+          "57.000,00"
+        ]
+      ]
+    },
+    "afterTableText": "Assinale, a seguir, a alternativa que indica o Índice de Liquidez Geral da empresa em 31/12/2021."
   },
   {
     "question": "Em relação às atribuições da Controladoria, assinale a afirmativa INCORRETA.",
@@ -343,7 +642,7 @@
       "C": "F, F, V, V.",
       "D": "V, V, F, V."
     },
-    "discipline": "Direito Administrativo",
+    "discipline": "Noções de Direito e Legislação Aplicada",
     "correctAnswer": "B",
     "explanation": "A primeira afirmativa é falsa, pois nos setores de saúde, educação, ciência e tecnologia a atuação dos particulares se dá por direito próprio, independentemente de delegação do Poder Público, já que são atividades livres à iniciativa privada por expressa previsão constitucional. A segunda e a terceira afirmativas são verdadeiras, descrevendo corretamente as formas de intervenção direta e indireta do Estado e a percepção de maior eficiência da atuação privada em determinados setores. A quarta afirmativa é falsa, pois as entidades do Terceiro Setor, embora prestem serviços de caráter público, não integram o conceito de Administração Pública e, portanto, não se submetem ao dever de licitar em suas contratações, ainda que estejam sujeitas a regras próprias de chamamento público quando recebem recursos públicos. Assim, a sequência correta é F, V, V, F, conforme a alternativa B."
   },
@@ -355,7 +654,7 @@
       "C": "Para integral distribuição dos lucros, o microempresário deve manter escrituração contábil que evidencie seu lucro efetivo.",
       "D": "A distribuição de lucros para empresas do Simples é feita sob as mesmas regras utilizadas para o regime do Lucro Presumido."
     },
-    "discipline": "Legislação Tributária",
+    "discipline": "Noções de Direito e Legislação Aplicada",
     "correctAnswer": "C",
     "explanation": "Pela legislação do Simples Nacional (Lei Complementar nº 123/2006), a isenção do Imposto de Renda sobre a distribuição de lucros aos sócios é garantida, em regra, até o limite do lucro presumido calculado sobre a receita bruta. Para que a totalidade do lucro contábil efetivamente apurado (quando superior a esse limite presumido) possa ser distribuída de forma isenta, a empresa deve manter escrituração contábil regular que comprove esse lucro efetivo, conforme a alternativa C."
   },
@@ -380,8 +679,8 @@
       "D": "R$ 52.140,00"
     },
     "discipline": "Matemática Financeira e Estatística",
-    "correctAnswer": "A",
-    "explanation": "A segunda dívida corresponde a R$ 22.000,00 × 1,20 = R$ 26.400,00. Como a primeira dívida vence em 3 meses e o pagamento único ocorre no mês 4, ela deve ser capitalizada por 1 mês de juros simples de atraso; como a segunda dívida vence em 6 meses e é paga antecipadamente no mês 4, ela deve ser descontada em 2 meses a valor presente, à taxa simples de 5% ao mês. Somando o montante capitalizado da primeira dívida com o valor descontado da segunda, chega-se ao valor único de R$ 44.952,38 que quita ambas as obrigações na data focal do mês 4, conforme a alternativa A."
+    "correctAnswer": "B",
+    "explanation": "Segunda dívida = 22.000 × 1,20 = R$ 26.400. Data focal: mês 4, a juros simples de 5% a.m. A primeira dívida (vencida no mês 3) recebe 1 mês de juros: 22.000 × 1,05 = R$ 23.100. A segunda (vence no mês 6) é antecipada em 2 meses, com desconto dos juros: 26.400 ÷ 1,10 = R$ 24.000. Pagamento único = 23.100 + 24.000 = R$ 47.100,00."
   },
   {
     "question": "De acordo com a NBC-TG Estrutura Conceitual para relatório financeiro, a entidade que reporta informações sobre seus ativos, passivos, patrimônio líquido, receitas e despesas apresenta e divulga informações em suas demonstrações contábeis. Para que a comunicação de informações seja efetiva e permita aprimorar a relevância, representação fidedigna, compreensibilidade e comparabilidade, deve considerar os seguintes critérios, EXCETO:",
@@ -415,7 +714,7 @@
       "C": "Outras empresas do mesmo setor industrial têm índice D/C maior.",
       "D": "Os bancos de investimento sugerem novas formas alternativas de captação à empresa."
     },
-    "discipline": "Análise das Demonstrações Contábeis",
+    "discipline": "Contabilidade Gerencial",
     "correctAnswer": "C",
     "explanation": "O fato de outras empresas do mesmo setor apresentarem índice Dívida/Capital ainda maior não é, por si só, um sinal de alerta para a própria empresa — ao contrário, pode até servir como referência de conforto relativo ao setor. Já a relutância dos bancos em emprestar, o baixo desempenho das ações mesmo em mercado em alta e a sugestão de fontes alternativas de captação pelos bancos de investimento são sinais efetivos de que o nível de endividamento está elevado, o que torna a alternativa C a exceção correta."
   },
@@ -512,8 +811,8 @@
       "D": "R$ 50.062,50"
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "A",
-    "explanation": "O custo do ativo é composto pelo valor à vista da máquina (R$ 210.000,00, e não pelo valor total financiado, já que os juros embutidos no parcelamento são despesa financeira e não custo do ativo), acrescido do transporte, do seguro no transporte, dos tributos não recuperáveis, da instalação e dos testes de funcionamento necessários para colocar o bem em condições de uso — excluindo-se o gasto com treinamento de empregados, que não é capitalizável e deve ser reconhecido diretamente como despesa. Sobre essa base, deduzido o valor residual de 10% do custo de aquisição, aplica-se a depreciação linear pelos oito anos de vida útil, a partir de 1º de maio de 2020 (quando o ativo ficou apto para produzir), sendo importante notar que a ociosidade temporária de 60 dias em 2021 não suspende o reconhecimento da depreciação pelo método linear, já que esta é baseada no tempo e não no nível de utilização do ativo, conforme a NBC TG 27 (R4). Com esses parâmetros, a depreciação acumulada em 31/12/2021 totaliza R$ 39.993,75, conforme a alternativa A."
+    "correctAnswer": "B",
+    "explanation": "Custo da máquina (NBC TG 27): preço à vista 210.000 + transporte 5.000 + tributos não recuperáveis 10.000 + seguro do transporte 2.000 + instalação 7.000 + testes 3.000 = R$ 237.000. Os juros do parcelamento e o treinamento são despesas. Valor residual = 10% × 237.000 = R$ 23.700; valor depreciável = R$ 213.300; depreciação mensal = 213.300 ÷ 96 = R$ 2.221,875. A depreciação começa quando o ativo está disponível para uso (01/05/2020) e não é suspensa pela ociosidade. De maio/2020 a dezembro/2021 são 20 meses: 20 × 2.221,875 = R$ 44.437,50."
   },
   {
     "question": "Considerando os procedimentos e critérios estabelecidos na ITG 2000 (R1) – Escrituração Contábil, analise as afirmativas a seguir. I. O nível de detalhamento da escrituração contábil reflete a necessidade de informações de seus usuários e pode seguir o modelo de plano de contas sugerido na ITG 2000 (R1) ou seguir um padrão preestabelecido por uma autoridade reguladora. II. Na escrituração descentralizada, as filiais devem adotar o mesmo grau de detalhamento dos registros contábeis da matriz. III. A retificação de um lançamento contábil efetuado com valor maior que o correto é realizada por meio de lançamento de estorno parcial. IV. Mesmo que o lançamento de um fato contábil decorra de direito ou de obrigação em moeda estrangeira, a escrituração contábil deve ser executada em moeda nacional. Está correto o que se afirma apenas em",
@@ -524,11 +823,11 @@
       "D": "I, III e IV."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "C",
-    "explanation": "As afirmativas I, II e IV estão corretas: o nível de detalhamento da escrituração pode seguir o plano de contas da própria ITG 2000 (R1) ou padrão de autoridade reguladora; as filiais, na escrituração descentralizada, devem manter o mesmo grau de detalhamento da matriz; e a escrituração deve sempre ser feita em moeda nacional, ainda que o fato contábil decorra de direitos ou obrigações em moeda estrangeira. Já a afirmativa III está incorreta, pois a retificação de um lançamento feito a maior deve ser realizada por meio de estorno TOTAL do lançamento incorreto, seguido do lançamento correto, e não por um estorno meramente parcial, de modo a preservar a rastreabilidade da escrituração. Assim, estão corretas apenas I, II e IV, conforme a alternativa C."
+    "correctAnswer": "B",
+    "explanation": "I – Incorreta: a ITG 2000 não sugere modelo de plano de contas; o detalhamento deve atender às necessidades dos usuários. II – Correta: na escrituração descentralizada, as filiais devem observar o mesmo grau de detalhamento dos registros da matriz. III – Incorreta: o lançamento feito com valor maior que o correto é retificado por lançamento de complementação (que reduz o valor registrado), e não por estorno parcial. IV – Correta: a escrituração deve ser feita em moeda nacional, mesmo para fatos em moeda estrangeira. Corretas: II e IV."
   },
   {
-    "question": "Ao iniciar os trabalhos de auditoria, João analisou detidamente os documentos que lhe foram disponibilizados. Os números existentes na Demonstração de Resultado foram os seguintes: [Dados da DRE...] Considerando que João é um auditor extremamente consciente e profissional, atento às Normas Brasileiras de Contabilidade e às disposições da Lei nº 6.404/1976, ao analisar referidos números, certamente, el concluirá que:",
+    "question": "Ao iniciar os trabalhos de auditoria, João analisou detidamente os documentos que lhe foram disponibilizados. Os números existentes na Demonstração de Resultado foram os seguintes (em milhões de reais):",
     "options": {
       "A": "O “Lucro Bruto” é de R$ 123.962 milhões.",
       "B": "O “Lucro do Exercício” é de R$ 6.246 milhões.",
@@ -537,7 +836,90 @@
     },
     "discipline": "Auditoria Contábil",
     "correctAnswer": "D",
-    "explanation": "Ao recompor a estrutura da Demonstração do Resultado apresentada, somando-se corretamente a receita líquida, o custo dos produtos/serviços vendidos, as despesas operacionais e o resultado financeiro na ordem exigida pela Lei nº 6.404/76, o auditor João conclui que o valor correto do Lucro antes do resultado financeiro, das participações e dos impostos é de R$ 13.223 milhões, divergindo do total originalmente apresentado nos documentos, conforme a alternativa D."
+    "explanation": "Lucro bruto = 68.017 − 37.027 = 30.990 (A falsa).\nLucro antes do resultado financeiro, participações e impostos = 30.990 − 1.043 − 455 − 6.255 − 1.381 − 1.243 + 1.174 − 8.565 ≈ 13.223 (D correta, com arredondamento).\nResultado financeiro e participações: −7.777 + 705 − 818 − 5.324 = −13.214, o que leva a um lucro antes dos impostos de cerca de 9, como informado (C falsa). Lucro do exercício = 9 − 1.552 = −1.543, um prejuízo (B falsa).",
+    "table": {
+      "headers": [
+        [
+          "Conta",
+          "R$ milhões"
+        ]
+      ],
+      "rows": [
+        [
+          "Receitas de Vendas",
+          "68.017"
+        ],
+        [
+          "Custo dos produtos e serviços vendidos",
+          "37.027"
+        ],
+        [
+          "Custos com exploração",
+          "1.043"
+        ],
+        [
+          "Custos com pesquisas e desenvolvimento tecnológico",
+          "455"
+        ],
+        [
+          "Despesas com vendas",
+          "6.255"
+        ],
+        [
+          "Despesas financeiras",
+          "7.777"
+        ],
+        [
+          "Despesas Gerais e Administrativas",
+          "1.381"
+        ],
+        [
+          "Despesas Tributárias",
+          "1.243"
+        ],
+        [
+          "Imposto de Renda e Contribuição Social",
+          "1.552"
+        ],
+        [
+          "Outras receitas operacionais líquidas",
+          "1.174"
+        ],
+        [
+          "Perda no valor de recuperação de ativos",
+          "8.565"
+        ],
+        [
+          "Receitas financeiras",
+          "705"
+        ],
+        [
+          "Resultado de participações em investidas",
+          "(818)"
+        ],
+        [
+          "Variações monetárias e cambiais",
+          "(5.324)"
+        ],
+        [
+          "Lucro antes dos impostos",
+          "9"
+        ],
+        [
+          "Lucro antes do resultado financeiro, participações e impostos",
+          "???"
+        ],
+        [
+          "Lucro bruto",
+          "???"
+        ],
+        [
+          "Lucro do Exercício",
+          "???"
+        ]
+      ]
+    },
+    "afterTableText": "Considerando que João é um auditor extremamente consciente e profissional, atento às Normas Brasileiras de Contabilidade e às disposições da Lei nº 6.404/1976, ao analisar referidos números, certamente, ele concluirá que:"
   },
   {
     "question": "Na execução dos trabalhos de auditoria na Companhia Elétrica Luz do Mundo, o auditor JC constatou de forma conclusiva, com base em evidência apropriada e suficiente, que, no exercício de 2021, o contador deixou de reconhecer ajuste de perda a valor recuperável da principal usina de eletricidade da empresa, fundado em laudo de perícia técnica que aponta perda de capacidade de produção do ativo. Como consequência, a Demonstração do Resultado do Exercício foi afetada de forma relevante, evidenciando um resultado patrimonial acentuadamente equivocado. Diante da situação descrita, e com base nas normas de auditoria vigentes, o auditor deverá, ao final dos trabalhos:",
@@ -580,12 +962,12 @@
     "options": {
       "A": "[...] visto que eles revelam as preferências dos indivíduos [...]",
       "B": "O conceito de valor do trabalho passou por intensa transformação [...]",
-      "C": "[...] las pessoas trabalham em busca de remuneração, reconhecimento social e relacionamento interpessoal [...]",
+      "C": "[...] as pessoas trabalham em busca de remuneração, reconhecimento social e relacionamento interpessoal [...]",
       "D": "Os valores relativos ao trabalho são apontados como fundamentais no desenvolvimento de estudos sobre a temática laboral, [...]"
     },
     "discipline": "Língua Portuguesa Aplicada",
-    "correctAnswer": "D",
-    "explanation": "O trecho da alternativa D já está redigido na voz passiva analítica (\"são apontados\"), sendo o único, entre os apresentados, que se estrutura em torno de um verbo transitivo direto flexionado com o auxiliar \"ser\" mais particípio, permitindo a reescrita ou identificação do critério da voz passiva sem comprometer a correção gramatical, ao contrário das demais alternativas, que empregam a voz ativa ou não se prestam a essa estruturação."
+    "correctAnswer": "A",
+    "explanation": "Só pode ser reescrito na voz passiva o trecho com verbo transitivo direto na voz ativa: “eles revelam as preferências dos indivíduos” → “as preferências dos indivíduos são reveladas por eles”. Em B (“passou por”) e C (“trabalham”) não há objeto direto, o que impede a passiva; em D o trecho já está na voz passiva (“são apontados”)."
   },
   {
     "question": "Considerando os recursos linguísticos empregados, analise o trecho “Os valores relativos ao trabalho são apontados como fundamentais no desenvolvimento de estudos sobre a temática laboral, visto que eles revelam as preferências dos indivíduos (Dose, 1997).” (1º§), assinale a afirmativa correta.",

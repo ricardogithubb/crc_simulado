@@ -1,54 +1,54 @@
 [
   {
-    "question": "Uma empresa realizou as seguintes transações com a mercadoria A no mês de junho de 2023: [detalhes das transações]... Considerando, exclusivamente, as informações apresentadas, bem como a Norma Brasileira de Contabilidade NBC TG 16 (R2) – Estoques, assinale os lançamentos contábeis corretos que deveriam ser realizados no momento do reconhecimento inicial das operações ocorridas no dia 27 de junho de 2023.",
+    "question": "Uma empresa realizou as seguintes transações com a mercadoria A no mês de junho de 2023:\n• 06/06/2023: compra de 100 unidades ao valor total de R$ 6.000,00, para pagamento em 60 dias sem juros;\n• 14/06/2023: compra de 200 unidades ao valor total de R$ 10.800,00, à vista em dinheiro;\n• 16/06/2023: compra de 400 unidades ao valor total de R$ 19.600,00, para pagamento em 90 dias sem juros. Horas após ter contabilizado esta última compra, ainda no mesmo dia, a empresa vendeu à vista, em dinheiro, 50 unidades ao valor total de R$ 4.000,00;\n• 22/06/2023: compra de 100 unidades ao valor total de R$ 4.000,00, à vista em dinheiro; e,\n• 27/06/2023: venda de 500 unidades ao valor total de R$ 45.000,00, a prazo e sem juros, para pagamento em janeiro de 2024. A empresa reconheceu, no ato desta última venda, 10% do valor total da venda como Perdas Estimadas com Créditos de Liquidação Duvidosa (PECLD).\nInformações adicionais:\n• A empresa utiliza o custo médio ponderado como critério para valoração de seus estoques da mercadoria A;\n• Todas as unidades adquiridas foram recebidas dos fornecedores, imediatamente, no ato das respectivas compras;\n• Todas as unidades vendidas foram entregues aos clientes, imediatamente, no ato das respectivas vendas;\n• O exercício social da empresa inicia-se em 1º de janeiro e encerra-se em 31 de dezembro de cada ano.\nConsiderando, exclusivamente, as informações apresentadas, bem como a NBC TG 16 (R2) – Estoques, assinale os lançamentos contábeis corretos que deveriam ser realizados no momento do reconhecimento inicial das operações ocorridas no dia 27 de junho de 2023. Desconsidere quaisquer incidências de tributos.",
     "options": {
-      "A": "DÉBITO Contas a Receber de Clientes (Ativo Não Circulante) R$ 45.000,00 CRÉDITO Receita de Vendas (Resultado) R$ 45.000,00 [continuação]",
-      "B": "DÉBITO Contas a Receber de Clientes (Ativo Não Circulante) R$ 45.000,00 CRÉDITO Receita de Vendas (Resultado) R$ 45.000,00 [continuação]",
-      "C": "DÉBITO Contas a Receber de Clientes (Ativo Circulante) R$ 40.500,00 CRÉDITO Receita de Vendas (Resultado) R$ 40.500,00 [continuação]",
-      "D": "DÉBITO Contas a Receber de Clientes (Ativo Circulante) R$ 45.000,00 CRÉDITO Receita de Vendas (Resultado) R$ 45.000,00 [continuação]"
+      "A": "D – Contas a Receber de Clientes (Ativo Não Circulante): R$ 45.000,00\nC – Receita de Vendas (Resultado): R$ 45.000,00\nD – Custo das Mercadorias Vendidas (Resultado): R$ 25.200,00\nC – Estoques de Mercadorias para Revenda – Mercadoria A (Ativo Circulante): R$ 25.200,00\nD – Perdas Estimadas com Contas a Receber (Resultado): R$ 4.500,00\nC – Perdas Estimadas com Créditos de Liquidação Duvidosa (Passivo Não Circulante): R$ 4.500,00",
+      "B": "D – Contas a Receber de Clientes (Ativo Não Circulante): R$ 45.000,00\nC – Receita de Vendas (Resultado): R$ 45.000,00\nD – Custo da Mercadoria Vendida (Resultado): R$ 25.375,00\nC – Estoques de Mercadorias para Revenda – Mercadoria A (Ativo Não Circulante): R$ 25.375,00\nD – Perdas Estimadas com Contas a Receber (Resultado): R$ 4.500,00\nC – Perdas Estimadas com Créditos de Liquidação Duvidosa (Ativo Circulante): R$ 4.500,00",
+      "C": "D – Contas a Receber de Clientes (Ativo Circulante): R$ 40.500,00\nC – Receita de Vendas (Resultado): R$ 40.500,00\nD – Custo da Mercadoria Vendida (Resultado): R$ 25.200,00\nC – Estoques de Mercadorias para Revenda – Mercadoria A (Ativo Circulante): R$ 25.200,00\nD – Perdas Estimadas com Contas a Receber (Resultado): R$ 4.500,00\nC – Perdas Estimadas com Créditos de Liquidação Duvidosa (Ativo Não Circulante): R$ 4.500,00",
+      "D": "D – Contas a Receber de Clientes (Ativo Circulante): R$ 45.000,00\nC – Receita de Vendas (Resultado): R$ 45.000,00\nD – Custo da Mercadoria Vendida (Resultado): R$ 25.200,00\nC – Estoques de Mercadorias para Revenda – Mercadoria A (Ativo Circulante): R$ 25.200,00\nD – Perdas Estimadas com Contas a Receber (Resultado): R$ 4.500,00\nC – Perdas Estimadas com Créditos de Liquidação Duvidosa (Ativo Circulante): R$ 4.500,00"
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "D",
-    "explanation": "A venda deve ser reconhecida pelo regime de competência no valor total da transação, gerando um direito a receber classificado no Ativo Circulante, pois a expectativa de recebimento ocorre no curto prazo (diferentemente das alternativas A e B, que incorretamente o classificam no Ativo Não Circulante). O valor de R$ 45.000,00 corresponde ao valor bruto da venda, sem a dedução indevida de descontos ou tributos feita na alternativa C, motivo pelo qual a alternativa D apresenta o lançamento correto conforme a NBC TG 16 (R2)."
+    "explanation": "Custo médio: 06/06 → 100 un. a R$ 60 (6.000); 14/06 → 300 un., R$ 16.800 (média 56); 16/06 → 700 un., R$ 36.400 (média 52); venda de 50 un. × 52 = 2.600 → 650 un., R$ 33.800; 22/06 → 750 un., R$ 37.800 (média 50,40). Em 27/06, CMV = 500 × 50,40 = R$ 25.200,00.\nA receita é reconhecida pelo valor total de R$ 45.000,00, e o recebível vence em janeiro de 2024, dentro do exercício seguinte, logo é Ativo Circulante. A PECLD (10% × 45.000 = R$ 4.500,00) é conta redutora do Ativo Circulante."
   },
   {
-    "question": "No dia 1º de junho de 2023, determinada empresa adquiriu um veículo (imobilizado não qualificável) para fins administrativos. [detalhes da aquisição]... Considerando, exclusivamente, as informações apresentadas, bem como as Normas Brasileiras de Contabilidade NBC TG 27 (R4) – Ativo imobilizado, NBC TG 12 – Ajuste a valor presente e NBC TG Estrutura Conceitual – Estrutura Conceitual para Relatório Financeiro, e admitindo que a parte financiada da transação foi negociada à taxa de juros compostos pré-fixada de 2,8% a.m., assinale a alternativa que evidencia corretamente apenas os lançamentos para o reconhecimento inicial da transação de compra do veículo.",
+    "question": "No dia 1º de junho de 2023, determinada empresa adquiriu um veículo (imobilizado não qualificável) para fins administrativos. O preço de tabela do veículo (para pagamento à vista) era R$ 100.000,00 e ele foi adquirido na seguinte condição de pagamento oferecida pela própria concessionária: entrada de R$ 60.000,00, em dinheiro, e o restante financiado em seis prestações mensais, iguais e consecutivas, de R$ 7.751,54 cada (com juros embutidos), devendo a primeira prestação ser quitada três meses após o pagamento da entrada.\nConsiderando, exclusivamente, as informações apresentadas, bem como as NBC TG 27 (R4) – Ativo Imobilizado, NBC TG 12 – Ajuste a Valor Presente e NBC TG Estrutura Conceitual, e admitindo que a parte financiada foi negociada à taxa de juros compostos pré-fixada de 2,8% a.m., assinale a alternativa que evidencia corretamente apenas os lançamentos para o reconhecimento inicial da compra do veículo. Admita o ano comercial com 360 dias e que, ao ser adquirido, o veículo estava em local e em condições operacionais pretendidas pela administração. Desconsidere tributos.",
     "options": {
-      "A": "DÉBITO Veículos (Imobilizado – Ativo Não Circulante) R$ 100.000,00 DÉBITO Encargos Financeiros a Transcorrer (Passivo Circulante) R$ 6.509,24 CRÉDITO Caixa e Equivalentes de Caixa (Ativo Circulante) R$ 60.000,00 CRÉDITO Financiamentos a Pagar (Passivo Circulante) R$ 46.509,24",
-      "B": "DÉBITO Veículos (Imobilizado – Ativo Não Circulante) R$ 106.509,24 CRÉDITO Caixa e Equivalentes de Caixa (Ativo Circulante) R$ 60.000,00 CRÉDITO Financiamentos a Pagar (Passivo Circulante) R$ 46.509,24",
-      "C": "DÉBITO Veículos (Imobilizado – Ativo Não Circulante) R$ 100.000,00 DÉBITO Encargos Financeiros a Transcorrer (Resultado) R$ 6.509,24 CRÉDITO Caixa e Equivalentes de Caixa (Ativo Circulante) R$ 60.000,00 CRÉDITO Financiamentos a Pagar (Passivo não Circulante) R$ 46.509,24",
-      "D": "DÉBITO Veículos (Imobilizado – Ativo Não Circulante) R$ 106.509,24 CRÉDITO Encargos Financeiros a Transcorrer (Passivo Circulante) R$ 6.509,24 CRÉDITO Caixa e Equivalentes de Caixa (Ativo Circulante) R$ 60.000,00 CRÉDITO Financiamentos a Pagar (Passivo Circulante) R$ 40.000,00"
+      "A": "D – Veículos (Imobilizado – Ativo Não Circulante): R$ 100.000,00\nD – Encargos Financeiros a Transcorrer (Passivo Circulante): R$ 6.509,24\nC – Caixa e Equivalentes de Caixa (Ativo Circulante): R$ 60.000,00\nC – Financiamentos a Pagar (Passivo Circulante): R$ 46.509,24",
+      "B": "D – Veículos (Imobilizado – Ativo Não Circulante): R$ 106.509,24\nC – Caixa e Equivalentes de Caixa (Ativo Circulante): R$ 60.000,00\nC – Financiamentos a Pagar (Passivo Circulante): R$ 46.509,24",
+      "C": "D – Veículos (Imobilizado – Ativo Não Circulante): R$ 100.000,00\nD – Encargos Financeiros a Transcorrer (Resultado): R$ 6.509,24\nC – Caixa e Equivalentes de Caixa (Ativo Circulante): R$ 60.000,00\nC – Financiamentos a Pagar (Passivo Não Circulante): R$ 46.509,24",
+      "D": "D – Veículos (Imobilizado – Ativo Não Circulante): R$ 106.509,24\nC – Encargos Financeiros a Transcorrer (Passivo Circulante): R$ 6.509,24\nC – Caixa e Equivalentes de Caixa (Ativo Circulante): R$ 60.000,00\nC – Financiamentos a Pagar (Passivo Circulante): R$ 40.000,00"
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "A",
-    "explanation": "Pela NBC TG 27 (R4) c/c NBC TG 12, o veículo deve ser registrado ao seu valor à vista (R$ 100.000,00, base do custo do ativo), e a diferença entre o valor total financiado e o valor à vista (R$ 6.509,24, calculada pelos juros compostos de 2,8% a.m. sobre a parcela financiada) constitui encargo financeiro a apropriar por competência, e não parte do custo do imobilizado. Esse encargo é registrado em conta retificadora do passivo (Encargos Financeiros a Transcorrer) classificada no Passivo Circulante, pois o financiamento vence no curto prazo, resultando no lançamento da alternativa A: débito de R$ 100.000,00 em Veículos e R$ 6.509,24 em Encargos a Transcorrer, contra R$ 60.000,00 em Caixa e R$ 46.509,24 em Financiamentos a Pagar."
+    "explanation": "O imobilizado é registrado pelo preço à vista (R$ 100.000,00); os juros embutidos não fazem parte do custo. O financiamento é registrado pelo valor nominal das 6 parcelas (6 × 7.751,54 = R$ 46.509,24), com a conta redutora Encargos Financeiros a Transcorrer de R$ 6.509,24 (46.509,24 − 40.000,00). Assim, o passivo líquido fica em R$ 40.000,00, o valor presente das parcelas a 2,8% a.m. Todas as parcelas vencem em até 12 meses, por isso são Passivo Circulante. Os encargos só vão para o resultado com o passar do tempo."
   },
   {
-    "question": "Uma empresa (locatário) alugou um galpão para fins de continuidade de suas atividades de produção e, no ato da assinatura do contrato, ficou estabelecido que o aluguel teria vigência de doze meses. [detalhes do pagamento]... Considerando, exclusivamente, as informações apresentadas, assinale os lançamentos contábeis corretos que deveriam ser realizados pelo locatário no momento do reconhecimento inicial do contrato de aluguel do galpão.",
+    "question": "Uma empresa (locatário) alugou um galpão para fins de continuidade de suas atividades de produção e, no ato da assinatura do contrato, ficou estabelecido que o aluguel teria vigência de doze meses. O pagamento desse aluguel deveria ser realizado mensalmente (R$ 4.000,00/mês), mas a empresa optou por quitá-lo integralmente no ato da assinatura do contrato, pagando ao proprietário (locador) o valor de R$ 48.000,00 (em dinheiro) pela antecipação total dos aluguéis que venceriam durante a vigência do contrato.\nConsiderando, exclusivamente, as informações apresentadas, assinale os lançamentos contábeis corretos que deveriam ser realizados pelo locatário no momento do reconhecimento inicial do contrato de aluguel do galpão.",
     "options": {
-      "A": "DÉBITO Despesas com Aluguel de Imóveis – Galpão (Resultado) R$ 48.000,00 CRÉDITO Aluguel de Imóvel Pago Antecipadamente – Galpão (Ativo Circulante) R$ 48.000,00",
-      "B": "DÉBITO Aluguel de Imóvel Pago Antecipadamente – Galpão (Ativo Circulante) R$ 48.000,00 CRÉDITO Caixa e Equivalentes de Caixa (Ativo Circulante) R$ 48.000,00",
-      "C": "DÉBITO Provisão para Aluguel de Imóvel – Galpão (Passivo Circulante) R$ 48.000,00 CRÉDITO Caixa e Equivalentes de Caixa (Ativo Circulante) R$ 48.000,00",
-      "D": "DÉBITO Despesas com Aluguel de Imóveis – Galpão (Resultado) R$ 48.000,00 CRÉDITO Caixa e Equivalentes de Caixa (Ativo Circulante) R$ 48.000,00"
+      "A": "D – Despesas com Aluguel de Imóveis – Galpão (Resultado): R$ 48.000,00\nC – Aluguel de Imóvel Pago Antecipadamente – Galpão (Ativo Circulante): R$ 48.000,00",
+      "B": "D – Aluguel de Imóvel Pago Antecipadamente – Galpão (Ativo Circulante): R$ 48.000,00\nC – Caixa e Equivalentes de Caixa (Ativo Circulante): R$ 48.000,00",
+      "C": "D – Provisão para Aluguel de Imóvel – Galpão (Passivo Circulante): R$ 48.000,00\nC – Caixa e Equivalentes de Caixa (Ativo Circulante): R$ 48.000,00",
+      "D": "D – Despesas com Aluguel de Imóveis – Galpão (Resultado): R$ 48.000,00\nC – Caixa e Equivalentes de Caixa (Ativo Circulante): R$ 48.000,00"
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "B",
-    "explanation": "No momento do pagamento antecipado do aluguel, a empresa ainda não incorreu na despesa, pois o benefício econômico (uso do galpão) ainda será usufruído ao longo dos doze meses seguintes; portanto, o desembolso deve ser reconhecido como um ativo (Aluguel de Imóvel Pago Antecipadamente), e não como despesa (o que descarta as alternativas A e D) nem como uma obrigação/provisão, já que o pagamento já foi efetivamente realizado (descartando C). A apropriação da despesa ocorrerá progressivamente, mês a mês, pelo regime de competência, confirmando a alternativa B."
+    "explanation": "Pelo regime de competência, o pagamento antecipado não é despesa no ato: gera um ativo (despesa antecipada) de R$ 48.000,00, apropriado ao resultado em R$ 4.000,00 por mês durante a vigência. Como o contrato dura 12 meses, o ativo é circulante. A contrapartida é a saída de caixa."
   },
   {
-    "question": "Uma empresa notou que, no ano de 2022, o valor de um de seus ativos imobilizados diminuiu significativamente, mais do que a empresa esperava como resultado da passagem do tempo, e, até mesmo, do uso desse ativo em condições normais de operação. [detalhes da avaliação]... Considerando, exclusivamente, as informações apresentadas, bem como a Norma Brasileira de Contabilidade NBC TG 01 (R4) – Redução ao valor recuperável de ativos, assinale o correto lançamento que a empresa deveria realizar para que o valor contábil do ativo em questão, no Balanço Patrimonial encerrado em 31/12/2022, não excedesse o seu valor recuperável.",
+    "question": "Uma empresa notou que, no ano de 2022, o valor de um de seus ativos imobilizados diminuiu significativamente, mais do que a empresa esperava como resultado da passagem do tempo e, até mesmo, do uso desse ativo em condições normais de operação. A empresa, acreditando que a produtividade futura do ativo não seria alcançada, optou por mensurar, com base em expectativas de mercado, o valor justo do ativo, utilizando o valor presente dos fluxos de caixa futuros anuais esperados líquidos de despesas de alienação. Em seus cálculos, encontrou que esse valor justo seria de R$ 180.000,00. Porém, o ativo estava reconhecido pelo valor contábil de R$ 235.000,00 (Balanço Patrimonial encerrado em 31/12/2021).\nConsiderando, exclusivamente, as informações apresentadas, bem como a NBC TG 01 (R4) – Redução ao Valor Recuperável de Ativos, assinale o lançamento correto para que o valor contábil do ativo, no Balanço Patrimonial encerrado em 31/12/2022, não excedesse o seu valor recuperável. Admita que não havia razões para acreditar que o valor em uso do ativo excedesse, materialmente, seu valor justo líquido de despesas de alienação.",
     "options": {
-      "A": "DÉBITO Despesas de Depreciação (Resultado) R$ 55.000,00 CRÉDITO Depreciação Acumulada de Ativo Imobilizado (Ativo Não Circulante) R$ 55.000,00",
-      "B": "DÉBITO Perdas por Não Recuperabilidade (Resultado) R$ 55.000,00 CRÉDITO Perdas Estimadas para Redução ao Valor Recuperável de Ativo Imobilizado (Ativo Não Circulante) R$ 55.000,00",
-      "C": "DÉBITO Perdas por Não Recuperabilidade (Resultado) R$ 55.000,00 CRÉDITO Ajustes de Avaliação Patrimonial de Ativo Imobilizado (Patrimônio Líquido) R$ 55.000,00",
-      "D": "DÉBITO Perdas por Não Recuperabilidade (Resultado) R$ 55.000,00 CRÉDITO Provisões para Retirada de Ativos Imobilizados (Passivo Circulante) R$ 55.000,00"
+      "A": "D – Despesas de Depreciação (Resultado): R$ 55.000,00\nC – Depreciação Acumulada de Ativo Imobilizado (Ativo Não Circulante): R$ 55.000,00",
+      "B": "D – Perdas por Não Recuperabilidade (Resultado): R$ 55.000,00\nC – Perdas Estimadas para Redução ao Valor Recuperável de Ativo Imobilizado (Ativo Não Circulante): R$ 55.000,00",
+      "C": "D – Perdas por Não Recuperabilidade (Resultado): R$ 55.000,00\nC – Ajustes de Avaliação Patrimonial de Ativo Imobilizado (Patrimônio Líquido): R$ 55.000,00",
+      "D": "D – Perdas por Não Recuperabilidade (Resultado): R$ 55.000,00\nC – Provisões para Retirada de Ativos Imobilizados (Passivo Circulante): R$ 55.000,00"
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "B",
-    "explanation": "Conforme a NBC TG 01 (R4), quando o valor contábil de um ativo excede seu valor recuperável, a perda deve ser reconhecida imediatamente no resultado do período, em conta de despesa (Perdas por Não Recuperabilidade), e não por meio de depreciação adicional (alternativa A), já que a causa não é o desgaste normal pelo uso ou tempo. Em contrapartida, credita-se uma conta redutora do ativo imobilizado (Perdas Estimadas para Redução ao Valor Recuperável), e não uma conta de patrimônio líquido (C, própria de reavaliação) nem uma provisão de passivo (D, que não se aplica a esse fato), confirmando a alternativa B."
+    "explanation": "O valor recuperável (R$ 180.000,00) é menor que o valor contábil (R$ 235.000,00): perda de R$ 55.000,00. Ela é reconhecida no resultado (Perdas por Não Recuperabilidade) e creditada em conta redutora do próprio ativo no Ativo Não Circulante, e não em depreciação, PL ou passivo."
   },
   {
-    "question": "Uma indústria adquiriu um equipamento em 1º de março de 2021. [detalhes da aquisição e depreciação]... Conforme disposto no NBC TG 01 (R4) – Redução ao Valor Recuperável de Ativos, a administração da companhia efetuou teste de recuperabilidade no encerramento dos exercícios sociais de 2021 e 2022, conforme demonstrado: [valores dos testes]... Considerando as informações e, ainda, de acordo com a NBC TG 27 (R4) – Ativo Imobilizado e com a NBC TG 01 (R4) – Redução ao Valor Recuperável de Ativos, é correto afirmar que o saldo da conta Perdas por desvalorização, em 31/12/2022, foi de:",
+    "question": "Uma indústria adquiriu um equipamento em 1º de março de 2021. O preço do equipamento à vista era de R$ 300.000,00, mas a administração decidiu adquiri-lo de forma financiada junto ao fornecedor, em 36 parcelas mensais de R$ 10.000,00 (total de R$ 360.000,00). Adicionalmente, a indústria desembolsou R$ 3.000,00 com seguro no transporte; R$ 7.000,00 para transportar o equipamento da sede do vendedor ao local de sua instalação; e R$ 10.000,00 com tributos não recuperáveis. A indústria incorreu em gastos com instalação de R$ 10.000,00. Devidamente instalado e testado, o equipamento ficou apto para produzir em 1º de julho de 2021. Posteriormente, a indústria pagou R$ 5.000,00 por um curso de treinamento dos empregados para operar o equipamento. O método de depreciação adotado foi o linear, com valor residual de 10% do custo de aquisição e vida útil estimada de dez anos.\nA administração efetuou teste de recuperabilidade (NBC TG 01 (R4)) no encerramento dos exercícios de 2021 e 2022:\n• 31/12/2021: valor em uso R$ 320.000,00; valor justo líquido de despesa de venda R$ 310.000,00.\n• 31/12/2022: valor em uso R$ 270.000,00; valor justo líquido de despesa de venda R$ 255.000,00.\nDe acordo com a NBC TG 27 (R4) – Ativo Imobilizado e com a NBC TG 01 (R4), é correto afirmar que o saldo da conta Perdas por desvalorização, em 31/12/2022, foi de:",
     "options": {
       "A": "R$ 14.850,00.",
       "B": "R$ 15.450,00.",
@@ -57,10 +57,10 @@
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "B",
-    "explanation": "A NBC TG 01 (R4) exige que, a cada data de balanço, o valor contábil do ativo (custo menos depreciação acumulada) seja comparado ao valor recuperável apurado no teste de recuperabilidade daquele exercício, reconhecendo-se perda adicional (ou, no limite do custo depreciado, reversão) quando houver diferença. Aplicando esse procedimento aos testes realizados nos encerramentos de 2021 e 2022 informados no enunciado - e considerando a depreciação normal incorrida entre as duas datas sobre o valor já ajustado em 2021 -, o saldo acumulado da conta de perdas por desvalorização apurado para 31/12/2022 corresponde a R$ 15.450,00, valor da alternativa B."
+    "explanation": "Custo = preço à vista 300.000 + seguro 3.000 + transporte 7.000 + tributos 10.000 + instalação 10.000 = R$ 330.000,00. Os juros do financiamento e o treinamento ficam fora do custo.\nValor depreciável = 330.000 − 10% (33.000) = 297.000 → 29.700 por ano, a partir de 01/07/2021.\n31/12/2021: depreciação de 6 meses = 14.850; valor contábil 315.150; recuperável = maior entre 320.000 e 310.000 = 320.000 → sem perda.\n31/12/2022: depreciação 29.700; valor contábil 285.450; recuperável = maior entre 270.000 e 255.000 = 270.000 → perda de R$ 15.450,00."
   },
   {
-    "question": "Em 01/11/2021, determinada sociedade empresária contratou uma apólice de seguro para a sua frota de veículos, com cobertura para um período de três anos, com início imediato de vigência. [detalhes do pagamento]... Assinale a alternativa que indica os saldos corretos das contas contábeis no encerramento do exercício social, em 31/12/2021.",
+    "question": "Em 01/11/2021, determinada sociedade empresária contratou uma apólice de seguro para a sua frota de veículos, com cobertura para um período de três anos, com início imediato de vigência. O valor do prêmio do seguro foi de R$ 54.000,00. A sociedade empresária pagou metade do valor do prêmio à vista e parcelou o restante em três parcelas consecutivas mensais de mesmo valor.\nAssinale a alternativa que indica os saldos corretos das contas contábeis no encerramento do exercício social, em 31/12/2021.",
     "options": {
       "A": "Prêmio de seguro a apropriar – Ativo Circulante: R$ 12.000,00 / Despesa com seguros: R$ 2.000,00.",
       "B": "Prêmio de seguro a apropriar – Ativo Circulante: R$ 18.000,00 / Despesa com seguros: R$ 3.000,00.",
@@ -69,10 +69,10 @@
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "B",
-    "explanation": "O prêmio de seguro pago antecipadamente deve ser apropriado ao resultado (Despesa com Seguros) proporcionalmente ao tempo decorrido de cobertura, pelo regime de competência, permanecendo o saldo ainda não incorrido registrado como despesa antecipada (ativo). Como a apólice teve início em 01/11/2021 e o balanço é levantado em 31/12/2021, apenas dois meses de cobertura já se esgotaram, cabendo à conta de despesa apenas a fração correspondente a esse período, enquanto o restante do prêmio (parcela a ser consumida em até doze meses seguintes) permanece no Ativo Circulante como prêmio a apropriar, resultando nos saldos de R$ 18.000,00 e R$ 3.000,00 da alternativa B."
+    "explanation": "O prêmio cobre 36 meses: 54.000 ÷ 36 = R$ 1.500,00 por mês. Em 2021 (novembro e dezembro), a despesa é de R$ 3.000,00. Restam 51.000 a apropriar, dos quais os próximos 12 meses (12 × 1.500 = R$ 18.000,00) ficam no Ativo Circulante e o restante (R$ 33.000,00) no Não Circulante. A forma de pagamento não altera a apropriação."
   },
   {
-    "question": "A administração da Investindo Patrimônio S/A, com vistas a aumentar a rentabilidade dos seus ativos, alterou a destinação e a utilização de determinados imóveis de sua propriedade. [detalhes da reclassificação]... Com base, exclusivamente, nas informações apresentadas, considerando o disposto na NBC TG 28 (R4) – Propriedade para Investimento e na NBC TG 27 (R4) – Ativo Imobilizado, a transferência dos três imóveis para as novas contas contábeis provocou o seguinte efeito no resultado do exercício da Investindo Patrimônio S/A:",
+    "question": "A administração da Investindo Patrimônio S/A, com vistas a aumentar a rentabilidade dos seus ativos, alterou a destinação e a utilização de determinados imóveis de sua propriedade. Consequentemente, os imóveis foram transferidos (reclassificados) para outras contas contábeis do balanço patrimonial, de acordo com a nova utilização adotada e com as normas contábeis vigentes. O quadro a seguir apresenta a classificação contábil dos imóveis antes e depois da alteração, o valor contábil antes da transferência e o valor justo apurado no momento da reclassificação:",
     "options": {
       "A": "R$ 0,00.",
       "B": "Aumento de R$ 100.000,00.",
@@ -81,10 +81,45 @@
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "C",
-    "explanation": "Pela NBC TG 28 (R4), a transferência de um imóvel classificado originalmente como estoque (imóvel destinado à venda) para a categoria de propriedade para investimento mensurada ao valor justo gera, na data da transferência, o reconhecimento no resultado do exercício da diferença entre o valor justo e o valor contábil anterior do imóvel - de forma semelhante ao tratamento de uma venda. Já as transferências entre imobilizado de uso próprio e propriedade para investimento são tratadas como reavaliação, com a contrapartida, em regra, no patrimônio líquido (e não no resultado). Combinando esses efeitos aos três imóveis reclassificados pela Investindo Patrimônio S/A, o efeito líquido no resultado do exercício foi um aumento de R$ 200.000,00, conforme a alternativa C."
+    "explanation": "Imóvel 1 (estoque → propriedade para investimento a valor justo): a diferença entre o valor justo e o valor contábil (700.000 − 500.000 = R$ 200.000,00) vai para o resultado (NBC TG 28, item 63).\nImóvel 2 (propriedade para investimento a valor justo → imobilizado): o custo passa a ser o valor justo na transferência (1.200.000), igual ao valor contábil, sem efeito no resultado.\nImóvel 3 (imobilizado → propriedade para investimento): o aumento de 100.000 recebe o tratamento de reavaliação da NBC TG 27 e é registrado em ajuste de avaliação patrimonial (PL), não no resultado.\nEfeito no resultado: aumento de R$ 200.000,00.",
+    "table": {
+      "headers": [
+        [
+          "Imóvel",
+          "Situação antes da transferência",
+          "Valor contábil",
+          "Nova classificação",
+          "Valor justo"
+        ]
+      ],
+      "rows": [
+        [
+          "1",
+          "Estoque (Ativo Circulante)",
+          "R$ 500.000,00",
+          "Investimento (Ativo Não Circulante)",
+          "R$ 700.000,00"
+        ],
+        [
+          "2",
+          "Investimento (Ativo Não Circulante)",
+          "R$ 1.200.000,00",
+          "Imobilizado (Ativo Não Circulante)",
+          "R$ 1.200.000,00"
+        ],
+        [
+          "3",
+          "Imobilizado (Ativo Não Circulante)",
+          "R$ 900.000,00",
+          "Investimento (Ativo Não Circulante)",
+          "R$ 1.000.000,00"
+        ]
+      ]
+    },
+    "afterTableText": "Importante: a Investindo Patrimônio S/A adota a política contábil de avaliar as propriedades para investimento pelo método do valor justo.\nCom base, exclusivamente, nas informações apresentadas, considerando o disposto na NBC TG 28 (R4) – Propriedade para Investimento e na NBC TG 27 (R4) – Ativo Imobilizado, a transferência dos três imóveis para as novas contas contábeis provocou o seguinte efeito no resultado do exercício:"
   },
   {
-    "question": "O balanço patrimonial de uma sociedade comercial, em 31 de dezembro de 2021, apresentava saldo de R$ 1.300.000,00 na conta Provisão para processos judiciais. [detalhes da composição]... No encerramento do exercício social, em 31 de dezembro de 2022, os consultores jurídicos realizaram análise detalhada de todos os processos judiciais que envolviam a sociedade comercial [novos valores]... Com base, exclusivamente, nas informações apresentadas, considerando o disposto na NBC TG 25 (R2) – Provisões, Passivos Contingentes e Ativos Contingentes, o efeito líquido no resultado da sociedade comercial no exercício findo em 31 de dezembro de 2022, decorrente da contabilização das provisões para processos judiciais, desconsiderando eventuais efeitos fiscais, foi:",
+    "question": "O balanço patrimonial de uma sociedade comercial, em 31 de dezembro de 2021, apresentava saldo de R$ 1.300.000,00 na conta Provisão para processos judiciais, composto por processos trabalhistas (R$ 800.000,00) e tributários (R$ 500.000,00).\nNo encerramento do exercício social, em 31 de dezembro de 2022, os consultores jurídicos avaliaram a probabilidade de desembolso (expectativa de perda) de todos os processos judiciais e apresentaram o seguinte sumário à administração:",
     "options": {
       "A": "Redução de R$ 150.000,00.",
       "B": "Redução de R$ 170.000,00.",
@@ -93,10 +128,52 @@
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "D",
-    "explanation": "A NBC TG 25 (R2) determina que as provisões sejam reavaliadas a cada data de balanço, sendo revertidas quando a saída de recursos deixa de ser provável e reforçadas (com débito no resultado) quando o valor estimado aumenta ou novos processos se tornam prováveis. Comparando o saldo inicial de R$ 1.300.000,00 com a nova estimativa apurada pelos consultores jurídicos ao final de 2022, o efeito líquido dos reforços e das reversões de provisão lançados no resultado do exercício representou um aumento líquido de despesa de R$ 150.000,00, conforme indicado na alternativa D."
+    "explanation": "Pela NBC TG 25, só os processos com perda provável são provisionados: trabalhistas 700.000 + tributários 450.000 = R$ 1.150.000,00. Os possíveis são apenas divulgados e os remotos, ignorados. Como o saldo anterior era de 1.300.000, há reversão de R$ 150.000,00, que aumenta o resultado de 2022.",
+    "table": {
+      "headers": [
+        [
+          "Tipo",
+          "Expectativa de perda",
+          "Valor (R$)"
+        ]
+      ],
+      "rows": [
+        [
+          "Trabalhistas",
+          "Possível",
+          "170.000,00"
+        ],
+        [
+          "Trabalhistas",
+          "Provável",
+          "700.000,00"
+        ],
+        [
+          "Tributários",
+          "Possível",
+          "150.000,00"
+        ],
+        [
+          "Tributários",
+          "Provável",
+          "450.000,00"
+        ],
+        [
+          "Ambientais",
+          "Remota",
+          "80.000,00"
+        ],
+        [
+          "Ambientais",
+          "Possível",
+          "30.000,00"
+        ]
+      ]
+    },
+    "afterTableText": "Com base, exclusivamente, nas informações apresentadas, considerando o disposto na NBC TG 25 (R2) – Provisões, Passivos Contingentes e Ativos Contingentes, o efeito líquido no resultado da sociedade comercial no exercício findo em 31 de dezembro de 2022, decorrente da contabilização das provisões para processos judiciais, desconsiderando eventuais efeitos fiscais, foi:"
   },
   {
-    "question": "A Usina de Estruturas Metálicas S/A possui 70% do capital social da controlada Escoando Ferrovias S/A. [detalhes do investimento e eventos]... Com base, exclusivamente, nas informações apresentadas, considerando o disposto na NBC TG 18 (R3) – Investimento em Coligada, em Controlada e em Empreendimento Controlado em Conjunto, o valor da receita de equivalência patrimonial contabilizado no resultado da controladora Usina de Estruturas Metálicas S/A, no exercício de 2022, foi:",
+    "question": "A Usina de Estruturas Metálicas S/A possui 70% do capital social da controlada Escoando Ferrovias S/A. Em 31/12/2021, o balanço patrimonial da Usina registrava saldo de R$ 1.300.000,00 do investimento na controlada, avaliado pelo Método de Equivalência Patrimonial (MEP). Durante o ano de 2022, foram contabilizados os seguintes eventos no patrimônio líquido da controlada:\n• Lucro líquido do exercício: R$ 1.000.000,00;\n• Ajustes de avaliação patrimonial: R$ 200.000,00 (saldo credor);\n• Distribuição de dividendos: R$ 400.000,00;\n• Constituição de reservas de lucros: R$ 600.000,00.\nCom base, exclusivamente, nas informações apresentadas, considerando a NBC TG 18 (R3), o valor da receita de equivalência patrimonial contabilizado no resultado da controladora, no exercício de 2022, foi:",
     "options": {
       "A": "R$ 420.000,00.",
       "B": "R$ 560.000,00.",
@@ -105,10 +182,10 @@
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "C",
-    "explanation": "Pela NBC TG 18 (R3), a investidora deve reconhecer, em resultado, sua participação societária no lucro líquido apurado pela investida no período, na proporção de sua participação no capital votante/total. Como a Usina de Estruturas Metálicas S/A detém 70% do capital da Escoando Ferrovias S/A, a receita de equivalência patrimonial corresponde a 70% do lucro líquido da controlada apurado em 2022 (ajustado por eventuais lucros não realizados em operações entre as partes), resultando no valor de R$ 700.000,00 da alternativa C."
+    "explanation": "A receita de equivalência patrimonial corresponde à participação no lucro da investida: 70% × 1.000.000 = R$ 700.000,00. Os ajustes de avaliação patrimonial afetam o investimento, mas são registrados no PL da controladora (reflexo). Os dividendos reduzem o investimento sem afetar o resultado, e a constituição de reservas é mera destinação do lucro."
   },
   {
-    "question": "Uma sociedade empresária apresentou as seguintes informações da Demonstração de Lucros ou Prejuízos Acumulados em 31/12/2022: [dados da DMPL]... Considerando somente as informações apresentadas e o disposto na Lei nº 6.404/1976, a Demonstração de Lucros ou Prejuízos Acumulados irá evidenciar uma proposta de distribuição de dividendos de:",
+    "question": "Uma sociedade empresária apresentou as seguintes informações da Demonstração de Lucros ou Prejuízos Acumulados em 31/12/2022:",
     "options": {
       "A": "R$ 25.750,00.",
       "B": "R$ 27.750,00.",
@@ -117,10 +194,61 @@
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "A",
-    "explanation": "A Demonstração de Lucros ou Prejuízos Acumulados parte do lucro líquido do exercício (ou do saldo de lucros acumulados) e deduz as destinações obrigatórias e estatutárias determinadas pela Lei nº 6.404/1976 (reserva legal, reservas estatutárias e de lucros, absorção de prejuízos), deixando como saldo remanescente o valor a ser efetivamente proposto para distribuição aos acionistas. Aplicando essas deduções aos dados apresentados, a proposta de distribuição de dividendos evidenciada é de R$ 25.750,00, conforme a alternativa A."
+    "explanation": "Recursos: saldo inicial (−10.000) + ajuste de exercícios anteriores (−2.000) + lucro líquido 60.000 + reversão de reservas de lucros a realizar 3.500 = 51.500.\nDestinações: reserva legal 3.000 + estatutária 5.150 + contingências 6.180 + retenção de lucros 11.420 = 25.750.\nComo o saldo final é nulo, os dividendos propostos são 51.500 − 25.750 = R$ 25.750,00.",
+    "table": {
+      "headers": [
+        [
+          "Item da DLPA",
+          "Valor"
+        ]
+      ],
+      "rows": [
+        [
+          "Saldo inicial – prejuízo apurado em 2021",
+          "(R$ 10.000,00)"
+        ],
+        [
+          "Ajuste de exercícios anteriores",
+          "(R$ 2.000,00)"
+        ],
+        [
+          "Lucro líquido do exercício",
+          "R$ 60.000,00"
+        ],
+        [
+          "Reversão de reservas de lucros a realizar",
+          "R$ 3.500,00"
+        ],
+        [
+          "Constituição da reserva legal",
+          "R$ 3.000,00"
+        ],
+        [
+          "Constituição da reserva estatutária",
+          "R$ 5.150,00"
+        ],
+        [
+          "Constituição da reserva para contingências",
+          "R$ 6.180,00"
+        ],
+        [
+          "Retenção de lucros",
+          "R$ 11.420,00"
+        ],
+        [
+          "Proposta para distribuição de dividendos",
+          "????"
+        ],
+        [
+          "Saldo final – nulo (Lei nº 6.404/1976, art. 202, § 6º)",
+          "R$ 0,00"
+        ]
+      ]
+    },
+    "afterTableText": "Considerando somente as informações apresentadas e o disposto na Lei nº 6.404/1976, a Demonstração de Lucros ou Prejuízos Acumulados irá evidenciar uma proposta de distribuição de dividendos de:"
   },
   {
-    "question": "Uma sociedade empresária apresentou os seguintes saldos nas contas de resultado extraídos do Balancete de Verificação em 31/12/2022: [lista de contas e valores]... Considerando somente as informações apresentadas e o disposto na Lei nº 6.404/1976, é correto afirmar que a Demonstração do Resultado do Exercício (DRE) de 2022 evidenciará Lucro Bruto e Resultado antes dos Tributos sobre o Lucro, respectivamente, de:",
+    "question": "Uma sociedade empresária apresentou os seguintes saldos nas contas de resultado extraídos do Balancete de Verificação em 31/12/2022:",
     "options": {
       "A": "R$ 24.200,00 e R$ 15.600,00.",
       "B": "R$ 26.000,00 e R$ 15.630,00.",
@@ -129,10 +257,83 @@
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "B",
-    "explanation": "O Lucro Bruto corresponde à Receita Líquida de Vendas deduzida do Custo das Mercadorias/Produtos/Serviços Vendidos, enquanto o Resultado antes dos Tributos sobre o Lucro acrescenta a esse lucro bruto as demais receitas e despesas operacionais, financeiras e não operacionais, na estrutura definida pelo art. 187 da Lei nº 6.404/1976. Somando algebricamente os saldos de resultado extraídos do balancete de verificação conforme essa estrutura, chega-se a um Lucro Bruto de R$ 26.000,00 e a um Resultado antes dos Tributos sobre o Lucro de R$ 15.630,00, valores da alternativa B."
+    "explanation": "Receita de serviços 50.000 − ISS 1.500 − vendas canceladas 500 = receita líquida 48.000; menos custo do serviço prestado 22.000 = lucro bruto de R$ 26.000,00.\nDespesas: água 350 + comissões 1.000 + depreciação 700 + bancárias 320 + energia 410 + FGTS 290 + INSS 900 + juros sobre duplicatas a pagar 250 + manutenção 500 + material 270 + pró-labore 1.300 + propaganda 800 + salários 3.600 + telefone 280 = 10.970.\nReceitas financeiras: juros recebidos 340 + aplicações 260 = 600.\nResultado antes dos tributos = 26.000 − 10.970 + 600 = R$ 15.630,00.",
+    "table": {
+      "headers": [
+        [
+          "Conta",
+          "Saldo",
+          "Conta",
+          "Saldo"
+        ]
+      ],
+      "rows": [
+        [
+          "Água e Esgoto",
+          "R$ 350,00",
+          "Juros sobre Duplicatas a Pagar",
+          "R$ 250,00"
+        ],
+        [
+          "Comissão sobre Vendas",
+          "R$ 1.000,00",
+          "Manutenção de Móveis e Máquinas",
+          "R$ 500,00"
+        ],
+        [
+          "Custo do Serviço Prestado",
+          "R$ 22.000,00",
+          "Material de Expediente",
+          "R$ 270,00"
+        ],
+        [
+          "Depreciação",
+          "R$ 700,00",
+          "Pró-Labore",
+          "R$ 1.300,00"
+        ],
+        [
+          "Despesas Bancárias",
+          "R$ 320,00",
+          "Propaganda e Publicidade",
+          "R$ 800,00"
+        ],
+        [
+          "Energia Elétrica",
+          "R$ 410,00",
+          "Receita de Aplicação Financeira",
+          "R$ 260,00"
+        ],
+        [
+          "FGTS",
+          "R$ 290,00",
+          "Receita de Serviços",
+          "R$ 50.000,00"
+        ],
+        [
+          "Imposto sobre Serviços",
+          "R$ 1.500,00",
+          "Salários e Ordenados",
+          "R$ 3.600,00"
+        ],
+        [
+          "INSS",
+          "R$ 900,00",
+          "Telefone e Internet",
+          "R$ 280,00"
+        ],
+        [
+          "Juros Recebidos de Clientes",
+          "R$ 340,00",
+          "Vendas Canceladas",
+          "R$ 500,00"
+        ]
+      ]
+    },
+    "afterTableText": "Considerando somente as informações apresentadas e o disposto na Lei nº 6.404/1976, é correto afirmar que a Demonstração do Resultado do Exercício (DRE) de 2022 evidenciará Lucro Bruto e Resultado antes dos Tributos sobre o Lucro, respectivamente, de:"
   },
   {
-    "question": "Uma sociedade empresária apresentou os seguintes saldos patrimoniais extraídos do Balancete de Verificação, em 31/12/2022, após a apuração do resultado do exercício: [lista de contas e valores]... Considerando, unicamente, as informações disponibilizadas anteriormente e o disposto na Lei nº 6.404/1976, é correto afirmar que o Ativo Não Circulante – Imobilizado e o Patrimônio Líquido, em 31/12/2022, correspondem, respectivamente, a:",
+    "question": "Uma sociedade empresária apresentou os seguintes saldos patrimoniais extraídos do Balancete de Verificação, em 31/12/2022, após a apuração do resultado do exercício:",
     "options": {
       "A": "R$ 17.800,00 e R$ 18.500,00.",
       "B": "R$ 22.400,00 e R$ 27.700,00.",
@@ -141,10 +342,89 @@
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "A",
-    "explanation": "O Ativo Não Circulante – Imobilizado corresponde ao somatório das contas de bens de uso duradouro (deduzidas de suas depreciações acumuladas), enquanto o Patrimônio Líquido é obtido pela diferença entre o Ativo total e o Passivo (Circulante e Não Circulante), conforme os critérios de classificação da Lei nº 6.404/1976. Aplicando essa lógica aos saldos patrimoniais extraídos do balancete de 31/12/2022 após a apuração do resultado, obtêm-se os valores de R$ 17.800,00 para o Imobilizado e R$ 18.500,00 para o Patrimônio Líquido, conforme a alternativa A."
+    "explanation": "Imobilizado = edificações 8.000 + máquinas 3.300 + móveis 1.600 + veículos 7.200 − depreciação acumulada 2.300 = R$ 17.800,00. Patentes são intangível, e a propriedade para investimento fica em Investimentos.\nPatrimônio líquido = capital subscrito 15.000 − capital a integralizar 1.500 + reservas de lucros 5.000 = R$ 18.500,00.",
+    "table": {
+      "headers": [
+        [
+          "Conta",
+          "Saldo",
+          "Conta",
+          "Saldo"
+        ]
+      ],
+      "rows": [
+        [
+          "Adiantamento a Fornecedores",
+          "R$ 5.400,00",
+          "Empréstimos a sócios – longo prazo",
+          "R$ 1.400,00"
+        ],
+        [
+          "Adiantamento de Clientes",
+          "R$ 1.700,00",
+          "Estoque de Mercadorias para Revenda",
+          "R$ 4.000,00"
+        ],
+        [
+          "Bancos Conta Movimento",
+          "R$ 6.800,00",
+          "Fornecedores",
+          "R$ 4.000,00"
+        ],
+        [
+          "Caixa",
+          "R$ 1.200,00",
+          "Impostos a Pagar",
+          "R$ 2.000,00"
+        ],
+        [
+          "Capital a Integralizar",
+          "R$ 1.500,00",
+          "Máquinas e Equipamentos",
+          "R$ 3.300,00"
+        ],
+        [
+          "Capital Subscrito",
+          "R$ 15.000,00",
+          "Móveis e Utensílios",
+          "R$ 1.600,00"
+        ],
+        [
+          "Contas a Pagar",
+          "R$ 1.200,00",
+          "Patentes",
+          "R$ 1.100,00"
+        ],
+        [
+          "Depreciação Acumulada",
+          "R$ 2.300,00",
+          "Propriedade para Investimento – Aluguel",
+          "R$ 3.000,00"
+        ],
+        [
+          "Duplicatas a Receber",
+          "R$ 5.500,00",
+          "Reservas de Lucros",
+          "R$ 5.000,00"
+        ],
+        [
+          "Edificações",
+          "R$ 8.000,00",
+          "Salários a Pagar",
+          "R$ 5.600,00"
+        ],
+        [
+          "Empréstimos a pagar – longo prazo",
+          "R$ 13.200,00",
+          "Veículos",
+          "R$ 7.200,00"
+        ]
+      ]
+    },
+    "afterTableText": "Considerando, unicamente, as informações disponibilizadas e o disposto na Lei nº 6.404/1976, é correto afirmar que o Ativo Não Circulante – Imobilizado e o Patrimônio Líquido, em 31/12/2022, correspondem, respectivamente, a:"
   },
   {
-    "question": "Uma sociedade empresária que atua exclusivamente como papelaria apresentava os seguintes saldos no Ativo, em seu Balanço Patrimonial, em 31/12/2022: [lista de ativos]... Considerando, unicamente, as informações disponibilizadas e o disposto na Lei nº 6.404/1976, assinale a alternativa que indica o total do Ativo Circulante em 31/12/2022:",
+    "question": "Uma sociedade empresária que atua exclusivamente como papelaria apresentava os seguintes saldos no Ativo, em seu Balanço Patrimonial, em 31/12/2022:\n• Disponibilidades: R$ 20.000,00;\n• Veículo “Van” utilizada no transporte de funcionários: R$ 200.000,00;\n• Seguro do veículo “Van” pago antecipadamente, apropriado mensalmente de forma linear e vigente para os dois anos seguintes: R$ 12.000,00;\n• Estoques com previsão de venda em até 90 dias: R$ 40.000,00;\n• Imóvel alugado a terceiros: R$ 80.000,00;\n• Contas a receber em 05/01/2024: R$ 60.000,00;\n• Adiantamento a diretores para recebimento em 05/06/2023: R$ 16.000,00; e,\n• Móveis utilizados no negócio da empresa: R$ 20.000,00.\nConsiderando, unicamente, as informações disponibilizadas e o disposto na Lei nº 6.404/1976, assinale a alternativa que indica o total do Ativo Circulante em 31/12/2022:",
     "options": {
       "A": "R$ 60.000,00.",
       "B": "R$ 66.000,00.",
@@ -153,7 +433,7 @@
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "B",
-    "explanation": "O Ativo Circulante, conforme o art. 179 da Lei nº 6.404/1976, compreende as disponibilidades, os direitos realizáveis no curso do exercício social seguinte e as aplicações de recursos em despesas do exercício seguinte. Somando os itens do ativo da papelaria que atendem a esse critério de realização em até doze meses, informados no balanço patrimonial de 31/12/2022, obtém-se o total de R$ 66.000,00, conforme a alternativa B."
+    "explanation": "Ativo Circulante = disponibilidades 20.000 + parcela do seguro a apropriar em 2023 (12.000 ÷ 2 = 6.000) + estoques 40.000 = R$ 66.000,00.\nAs contas a receber em 05/01/2024 vencem após o exercício seguinte, logo são Realizável a Longo Prazo. O adiantamento a diretores, por ser crédito com diretores fora dos negócios usuais, vai para o Realizável a Longo Prazo independentemente do prazo (Lei nº 6.404/1976, art. 179, II). Van, imóvel alugado e móveis são Ativo Não Circulante."
   },
   {
     "question": "De acordo com a Lei nº 6.404/1976 e alterações posteriores, ao fim de cada exercício social, a diretoria de uma entidade irá elaborar, com base na escrituração mercantil da companhia, determinadas demonstrações financeiras, que deverão exprimir com clareza a situação do patrimônio da companhia e as mutações ocorridas no exercício. Em relação à Demonstração de Lucros ou Prejuízos Acumulados, é correto afirmar que:",
@@ -180,7 +460,7 @@
     "explanation": "Os R$ 50.000,00 originais já haviam sido reconhecidos como Receita de Vendas no momento da venda a prazo, em janeiro, pelo regime de competência. O valor adicional de R$ 3.000,00 recebido em abril decorre exclusivamente do atraso no pagamento (encargos/juros moratórios), caracterizando remuneração pelo uso do capital de terceiros no tempo, o que configura Receita Financeira, e não uma nova receita operacional de vendas, conforme a alternativa C."
   },
   {
-    "question": "Uma loja apresentava, em 31/12/2021, o seguinte Balanço Patrimonial: [BP 2021]... Em 31/12/2022, o Balanço Patrimonial e a Demonstração do Resultado do Exercício (DRE) eram os seguintes: [BP 2022 e DRE 2022]... Considerando, unicamente, as informações disponibilizadas e as disposições da NBC TG 03 (R3) – Demonstrações dos Fluxos de Caixa (DFC), assinale a alternativa que indica o fluxo de caixa gerado ou consumido pela atividade operacional no ano de 2022:",
+    "question": "Uma loja apresentava, em 31/12/2021, o seguinte Balanço Patrimonial: Ativo Circulante – Disponibilidades R$ 100.000,00 (total do ativo R$ 100.000,00); Patrimônio Líquido – Capital Social R$ 100.000,00.\nEm 31/12/2022, o Balanço Patrimonial e a Demonstração do Resultado do Exercício (DRE) eram os seguintes:",
     "options": {
       "A": "Gerado: R$ 41.000,00.",
       "B": "Gerado: R$ 50.000,00.",
@@ -188,11 +468,74 @@
       "D": "Consumido: R$ 50.000,00."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "A",
-    "explanation": "Pelo método indireto previsto na NBC TG 03 (R3), o fluxo de caixa das atividades operacionais parte do lucro líquido do período, ajustado pelas despesas e receitas que não envolvem caixa (como depreciação) e pelas variações nas contas de capital de giro (contas a receber, estoques, fornecedores e demais itens operacionais) entre os dois balanços patrimoniais. Aplicando esses ajustes aos dados de 2021 e 2022 informados, o resultado é um fluxo operacional gerado (positivo) de R$ 41.000,00, conforme a alternativa A."
+    "correctAnswer": "D",
+    "explanation": "O caixa passou de 100.000 para 150.000 (+50.000), mas houve aumento de capital de 100.000 (atividade de financiamento) e nenhuma atividade de investimento. Logo, a atividade operacional consumiu R$ 50.000,00.\nPelo método indireto: prejuízo (9.000) + PECLD 4.000 − aumento de clientes (80.000 brutos) + aumento de despesas a pagar 35.000 = (50.000).",
+    "table": {
+      "headers": [
+        [
+          "Balanço Patrimonial em 31/12/2022",
+          "Valor"
+        ]
+      ],
+      "rows": [
+        [
+          "Ativo Circulante – Disponibilidades",
+          "R$ 150.000,00"
+        ],
+        [
+          "Ativo Circulante – Clientes (líquido de PECLD)",
+          "R$ 76.000,00"
+        ],
+        [
+          "TOTAL DO ATIVO",
+          "R$ 226.000,00"
+        ],
+        [
+          "Passivo Circulante – Despesas a Pagar",
+          "R$ 35.000,00"
+        ],
+        [
+          "Patrimônio Líquido – Capital Social",
+          "R$ 200.000,00"
+        ],
+        [
+          "Patrimônio Líquido – Prejuízo Acumulado",
+          "(R$ 9.000,00)"
+        ],
+        [
+          "PASSIVO + PATRIMÔNIO LÍQUIDO",
+          "R$ 226.000,00"
+        ],
+        [
+          "DRE 2022 – Receita Líquida de Vendas",
+          "R$ 80.000,00"
+        ],
+        [
+          "DRE 2022 – Custo das Mercadorias Vendidas",
+          "(R$ 50.000,00)"
+        ],
+        [
+          "DRE 2022 – Lucro Bruto",
+          "R$ 30.000,00"
+        ],
+        [
+          "DRE 2022 – Despesas Gerais",
+          "(R$ 35.000,00)"
+        ],
+        [
+          "DRE 2022 – Despesas com Perdas Estimadas com Créditos de Liquidação Duvidosa",
+          "(R$ 4.000,00)"
+        ],
+        [
+          "DRE 2022 – Prejuízo do Período",
+          "(R$ 9.000,00)"
+        ]
+      ]
+    },
+    "afterTableText": "Considerando, unicamente, as informações disponibilizadas e as disposições da NBC TG 03 (R3) – Demonstração dos Fluxos de Caixa, assinale a alternativa que indica o fluxo de caixa gerado ou consumido pela atividade operacional no ano de 2022:"
   },
   {
-    "question": "Ao final do exercício de 2022, determinada sociedade S/A apresentou os seguintes saldos em suas contas contábeis: [lista de contas e valores]... Considerando, exclusivamente, as informações anteriormente disponibilizadas, informe o total do Ativo Não Circulante.",
+    "question": "Ao final do exercício de 2022, determinada sociedade S/A apresentou os seguintes saldos em suas contas contábeis:",
     "options": {
       "A": "R$ 2.108.212,50",
       "B": "R$ 2.295.112,50",
@@ -200,11 +543,90 @@
       "D": "R$ 2.437.612,50"
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "B",
-    "explanation": "O Ativo Não Circulante corresponde ao somatório de todas as contas classificadas fora do Ativo Circulante (realizável a longo prazo, investimentos, imobilizado e intangível), conforme os critérios do art. 179 da Lei nº 6.404/1976. Somando os saldos das contas de longo prazo apresentados pela sociedade em 31/12/2022, obtém-se o total de R$ 2.295.112,50, valor indicado na alternativa B."
+    "correctAnswer": "D",
+    "explanation": "Ativo Não Circulante: propriedades para investimento 329.400 + veículos 438.750 − amortização acumulada 86.700 + direito de uso de software 155.325 + empréstimos aos sócios 121.500 + máquina arrendada 117.450 − depreciação acumulada 137.362,50 + prêmios de seguro a apropriar de longo prazo 142.500 + galpões 1.356.750 = R$ 2.437.612,50.\nAs provisões, o ICMS e os dividendos são passivos; as reservas, PL; disponível, clientes, estoque em produção e compras de matérias-primas são ativo circulante.",
+    "table": {
+      "headers": [
+        [
+          "Conta",
+          "Saldo",
+          "Conta",
+          "Saldo"
+        ]
+      ],
+      "rows": [
+        [
+          "Propriedades para Investimentos",
+          "R$ 329.400,00",
+          "Estoque em produção",
+          "R$ 249.750,00"
+        ],
+        [
+          "Provisão para benefícios a empregados",
+          "R$ 299.362,50",
+          "Empréstimos aos sócios",
+          "R$ 121.500,00"
+        ],
+        [
+          "ICMS a Recolher",
+          "R$ 228.285,00",
+          "Máquina arrendada",
+          "R$ 117.450,00"
+        ],
+        [
+          "Veículos",
+          "R$ 438.750,00",
+          "Depreciação Acumulada",
+          "R$ 137.362,50"
+        ],
+        [
+          "Reserva de Expansão",
+          "R$ 216.000,00",
+          "Dividendo a pagar",
+          "R$ 653.400,00"
+        ],
+        [
+          "Disponível",
+          "R$ 114.750,00",
+          "Prêmios de seguro a apropriar (longo prazo)",
+          "R$ 142.500,00"
+        ],
+        [
+          "Amortização acumulada",
+          "R$ 86.700,00",
+          "Reserva Estatutária",
+          "R$ 253.800,00"
+        ],
+        [
+          "Provisão com processos trabalhistas",
+          "R$ 216.000,00",
+          "Compras de matérias-primas",
+          "R$ 120.487,50"
+        ],
+        [
+          "Clientes",
+          "R$ 479.925,00",
+          "Galpões",
+          "R$ 1.356.750,00"
+        ],
+        [
+          "Direito de uso de Software",
+          "R$ 155.325,00",
+          "Reserva Especial de Dividendos",
+          "R$ 291.600,00"
+        ],
+        [
+          "Compras de matérias-primas",
+          "R$ 101.250,00",
+          "",
+          ""
+        ]
+      ]
+    },
+    "afterTableText": "Considerando, exclusivamente, as informações anteriormente disponibilizadas, informe o total do Ativo Não Circulante."
   },
   {
-    "question": "A Cia. Alfa e Ômega é uma empresa comercial que trabalha com revenda de material esportivo. [detalhes dos estoques e transações]... Com base nos dados fornecidos, é correto afirmar que, em 31/12/2022, o valor em Estoque do tênis Future com base no método de controle 'Primeiro a Entrar, Primeiro a Sair' (PEPS) e o valor do Custo das Mercadorias Vendidas (CMV) no mês de dezembro/2022 são, respectivamente:",
+    "question": "A Cia. Alfa e Ômega é uma empresa comercial que trabalha com revenda de material esportivo. No mês de dezembro/2022, a entidade mantinha estocados 300 pares do tênis Future, os quais têm valor de custo de R$ 135,00 cada unidade e valor realizável líquido de R$ 125,00 cada unidade. Considere que, no dia 15/12/2022, a empresa adquiriu mais 400 pares da referida mercadoria pelo valor total de R$ 54.000,00 (com ICMS incluso, à alíquota interna de 12%). No dia 28/12/2022, mediante a alta procura pelo modelo, a empresa procede à venda de 550 pares do tênis Future, pelo preço total de R$ 85.000,00, com ICMS incluso à alíquota interna de 14% (considere que a empresa comercializa este único produto).\nCom base nos dados fornecidos, é correto afirmar que, em 31/12/2022, o valor em Estoque do tênis Future com base no método “Primeiro a Entrar, Primeiro a Sair” (PEPS) e o valor do Custo das Mercadorias Vendidas (CMV) no mês de dezembro/2022 são, respectivamente:",
     "options": {
       "A": "R$ 17.820,00 e R$ 66.270,00.",
       "B": "R$ 17.820,00 e R$ 67.200,00.",
@@ -213,10 +635,10 @@
     },
     "discipline": "Contabilidade de Custos",
     "correctAnswer": "B",
-    "explanation": "No método PEPS (Primeiro a Entrar, Primeiro a Sair), a baixa das mercadorias vendidas é feita utilizando primeiro os custos das unidades mais antigas em estoque, permanecendo no estoque final as unidades adquiridas mais recentemente. Aplicando essa regra às compras e vendas do tênis Future ao longo de dezembro/2022, o estoque final resulta em R$ 17.820,00 (composto pelos lotes mais recentes) e o Custo das Mercadorias Vendidas em R$ 67.200,00, conforme a alternativa B."
+    "explanation": "O estoque inicial é ajustado ao valor realizável líquido (menor entre custo e VRL): 300 × 125 = 37.500. A compra entra sem o ICMS recuperável: 54.000 × 88% = 47.520 → R$ 118,80 por par.\nPEPS – venda de 550 pares: 300 × 125 (37.500) + 250 × 118,80 (29.700) = CMV de R$ 67.200,00. Estoque final: 150 × 118,80 = R$ 17.820,00."
   },
   {
-    "question": "Considerando os dados fornecidos na questão anterior relativos à Cia. Alfa e Ômega, e utilizando o método de controle de estoques 'Média Ponderada Móvel (MPM)' ao invés do PEPS, é correto afirmar que, em 31/12/2022, o valor em Estoque do tênis Future e o valor do Custo das Mercadorias Vendidas (CMV) no mês de dezembro são, respectivamente:",
+    "question": "A Cia. Alfa e Ômega é uma empresa comercial que trabalha com revenda de material esportivo. No mês de dezembro/2022, a entidade mantinha estocados 300 pares do tênis Future, os quais têm valor de custo de R$ 135,00 cada unidade e valor realizável líquido de R$ 125,00 cada unidade. Considere que, no dia 15/12/2022, a empresa adquiriu mais 400 pares da referida mercadoria pelo valor total de R$ 54.000,00 (com ICMS incluso, à alíquota interna de 12%). No dia 28/12/2022, mediante a alta procura pelo modelo, a empresa procede à venda de 550 pares do tênis Future, pelo preço total de R$ 85.000,00, com ICMS incluso à alíquota interna de 14% (considere que a empresa comercializa este único produto).\nConsiderando esses dados e utilizando o método de controle de estoques “Média Ponderada Móvel (MPM)” em vez do PEPS, é correto afirmar que, em 31/12/2022, o valor em Estoque do tênis Future e o valor do Custo das Mercadorias Vendidas (CMV) no mês de dezembro são, respectivamente:",
     "options": {
       "A": "R$ 18.218,57 e R$ 66.801,43.",
       "B": "R$ 18.861,43 e R$ 69.158,57.",
@@ -225,7 +647,7 @@
     },
     "discipline": "Contabilidade de Custos",
     "correctAnswer": "A",
-    "explanation": "No método da Média Ponderada Móvel, o custo unitário médio é recalculado a cada nova entrada de mercadoria, ponderando a quantidade e o valor já existentes em estoque com os da nova compra, e esse custo médio vigente é utilizado para valorizar todas as saídas até a próxima aquisição. Refazendo os cálculos das movimentações do tênis Future com esse critério, em vez do PEPS, o estoque final e o CMV de dezembro passam a R$ 18.218,57 e R$ 66.801,43, respectivamente, conforme a alternativa A."
+    "explanation": "Estoque inicial ajustado ao VRL: 300 × 125 = 37.500. Compra sem ICMS: 47.520. Média = (37.500 + 47.520) ÷ 700 = R$ 121,457 por par.\nCMV = 550 × 121,457 = R$ 66.801,43. Estoque final = 150 × 121,457 = R$ 18.218,57."
   },
   {
     "question": "Sobre a classificação e a nomenclatura aplicadas à Contabilidade de Custos, analise as afirmativas a seguir. I. O custo de determinado insumo é classificado como 'direto' quando for necessário alocá-lo de forma estimada aos produtos acabados. II. O conceito de 'custos de transformação' engloba todos os gastos incorridos pela entidade no processo de transformação da matéria-prima em um produto acabado, ou seja, os custos com mão de obra direta e os custos indiretos de produção. III. Quando o custo total de determinado insumo varia de forma diretamente proporcional à quantidade produzida no período, estaremos diante do conceito de custo variável. Está correto o que se afirma em",
@@ -264,7 +686,7 @@
     "explanation": "Pelo MCASP, 9ª edição, despesas com juros sobre operações de crédito contratadas não representam investimento em bens de capital, classificando-se, quanto à categoria econômica, como Despesa Corrente. Dentro dela, tais encargos financeiros sobre a dívida pública compõem o grupo de natureza de despesa 'Juros e Encargos da Dívida' e, especificamente quando decorrentes de contratos de operação de crédito, o elemento de despesa 'Juros sobre a Dívida por Contrato', conforme a alternativa A."
   },
   {
-    "question": "A Demonstração dos Fluxos de Caixa (DFC) apresenta as entradas e saídas de caixa e as classifica em fluxos operacional, de investimento e de financiamento. [detalhes sobre DFC]... Considere, hipoteticamente, que determinado Estado brasileiro incorreu nas atividades de ingressos e de desembolsos dos fluxos de caixa a seguir: [lista de fluxos]... Com base, unicamente, nas informações disponibilizadas e nas disposições do Manual de Contabilidade Aplicada ao Setor Público – MCASP, 9ª Edição/2021, assinale a alternativa que apresenta o resultado do Fluxo de Caixa das atividades de financiamento.",
+    "question": "A Demonstração dos Fluxos de Caixa (DFC) apresenta as entradas e saídas de caixa e as classifica em fluxos operacional, de investimento e de financiamento. A informação dos fluxos de caixa permite aos usuários avaliar como a entidade do setor público obteve recursos para financiar suas atividades e a maneira como os recursos de caixa foram utilizados. Considere, hipoteticamente, que determinado Estado brasileiro incorreu nos ingressos e desembolsos a seguir:\n• Receita tributária: R$ 70,00\n• Receitas derivadas e originárias: R$ 30,00\n• Pessoal: R$ 48,00\n• Integralização do capital social de empresas dependentes: R$ 35,00\n• Alienação de bens: R$ 60,00\n• Amortização de empréstimos concedidos: R$ 40,00\n• Aquisição de Ativos Não Circulante: R$ 30,00\n• Operações de crédito: R$ 65,00\n• Amortização e refinanciamento da dívida: R$ 25,00\n• Outros desembolsos operacionais: R$ 12,00\nCom base, unicamente, nessas informações e no MCASP, 9ª Edição/2021, assinale a alternativa que apresenta o resultado do Fluxo de Caixa das atividades de financiamento.",
     "options": {
       "A": "R$ 40,00.",
       "B": "R$ 70,00.",
@@ -272,11 +694,11 @@
       "D": "R$ 135,00."
     },
     "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "A",
-    "explanation": "O fluxo de caixa das atividades de financiamento, conforme o MCASP, compreende os ingressos e desembolsos relacionados à obtenção e amortização de empréstimos e financiamentos, integralização de capital e pagamento de dividendos/juros sobre capital próprio, entre outros itens de mesma natureza. Somando algebricamente os ingressos e desembolsos classificados nessa categoria dentre os fluxos hipotéticos apresentados para o Estado, chega-se ao resultado líquido de R$ 40,00, conforme a alternativa A."
+    "correctAnswer": "C",
+    "explanation": "No modelo de DFC do MCASP, as atividades de financiamento têm como ingressos as operações de crédito (65) e a integralização do capital social de empresas dependentes (35), e como desembolso a amortização e o refinanciamento da dívida (25). Resultado: 65 + 35 − 25 = R$ 75,00. Alienação de bens e amortização de empréstimos concedidos são fluxos de investimento."
   },
   {
-    "question": "Depois de reconhecidas as receitas públicas orçamentárias, podem ocorrer fatos supervenientes a ensejar a necessidade de restituições das receitas. [detalhes sobre restituição]... Considere uma situação hipotética, em que determinado município tenha recebido e efetuado o devido registro de receitas de transferências de recursos públicos da União, em duas parcelas: R$ 80.000,00 em 2022 e R$ 20.000,00 em janeiro de 2023. Em 16/02/2023, por ocasião de um ofício de notificação da União, o município deverá devolver R$ 26.000,00 ao Governo Federal. Qual a contabilização correta dessa restituição, por parte do município, no exercício de 2023, em conformidade com os procedimentos contábeis referentes à restituição da receita orçamentária?",
+    "question": "Depois de reconhecidas as receitas públicas orçamentárias, podem ocorrer fatos supervenientes a ensejar a necessidade de restituições das receitas. Considere uma situação hipotética em que determinado município tenha recebido e registrado receitas de transferências de recursos da União em duas parcelas: R$ 80.000,00 em 2022 e R$ 20.000,00 em janeiro de 2023. Em 16/02/2023, por ocasião de um ofício de notificação da União, o município deverá devolver R$ 26.000,00 ao Governo Federal.\nQual a contabilização correta dessa restituição, por parte do município, no exercício de 2023, em conformidade com os procedimentos contábeis referentes à restituição da receita orçamentária?",
     "options": {
       "A": "Contabilização do valor de R$ 26.000,00 como dedução da receita.",
       "B": "Contabilização do valor de R$ 26.000,00 como despesa orçamentária.",
@@ -285,22 +707,22 @@
     },
     "discipline": "Contabilidade Aplicada ao Setor Público",
     "correctAnswer": "C",
-    "explanation": "Conforme os procedimentos contábeis aplicados ao setor público, quando a restituição de receita se refere a valores originalmente arrecadados no mesmo exercício financeiro, ela deve ser contabilizada como dedução da própria receita orçamentária; já quando se refere a valores arrecadados em exercícios anteriores já encerrados, a devolução deve ser registrada como despesa orçamentária no exercício em que efetivamente ocorre a restituição, pois não é mais possível deduzi-la de uma receita já consolidada contabilmente. Como dos R$ 26.000,00 a devolver, R$ 20.000,00 referem-se à parcela recebida em janeiro/2023 (mesmo exercício) e R$ 6.000,00 à parcela recebida em 2022 (exercício anterior), a contabilização correta em 2023 é R$ 20.000,00 como dedução de receita e R$ 6.000,00 como despesa orçamentária, conforme a alternativa C."
+    "explanation": "Pelo MCASP, a restituição de receita arrecadada no próprio exercício é registrada como dedução da receita, até o limite arrecadado no ano (R$ 20.000,00). A parcela que se refere a receita de exercício anterior (R$ 6.000,00) não pode deduzir a receita do ano corrente e é registrada como despesa orçamentária."
   },
   {
-    "question": "A Cia. Matraca deseja participar de um Pregão estadual; um dos requisitos de habilitação exigido dos concorrentes é que apresentem índice de liquidez corrente mínimo de 1,20 no encerramento do último exercício social. [detalhes do balanço]... Considerando as informações disponibilizadas, é possível concluir que o Índice de Liquidez Corrente da Cia. Matraca na data do Balanço era",
+    "question": "A Cia. Matraca deseja participar de um Pregão estadual; um dos requisitos de habilitação exigido dos concorrentes é que apresentem índice de liquidez corrente mínimo de 1,20 no encerramento do último exercício social. O contador verifica o último Balanço Patrimonial e constata que a Cia. Matraca era financiada por Capitais de Terceiros no valor de R$ 475.000,00, sendo 40% desse montante vencível até o encerramento do exercício social subsequente. Na mesma data, o Ativo Total importava em R$ 825.000,00, e três quartos deste valor era Ativo Não Circulante.\nConsiderando as informações disponibilizadas, é possível concluir que o Índice de Liquidez Corrente da Cia. Matraca na data do Balanço era",
     "options": {
       "A": "1,50 e a empresa cumpria os requisitos do Pregão.",
       "B": "0,92 e a empresa não cumpria o requisito do Pregão.",
       "C": "aproximadamente 1,08 e a empresa não cumpria os requisitos do Pregão.",
       "D": "superior a 1,20, o que faz com que a empresa cumpra o requisito para habilitação."
     },
-    "discipline": "Análise das Demonstrações Contábeis",
+    "discipline": "Contabilidade Gerencial",
     "correctAnswer": "C",
-    "explanation": "O Índice de Liquidez Corrente é calculado pela razão entre o Ativo Circulante e o Passivo Circulante extraídos do Balanço Patrimonial. Aplicando essa fórmula aos saldos informados para a Cia. Matraca, o índice resulta em aproximadamente 1,08, valor inferior ao mínimo de 1,20 exigido no edital do Pregão, de modo que a empresa não atendia ao requisito de habilitação, conforme a alternativa C."
+    "explanation": "Passivo Circulante = 40% × 475.000 = 190.000. Ativo Circulante = 1/4 × 825.000 = 206.250. Liquidez corrente = 206.250 ÷ 190.000 ≈ 1,08, abaixo do mínimo de 1,20 exigido."
   },
   {
-    "question": "Determinada empresa vende cinco diferentes cores de bicicleta. Cada cor tem preços de venda e estrutura de custos distintas, conforme demonstrado no quadro a seguir: [dados das bicicletas]... Considerando, exclusivamente, as informações anteriores, que há demanda por todos os modelos e, ainda, restrição de horas na máquina de pintura, informe, respectivamente, qual modelo mais contribui e qual modelo menos contribui para o lucro líquido da empresa.",
+    "question": "Determinada empresa vende cinco diferentes cores de bicicleta. Cada cor tem preços de venda e estrutura de custos distintas, conforme demonstrado no quadro a seguir:",
     "options": {
       "A": "Amarelo e azul.",
       "B": "Amarelo e verde.",
@@ -309,10 +731,65 @@
     },
     "discipline": "Contabilidade de Custos",
     "correctAnswer": "D",
-    "explanation": "Havendo um fator de restrição (horas disponíveis na máquina de pintura), a decisão sobre qual produto priorizar não deve se basear na margem de contribuição unitária, mas sim na margem de contribuição por unidade do recurso escasso (margem de contribuição dividida pelo tempo de máquina consumido por unidade). Recalculando a margem de contribuição por hora de pintura para as cinco cores de bicicleta, o modelo Branco apresenta o maior índice (maior contribuição ao lucro por hora utilizada) e o modelo Vermelho o menor, tornando a alternativa D a correta."
+    "explanation": "Com recurso escasso, ordena-se pela margem de contribuição por hora-máquina:\nAmarelo: 120 − 50 − 34 − 17 = 19 ÷ 6 = 3,17\nVerde: 95 − 44 − 25 − 12 = 14 ÷ 6,5 = 2,15\nVermelho: 100 − 52 − 25 − 12 = 11 ÷ 6 = 1,83\nAzul: 110 − 55 − 30 − 15 = 10 ÷ 3,5 = 2,86\nBranco: 115 − 48 − 38 − 14 = 15 ÷ 4 = 3,75\nO Branco é o que mais contribui e o Vermelho, o que menos contribui.",
+    "table": {
+      "headers": [
+        [
+          "",
+          "Amarelo",
+          "Verde",
+          "Vermelho",
+          "Azul",
+          "Branco"
+        ]
+      ],
+      "rows": [
+        [
+          "Preço de venda (R$/un.)",
+          "120",
+          "95",
+          "100",
+          "110",
+          "115"
+        ],
+        [
+          "Matéria-prima (R$/un.)",
+          "50",
+          "44",
+          "52",
+          "55",
+          "48"
+        ],
+        [
+          "Mão de obra direta (R$/un.)",
+          "34",
+          "25",
+          "25",
+          "30",
+          "38"
+        ],
+        [
+          "Custo indireto variável (R$/un.)",
+          "17",
+          "12",
+          "12",
+          "15",
+          "14"
+        ],
+        [
+          "Horas-máquina (horas/un.)",
+          "6",
+          "6,5",
+          "6",
+          "3,5",
+          "4"
+        ]
+      ]
+    },
+    "afterTableText": "Considerando, exclusivamente, as informações anteriores, que há demanda por todos os modelos e, ainda, restrição de horas na máquina de pintura, informe, respectivamente, qual modelo mais contribui e qual modelo menos contribui para o lucro líquido da empresa."
   },
   {
-    "question": "Buscando acompanhar a sua trajetória econômica, determinada empresa utilizou o Economic Value Added (EVA®) para saber se havia ou não adicionado valor aos seus acionistas nos anos 2021 e 2022. [dados para cálculo do EVA]... Considerando, única e exclusivamente, as informações apresentadas, assinale a alternativa que evidencia o correto valor do EVA® em 2021 e 2022, respectivamente.",
+    "question": "Buscando acompanhar a sua trajetória econômica, determinada empresa utilizou o Economic Value Added (EVA®) para saber se havia ou não adicionado valor aos seus acionistas nos anos 2021 e 2022. Para tanto, foram levantadas as seguintes informações:\n• Receita Operacional Líquida: R$ 17.400.000,00 em 2021 e R$ 22.500.000,00 em 2022;\n• Custo das Mercadorias Vendidas: R$ 12.000.000,00 em 2021 e R$ 16.600.000,00 em 2022;\n• Despesas Operacionais: R$ 2.600.000,00 em 2021 e R$ 2.800.000,00 em 2022;\n• Capital total investido: R$ 13.600.000,00 em 2021 e R$ 16.000.000,00 em 2022;\n• O Custo Médio Ponderado de Capital (CMPC) foi a medida do custo de oportunidade: 10,45% em 2021 e 13,95% em 2022; e\n• A alíquota dos tributos sobre o lucro é de 34%.\nConsiderando, única e exclusivamente, as informações apresentadas, assinale a alternativa que evidencia o correto valor do EVA® em 2021 e 2022, respectivamente.",
     "options": {
       "A": "R$ 369.000,00 e R$ 16.000,00.",
       "B": "R$ 380.600,00 e –R$ 73.800,00.",
@@ -320,8 +797,8 @@
       "D": "R$ 450.600,00 e –R$ 243.800,00."
     },
     "discipline": "Contabilidade Gerencial",
-    "correctAnswer": "B",
-    "explanation": "O EVA® (Economic Value Added) é calculado subtraindo do NOPAT (lucro operacional líquido após os tributos sobre o lucro) o custo total de capital, obtido pela multiplicação do capital investido pelo custo médio ponderado de capital (WACC). Aplicando essa fórmula aos dados de 2021 e 2022 fornecidos, o EVA® resulta em R$ 380.600,00 em 2021 e em -R$ 73.800,00 em 2022, indicando que, em 2022, a empresa passou a destruir valor para os acionistas (retorno abaixo do custo de capital), conforme a alternativa B."
+    "correctAnswer": "C",
+    "explanation": "2021: EBIT = 17.400.000 − 12.000.000 − 2.600.000 = 2.800.000; EBIT líquido = 2.800.000 × 66% = 1.848.000; custo do capital = 13.600.000 × 10,45% = 1.421.200; EVA = R$ 426.800,00.\n2022: EBIT = 22.500.000 − 16.600.000 − 2.800.000 = 3.100.000; EBIT líquido = 2.046.000; custo do capital = 16.000.000 × 13,95% = 2.232.000; EVA = −R$ 186.000,00."
   },
   {
     "question": "Considerando o disposto em legislação vigente sobre crédito tributário, assinale a afirmativa correta.",
@@ -331,7 +808,7 @@
       "C": "É vedado, legalmente, que sujeitos ativos e passivos de obrigações tributárias celebrem transação que, mediante concessões mútuas, importe em determinação de litígio e possa extinguir crédito tributário.",
       "D": "Se determinado sujeito passivo tiver, simultaneamente, dois ou mais débitos vencidos com uma mesma pessoa jurídica de direito público, a autoridade administrativa competente para receber os valores devidos poderá determinar que sejam imputados, primeiramente, os débitos por obrigação própria e, somente depois, os débitos decorrentes de responsabilidade tributária."
     },
-    "discipline": "Direito Tributário",
+    "discipline": "Noções de Direito e Legislação Aplicada",
     "correctAnswer": "D",
     "explanation": "Conforme o art. 163 do Código Tributário Nacional, quando o sujeito passivo possui, simultaneamente, dois ou mais débitos vencidos perante a mesma pessoa jurídica de direito público, a autoridade administrativa competente para receber o pagamento deve determinar a ordem de imputação, dando preferência aos débitos por obrigação própria em relação aos decorrentes de responsabilidade tributária, conforme reproduzido na alternativa D. As demais alternativas contrariam expressamente disposições do CTN sobre penalidade (que não substitui o pagamento do tributo), presunção de pagamento (restrita ao próprio crédito quitado) e transação tributária (expressamente admitida em lei, e não vedada)."
   },
@@ -343,7 +820,7 @@
       "C": "Compete, privativamente, ao profissional de contabilidade constituir o crédito tributário por meio de procedimento administrativo tendente a verificar a ocorrência do fato gerador da obrigação.",
       "D": "As circunstâncias que modificam o crédito tributário, sua extensão ou seus efeitos, ou as garantias ou os privilégios a ele atribuídos, ou que excluem sua exigibilidade não afetam a obrigação tributária que lhe deu origem."
     },
-    "discipline": "Direito Tributário",
+    "discipline": "Noções de Direito e Legislação Aplicada",
     "correctAnswer": "D",
     "explanation": "O art. 140 do Código Tributário Nacional estabelece que as circunstâncias que modificam o crédito tributário, sua extensão ou seus efeitos, ou as garantias ou os privilégios a ele atribuídos, ou que excluem sua exigibilidade, não afetam a obrigação tributária que lhe deu origem, evidenciando a autonomia entre a obrigação tributária e o crédito tributário dela constituído, conforme a alternativa D. As demais alternativas atribuem, indevidamente, poderes de constituição, modificação ou extinção do crédito tributário ao profissional de contabilidade, competência que é privativa da autoridade administrativa (lançamento)."
   },
@@ -379,7 +856,7 @@
       "C": "A afirmativa I é falsa e a afirmativa II é verdadeira.",
       "D": "A afirmativa I é verdadeira e a afirmativa II é falsa."
     },
-    "discipline": "Análise de Investimentos",
+    "discipline": "Contabilidade Gerencial",
     "correctAnswer": "D",
     "explanation": "A afirmativa I está correta, pois quanto menor o prazo de retorno do investimento (payback), menor tende a ser a exposição ao risco e maior a atratividade do projeto, já que o capital investido é recuperado mais rapidamente. Já a afirmativa II está incorreta, pois o payback, por ser um indicador simples que não considera o valor do dinheiro no tempo (em sua versão simples) nem os fluxos após o prazo de recuperação, é mais utilizado como filtro inicial em projetos de menor complexidade e prazo mais curto, e não como método principal para grandes projetos de longo prazo, confirmando a alternativa D."
   },
@@ -396,7 +873,7 @@
     "explanation": "Pela Estrutura Conceitual (NBC TG Estrutura Conceitual), receitas são aumentos de ativos ou reduções de passivos que resultam em aumento do patrimônio líquido, exceto os relacionados a aportes dos próprios detentores de direitos sobre o patrimônio (integralização de capital, por exemplo), pois esses aumentos de PL decorrem de transações com os sócios na qualidade de proprietários, e não do desempenho da entidade. As demais alternativas (venda de imobilizado, equivalência patrimonial positiva e prestação de serviços acessórios) representam, de fato, receitas, o que confirma a alternativa B como a exceção correta."
   },
   {
-    "question": "Em 05/01/2023, determinada academia de ginástica adquiriu um aparelho de musculação por R$ 50.000,00 com a intenção de utilizá-lo durante cinco anos. [detalhes dos custos adicionais]... Tendo por base as disposições da NBC TG 27 (R4) – Ativo Imobilizado, assinale a alternativa que indica o custo do aparelho de musculação contabilizado no balanço patrimonial da academia de ginástica na data de aquisição.",
+    "question": "Em 05/01/2023, determinada academia de ginástica adquiriu um aparelho de musculação por R$ 50.000,00 com a intenção de utilizá-lo durante cinco anos. O frete para o transporte do aparelho foi de R$ 2.000,00, enquanto os custos com a montagem foram de R$ 4.000,00. Além disso, os custos de desmontagem e remoção do aparelho após cinco anos eram estimados em R$ 5.000,00. Já os custos estimados de restauração do local onde estava o aparelho eram de R$ 8.000,00.\nTendo por base as disposições da NBC TG 27 (R4) – Ativo Imobilizado, assinale a alternativa que indica o custo do aparelho de musculação contabilizado no balanço patrimonial da academia de ginástica na data de aquisição.",
     "options": {
       "A": "R$ 52.000,00.",
       "B": "R$ 56.000,00.",
@@ -404,11 +881,11 @@
       "D": "R$ 69.000,00."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "C",
-    "explanation": "Pela NBC TG 27 (R4), o custo de um item do ativo imobilizado compreende o preço de compra e todos os gastos diretamente atribuíveis para colocar o ativo em condições de uso pretendido pela administração (como frete, seguros de transporte, instalação e testes de funcionamento), mas exclui gastos que não sejam necessários a essa finalidade. Somando o valor de aquisição de R$ 50.000,00 aos custos adicionais diretamente atribuíveis descritos no enunciado, o custo total do aparelho a ser reconhecido no balanço patrimonial é de R$ 61.000,00, conforme a alternativa C."
+    "correctAnswer": "D",
+    "explanation": "Pela NBC TG 27, o custo inclui o preço de compra, os gastos para colocar o ativo em condições de uso e a estimativa inicial dos custos de desmontagem, remoção e restauração do local: 50.000 + 2.000 + 4.000 + 5.000 + 8.000 = R$ 69.000,00."
   },
   {
-    "question": "Uma sociedade empresária apresentou as seguintes operações referentes ao mês de maio/2023: [lista de operações]... Considerando as informações apresentadas e o disposto na NBC TG – Estrutura Conceitual Básica, na NBC TG 26 – Apresentação das Demonstrações Contábeis e na Lei nº 6.404/1976, o resultado operacional (lucro ou prejuízo), somente do mês de maio/2023, corresponde a:",
+    "question": "Uma sociedade empresária apresentou as seguintes operações referentes ao mês de maio/2023:\n• Consumo de energia elétrica: R$ 500,00\n• Custo dos serviços prestados: R$ 2.600,00\n• Distribuição de lucros aos sócios: R$ 8.000,00\n• Aumento do Capital Social pelos sócios: R$ 10.000,00\n• Material de expediente consumido: R$ 300,00\n• Receita de aplicações financeiras: R$ 600,00\n• Salários e ordenados: R$ 1.000,00\n• Receita de serviços (à vista): R$ 5.000,00\nConsiderando as informações apresentadas e o disposto na NBC TG – Estrutura Conceitual, na NBC TG 26 – Apresentação das Demonstrações Contábeis e na Lei nº 6.404/1976, o resultado operacional (lucro ou prejuízo), somente do mês de maio/2023, corresponde a:",
     "options": {
       "A": "R$ 1.200,00.",
       "B": "R$ 3.200,00.",
@@ -417,10 +894,10 @@
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "A",
-    "explanation": "O resultado operacional do período deve ser apurado confrontando as receitas reconhecidas com as despesas incorridas em maio/2023, segundo o regime de competência e a estrutura da Demonstração do Resultado prevista no art. 187 da Lei nº 6.404/1976 e na NBC TG 26. Processando as operações informadas conforme esses critérios, chega-se a um lucro operacional de R$ 1.200,00 no mês, conforme a alternativa A."
+    "explanation": "Resultado = receita de serviços 5.000 + receita de aplicações 600 − custo dos serviços 2.600 − energia 500 − material 300 − salários 1.000 = R$ 1.200,00. A distribuição de lucros e o aumento de capital são transações com sócios, registradas no PL, sem efeito no resultado."
   },
   {
-    "question": "Uma sociedade empresária apresentava, em 31/12/2021, um Patrimônio Líquido composto pelo Capital Social de R$ 50.000,00 e pela Reserva Legal de R$ 4.250,00. Em 31/12/2022, apresentou as seguintes informações: [dados do exercício]... Considerando somente as informações apresentadas e o disposto na NBC TG – Estrutura Conceitual Básica e na Lei nº 6.404/1976 – Lei das Sociedades por Ações, o valor a ser distribuído como dividendo mínimo obrigatório referente ao exercício de 2022 foi:",
+    "question": "Uma sociedade empresária apresentava, em 31/12/2021, um Patrimônio Líquido composto pelo Capital Social de R$ 50.000,00 e pela Reserva Legal de R$ 4.250,00. Em 31/12/2022, apresentou as seguintes informações:\n• Lucro Líquido do Exercício: R$ 15.000,00;\n• Reserva Legal: 5% do lucro líquido, conforme dispõe a Lei nº 6.404/1976;\n• Dividendo Mínimo Obrigatório: 40% do lucro líquido ajustado, conforme determinado pelo Estatuto.\nConsiderando somente as informações apresentadas e o disposto na NBC TG – Estrutura Conceitual e na Lei nº 6.404/1976, o valor a ser distribuído como dividendo mínimo obrigatório referente ao exercício de 2022 foi:",
     "options": {
       "A": "R$ 5.000,00.",
       "B": "R$ 5.700,00.",
@@ -429,7 +906,7 @@
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "B",
-    "explanation": "O dividendo mínimo obrigatório, na ausência de disposição estatutária específica, corresponde, pelo art. 202 da Lei nº 6.404/1976, a metade do lucro líquido do exercício ajustado pelas destinações para reserva legal e para reserva de contingências (e suas reversões), quando aplicável. Aplicando essa fórmula ao lucro líquido apurado em 2022 e aos ajustes decorrentes do Patrimônio Líquido informado (Capital Social de R$ 50.000,00 e Reserva Legal de R$ 4.250,00 em 2021), o dividendo mínimo obrigatório resulta em R$ 5.700,00, conforme a alternativa B."
+    "explanation": "Reserva legal = 5% × 15.000 = 750 (4.250 + 750 = 5.000, abaixo do limite de 20% do capital, que é 10.000). Lucro ajustado = 15.000 − 750 = 14.250. Dividendo mínimo = 40% × 14.250 = R$ 5.700,00."
   },
   {
     "question": "Com base no que dispõe a NBC PG 100 (R1) – Cumprimento do Código, dos Princípios Fundamentais e da Estrutura Conceitual, quando o profissional de contabilidade se torna solidário aos interesses do cliente ou aceita seu trabalho sem muito questionamento devido ao relacionamento próximo ou longo junto a ele, resta configurada ameaça de:",
@@ -444,7 +921,7 @@
     "explanation": "A ameaça de familiaridade, segundo a NBC PG 100 (R1), ocorre justamente quando, em razão de um relacionamento próximo ou de longa data com o cliente ou empregador, o profissional da contabilidade se torna solidário demais aos interesses dele ou passa a aceitar seu trabalho com pouco ou nenhum ceticismo profissional, exatamente a situação descrita no enunciado, o que confirma a alternativa C."
   },
   {
-    "question": "Conforme disposições da NBC PG 200 (R1) – Contadores Empregados (Contadores Internos), o profissional de contabilidade sênior deve exercer julgamento profissional para determinar a necessidade; a natureza; e, a extensão de ações adicionais. [detalhes sobre ações adicionais]... Concemente às ações adicionais que esse profissional sênior pode tomar, marque V para as verdadeiras e F para as falsas. ( ) Desligar-se da organização empregadora. ( ) Informar à administração da controladora sobre o assunto, se a organização empregadora for membro de grupo. ( ) Divulgar o assunto para autoridade competente mesmo quando não houver exigência legal ou regulatória nesse sentido. A sequência está correta em",
+    "question": "Conforme disposições da NBC PG 200 (R1) – Contadores Empregados (Contadores Internos), o profissional de contabilidade sênior deve exercer julgamento profissional para determinar a necessidade, a natureza e a extensão de ações adicionais. Ao efetuar citado julgamento, ele deve levar em consideração a probabilidade de terceiro informado sendo prudente concluir que ele agiu de forma adequada ao interesse público. Concernente às ações adicionais que esse profissional sênior pode tomar, marque V para as verdadeiras e F para as falsas.\n( ) Desligar-se da organização empregadora.\n( ) Informar à administração da controladora sobre o assunto, se a organização empregadora for membro de grupo.\n( ) Divulgar o assunto para autoridade competente mesmo quando não houver exigência legal ou regulatória nesse sentido.\nA sequência está correta em",
     "options": {
       "A": "F, V, V.",
       "B": "V, F, F.",
@@ -452,8 +929,8 @@
       "D": "F, F, F."
     },
     "discipline": "Legislação e Ética Profissional",
-    "correctAnswer": "A",
-    "explanation": "Segundo a NBC PG 200 (R1), o desligamento da organização empregadora não é apresentado como ação obrigatória ou automática diante de uma questão não resolvida, mas apenas como uma possível medida extrema a critério do profissional, tornando a primeira afirmativa falsa. Já informar a administração da controladora, quando a organização empregadora integra um grupo, e divulgar o assunto a uma autoridade competente mesmo sem exigência legal expressa, quando o profissional julgar apropriado diante da gravidade do assunto, são ações adicionais expressamente contempladas na norma, tornando a segunda e a terceira afirmativas verdadeiras, o que resulta na sequência F, V, V da alternativa A."
+    "correctAnswer": "C",
+    "explanation": "A NBC PG 200 (R1) lista, entre as ações adicionais que o profissional sênior pode tomar diante de descumprimento de leis e regulamentos: informar a administração da controladora, quando a organização integrar um grupo; divulgar o assunto a autoridade competente, mesmo sem exigência legal ou regulatória; e desligar-se da organização empregadora. As três afirmativas são verdadeiras: V, V, V."
   },
   {
     "question": "À luz do que dispõe a NBC PA 400 – Independência para o Trabalho de Auditoria e Revisão, assinale a afirmativa INCORRETA.",
@@ -488,8 +965,8 @@
       "D": "Ao desenvolver atividades que não requerem a observância de estrutura de relatório relevante, o profissional da contabilidade estará impedido de exercer julgamento profissional que vise identificar a finalidade para a qual as informações serão usadas."
     },
     "discipline": "Legislação e Ética Profissional",
-    "correctAnswer": "A",
-    "explanation": "De acordo com a NBC PG 200 (R1), o profissional da contabilidade em empresas pode se relacionar com a organização empregadora sob diversas formas - como empregado, contratado, parceiro, diretor ou gerente-proprietário -, mas a condição de voluntário é incompatível com a própria definição de contador interno (empregado/contratado) prevista na norma, confirmando a alternativa A. As demais alternativas contrariam a norma ao relativizar a importância da forma legal do vínculo para as responsabilidades éticas (B), ao inverter a relação entre nível hierárquico e capacidade de influência (C) e ao restringir indevidamente o exercício do julgamento profissional (D)."
+    "correctAnswer": "B",
+    "explanation": "A NBC PG 200 (R1) afirma que a forma legal do relacionamento com a organização empregadora não tem relação com as responsabilidades éticas do profissional, o que confirma B. A está errada: a norma inclui expressamente o voluntário entre as formas de vínculo. C está errada: quanto mais alto o cargo, MAIOR a capacidade de influenciar políticas e decisões. D está errada: o profissional deve exercer julgamento profissional também nessas atividades."
   },
   {
     "question": "A NBC PG 100 (R1) dispõe sobre o cumprimento do Código, dos Princípios Fundamentais e da Estrutura Conceitual. De acordo com as disposições do Código de Ética Profissional dos Profissionais da Contabilidade, assinale a afirmativa INCORRETA.",
@@ -552,7 +1029,7 @@
     "explanation": "A primeira afirmativa é falsa, pois a abstenção (ou negativa) de opinião decorre de uma limitação de escopo que impede o auditor de obter evidência de auditoria suficiente e apropriada, e não de uma distorção relevante já identificada nas demonstrações contábeis (situação que leva, isto sim, a uma opinião com ressalva ou adversa). A segunda afirmativa também é falsa, pois, ao obter evidência suficiente de que eventuais distorções não são relevantes, o auditor deve emitir uma opinião não modificada, e não se abster de opinar. Já a terceira afirmativa é verdadeira, pois, ao expressar uma opinião adversa sobre as demonstrações contábeis como um todo, seria contraditório incluir, no mesmo relatório, uma opinião não modificada sobre um elemento isolado dessas mesmas demonstrações, resultando na sequência F, F, V da alternativa A."
   },
   {
-    "question": "Recentemente contratado pela empresa Alpha, em análise à documentação que lhe foi entregue, determinado contador, com vasta experiência em perícia contábil, se deparou com algumas situações peculiares; analise-as. I. A empresa Alpha efetuou a retenção das contribuições previdenciárias de seus colaboradores (empregados) durante todo o exercício de 2021 e nos seis primeiros meses de 2022. Contudo, não efetuou o devido recolhimento desses valores à Previdência Social. [detalhes da situação I]... II. Lourenço, dono da empresa Alpha, vendeu determinado imóvel de sua propriedade para Giovanna, não efetuando prova de quitação dos tributos incidentes sobre o bem negociado e, Giovanna, por sua vez, não fez o devido registro da negociação do imóvel junto ao cartório e nem comunicou a aquisição junto à prefeitura. [detalhes da situação II]... III. A construção de uma clínica de recuperação de dependentes químicos na zona rural de determinado município provocou a desvalorização do sítio de propriedade de Lourenço, dono da empresa Alpha, que o vendeu com enorme prejuízo. [detalhes da situação III]... Está correto o que se afirma em",
+    "question": "Recentemente contratado pela empresa Alpha, em análise à documentação que lhe foi entregue, determinado contador, com vasta experiência em perícia contábil, se deparou com algumas situações peculiares; analise-as.\nI. A empresa Alpha efetuou a retenção das contribuições previdenciárias de seus empregados durante todo o exercício de 2021 e nos seis primeiros meses de 2022, mas não efetuou o devido recolhimento desses valores à Previdência Social. O contador aconselhou que os responsáveis, espontaneamente, confessassem e recolhessem o montante devido. Contudo, uma vez que já havia o recebimento de denúncia criminal, conforme disposição legal, a pretensão punitiva do Estado não seria suspensa ou extinta.\nII. Lourenço, dono da empresa Alpha, vendeu determinado imóvel de sua propriedade para Giovanna, sem prova de quitação dos tributos incidentes sobre o bem, e Giovanna não registrou a negociação no cartório nem comunicou a aquisição à prefeitura. Posteriormente, verificou-se que havia débitos de IPTU de anos anteriores à venda. O contador alertou Lourenço sobre a autoridade pública competente exigir legalmente o cumprimento dessas obrigações inadimplidas de IPTU.\nIII. A construção de uma clínica de recuperação de dependentes químicos na zona rural de determinado município provocou a desvalorização do sítio de Lourenço, que o vendeu com enorme prejuízo. No mesmo ano, ele adquiriu outro imóvel na mesma cidade e o vendeu pelo triplo do valor de aquisição. Por se tratar do mesmo exercício, Lourenço poderá compensar o ganho de capital da segunda venda com o prejuízo da venda do sítio na declaração anual do imposto de renda.\nEstá correto o que se afirma em",
     "options": {
       "A": "I, II e III.",
       "B": "II, apenas.",
@@ -561,7 +1038,7 @@
     },
     "discipline": "Noções de Direito e Legislação Aplicada",
     "correctAnswer": "D",
-    "explanation": "As situações I e II descritas envolvem indícios de ilícitos com relevância jurídico-contábil (apropriação indébita previdenciária pela retenção e não recolhimento das contribuições dos empregados, e possível sonegação/fraude na transmissão do imóvel sem quitação de tributos e sem registro), sendo, portanto, corretas quanto à pertinência de uma análise pericial. Já a situação III trata de uma desvalorização legítima do imóvel decorrente de fator externo lícito (construção de uma clínica na região), sem qualquer indício de ilicitude ou controvérsia que demande perícia contábil, tornando essa afirmativa incorreta e confirmando a alternativa D (I e II, apenas)."
+    "explanation": "I está correta: a confissão e o pagamento só extinguem a punibilidade da apropriação indébita previdenciária se feitos antes do início da ação fiscal; com a denúncia já recebida, a pretensão punitiva não é extinta. II está correta: sem registro da venda, Lourenço continua proprietário perante o fisco e pode ser cobrado pelo IPTU dos anos anteriores. III está errada: para pessoa física, o ganho de capital é apurado em cada alienação, sem compensação com perdas de outras operações."
   },
   {
     "question": "Considerando as disposições do Código de Processo Civil aplicáveis à Perícia Contábil, assinale a afirmativa correta.",
@@ -576,7 +1053,7 @@
     "explanation": "O art. 464, § 1º, do Código de Processo Civil determina que o juiz indeferirá a produção de prova pericial quando a prova do fato não depender de conhecimento técnico ou científico especializado, quando desnecessária em vista de outras provas já produzidas nos autos, ou quando a verificação do fato for impraticável, exatamente o teor da alternativa C. As demais alternativas contrariam o CPC ao equiparar indevidamente perícia a vistoria/avaliação de forma absoluta (A), ao restringir a atuação do juiz apenas à inquirição de especialistas em casos complexos (B) ou ao tornar a perícia obrigatória mesmo quando dispensável (D)."
   },
   {
-    "question": "Aprender, aprender, aprender [texto da entrevista]... A partir das escolhas linguísticas empregadas no texto e de suas demais características estruturais, pode-se afirmar que:",
+    "question": "Leia o texto a seguir.\n“Aprender, aprender, aprender” (Por Maria do Carmo Nóbrega, Revista Brasileira de Contabilidade nº 260, mar./abr. 2023 – fragmento)\nCapacitar e valorizar cada vez mais o profissional da contabilidade brasileiro. Esta sempre foi uma das maiores bandeiras desse líder nato, natural do Crato-CE e filho da dona Maria e do seu Antônio, José Martonio Alves Coelho. Nesta entrevista especial para a RBC, em decorrência do Dia do Profissional da Contabilidade, o contador e ex-presidente do Conselho Federal de Contabilidade (CFC) fala um pouco da leitura desse novo profissional, tecnológico e multidisciplinar, e do futuro da profissão.\nRevista Brasileira de Contabilidade (RBC) – A emblemática frase “Trabalhemos, pois, bem unidos, tão convencidos de nosso triunfo, que desde já consideramos 25 de abril o Dia do Contabilista Brasileiro” foi proferida em 25 de abril de 1926 pelo Patrono dos Profissionais da Contabilidade, João Lyra. A partir da sua ampla visão na esfera contábil, aponte um motivo para a comemoração da data, neste ano de 2023, em grande estilo.\nMartonio – Considero que, por trás da data simbólica, não existe um motivo único para a comemoração, mas um conjunto de motivos. São incontáveis lutas, desafios e conquistas ao longo desses quase 100 anos. Durante esse tempo, nossos vários antecessores, com suas dignas competências e compromissos, buscaram a valorização e o pleno desenvolvimento da profissão – profissionais valorosos que não arredaram de sua missão de realizarem um trabalho de excelência, a partir da união de seus pares, com absoluta responsabilidade e ética.\nDesde a formação dos nossos primeiros guarda-livros, que tinham atribuições mais restritas e simplórias do que as que desempenhamos atualmente, foram muitas vitórias à custa de tantas dificuldades. De 1926 para cá, a Ciência Contábil tornou-se exigente quanto ao conhecimento teórico, aperfeiçoou suas práticas, modernizou seus procedimentos e normativos e adotou a tecnologia da informação como a sua grande aliada.\nCom isso, hoje, temos muito a comemorar. Comemorar o fato de que a profissão contábil alcançou o seu justo e legítimo espaço na sociedade brasileira; de que somos uma profissão indispensável, respeitada e forte, beirando a marca de 530 mil profissionais e de 85 mil organizações contábeis, totalmente afinada e em sintonia com o que estabelece a nossa lei de regência, o Decreto-Lei nº 9.295, de 1946, que regulamenta a profissão e institui os Conselhos de Contabilidade; de que transcendemos as paredes dos escritórios a partir do momento que passamos a nos capacitar e a nos aprimorar ainda mais, desenvolvendo a nossa capacidade de atuar não só dentro da lógica dos números, mas de relacioná-los ao ambiente dos negócios.\n\nA partir das escolhas linguísticas empregadas no texto e de suas demais características estruturais, pode-se afirmar que:",
     "options": {
       "A": "A escolha do tipo de linguagem, predominantemente empregada, possui associação diretamente relacionada às expectativas advindas do gênero textual que se apresenta caracterizado no texto.",
       "B": "Quanto à sua finalidade, observa-se a busca, principalmente, por experiências pessoais e subjetivas a partir da constatação de destaque em área do conhecimento explorada no contexto apresentado.",
@@ -585,10 +1062,10 @@
     },
     "discipline": "Língua Portuguesa Aplicada",
     "correctAnswer": "A",
-    "explanation": "As escolhas linguísticas de um texto estão diretamente relacionadas às expectativas do gênero textual em que ele se insere - no caso, uma entrevista, gênero que pressupõe uma estrutura de perguntas e respostas e um registro adequado ao contexto e ao interlocutor -, de modo que a linguagem predominante empregada decorre justamente dessas características estruturais e finalísticas do gênero, confirmando a alternativa A."
+    "explanation": "O texto é uma entrevista publicada em revista profissional, e a linguagem formal, clara e objetiva corresponde ao que se espera desse gênero textual. B erra ao dizer que a finalidade principal é relatar experiências pessoais e subjetivas; C erra ao tratar a interação como troca recíproca de conhecimentos usada como estratégia persuasiva; D erra ao afirmar que o planejamento seria diferente se o tema fosse outro."
   },
   {
-    "question": "Em relação aos marcos temporais explicitados por meio do emprego dos tempos e modos verbais expressos no texto, pode-se afirmar que: I. O entrevistado emprega apenas formas verbais que denotam fatos situados em equivalência temporal, contribuindo para a objetividade e clareza na transmissão do conteúdo abordado. II. No primeiro período da resposta dada pelo entrevistado, as formas verbais, no presente do indicativo, constituem expressão de conteúdo reflexivo, opinativo. III. O emprego do pretérito perfeito expressa possibilidades reais mediante conquistas na área contábil, além de ênfase às ações expressas por meio do tempo verbal citado. Está correto o que se afirma em",
+    "question": "Leia o texto a seguir.\n“Aprender, aprender, aprender” (Por Maria do Carmo Nóbrega, Revista Brasileira de Contabilidade nº 260, mar./abr. 2023 – fragmento)\nCapacitar e valorizar cada vez mais o profissional da contabilidade brasileiro. Esta sempre foi uma das maiores bandeiras desse líder nato, natural do Crato-CE e filho da dona Maria e do seu Antônio, José Martonio Alves Coelho. Nesta entrevista especial para a RBC, em decorrência do Dia do Profissional da Contabilidade, o contador e ex-presidente do Conselho Federal de Contabilidade (CFC) fala um pouco da leitura desse novo profissional, tecnológico e multidisciplinar, e do futuro da profissão.\nRevista Brasileira de Contabilidade (RBC) – A emblemática frase “Trabalhemos, pois, bem unidos, tão convencidos de nosso triunfo, que desde já consideramos 25 de abril o Dia do Contabilista Brasileiro” foi proferida em 25 de abril de 1926 pelo Patrono dos Profissionais da Contabilidade, João Lyra. A partir da sua ampla visão na esfera contábil, aponte um motivo para a comemoração da data, neste ano de 2023, em grande estilo.\nMartonio – Considero que, por trás da data simbólica, não existe um motivo único para a comemoração, mas um conjunto de motivos. São incontáveis lutas, desafios e conquistas ao longo desses quase 100 anos. Durante esse tempo, nossos vários antecessores, com suas dignas competências e compromissos, buscaram a valorização e o pleno desenvolvimento da profissão – profissionais valorosos que não arredaram de sua missão de realizarem um trabalho de excelência, a partir da união de seus pares, com absoluta responsabilidade e ética.\nDesde a formação dos nossos primeiros guarda-livros, que tinham atribuições mais restritas e simplórias do que as que desempenhamos atualmente, foram muitas vitórias à custa de tantas dificuldades. De 1926 para cá, a Ciência Contábil tornou-se exigente quanto ao conhecimento teórico, aperfeiçoou suas práticas, modernizou seus procedimentos e normativos e adotou a tecnologia da informação como a sua grande aliada.\nCom isso, hoje, temos muito a comemorar. Comemorar o fato de que a profissão contábil alcançou o seu justo e legítimo espaço na sociedade brasileira; de que somos uma profissão indispensável, respeitada e forte, beirando a marca de 530 mil profissionais e de 85 mil organizações contábeis, totalmente afinada e em sintonia com o que estabelece a nossa lei de regência, o Decreto-Lei nº 9.295, de 1946, que regulamenta a profissão e institui os Conselhos de Contabilidade; de que transcendemos as paredes dos escritórios a partir do momento que passamos a nos capacitar e a nos aprimorar ainda mais, desenvolvendo a nossa capacidade de atuar não só dentro da lógica dos números, mas de relacioná-los ao ambiente dos negócios.\n\nEm relação aos marcos temporais explicitados por meio do emprego dos tempos e modos verbais expressos no texto, pode-se afirmar que: I. O entrevistado emprega apenas formas verbais que denotam fatos situados em equivalência temporal, contribuindo para a objetividade e clareza na transmissão do conteúdo abordado. II. No primeiro período da resposta dada pelo entrevistado, as formas verbais, no presente do indicativo, constituem expressão de conteúdo reflexivo, opinativo. III. O emprego do pretérito perfeito expressa possibilidades reais mediante conquistas na área contábil, além de ênfase às ações expressas por meio do tempo verbal citado. Está correto o que se afirma em",
     "options": {
       "A": "I, II e III.",
       "B": "II, apenas.",

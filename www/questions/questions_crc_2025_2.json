@@ -37,7 +37,7 @@
       "C": "3 anos e 4 anos.",
       "D": "4 anos e 5 anos."
     },
-    "discipline": "Matemática Financeira",
+    "discipline": "Matemática Financeira e Estatística",
     "correctAnswer": "B",
     "explanation": "Descontando os fluxos a 10% a.a.: ano 1 = 121.000/1,1 = 110.000; ano 2 = 121.000/1,21 = 100.000; ano 3 = 146.410/1,331 = 110.000. Acumulado: após o ano 1, 110.000; após o ano 2, 210.000; após o ano 3, 320.000, que já ultrapassa o investimento de 300.000. Logo, o payback descontado ocorre entre o 2º e o 3º ano."
   },
@@ -51,7 +51,7 @@
       "C": "R$ 6.912,00.",
       "D": "R$ 7.280,00."
     },
-    "discipline": "Matemática Financeira",
+    "discipline": "Matemática Financeira e Estatística",
     "correctAnswer": "C",
     "explanation": "Usando a fórmula do valor presente de uma série uniforme postecipada, PV = PMT × [1-(1+i)^-n]/i, com PV = 14.560, i = 20% a.m. e n = 3: [1-(1,2)^-3]/0,2 = (1-0,5787)/0,2 = 2,1065. Assim, PMT = 14.560 / 2,1065 ≈ R$ 6.912,00."
   },
@@ -65,7 +65,7 @@
       "C": "I, II e IV, apenas.",
       "D": "I, II, III e IV."
     },
-    "discipline": "Direito Administrativo",
+    "discipline": "Noções de Direito e Legislação Aplicada",
     "correctAnswer": "C",
     "explanation": "O Art. 5º da Lei nº 14.133/2021 lista expressamente, entre outros, os princípios da impessoalidade, da transparência e da probidade administrativa. O termo “racionalidade econômica” não consta do rol do artigo (a lei fala em “economicidade”), o que exclui a assertiva III e confirma que apenas I, II e IV estão corretas."
   },
@@ -79,7 +79,7 @@
       "C": "Tributo é toda prestação pecuniária compulsória, em bens ou cujo valor nela se possa exprimir, que não constitua sanção de ato ilícito, instituída por qualquer ato normativo e cobrada mediante atividade administrativa parcialmente vinculada.",
       "D": "Tributo é toda prestação pecuniária compulsória, em moeda ou cujo valor nela se possa exprimir, que não constitua sanção de ato ilícito, instituída em lei e cobrada mediante atividade administrativa plenamente vinculada."
     },
-    "discipline": "Direito Tributário",
+    "discipline": "Noções de Direito e Legislação Aplicada",
     "correctAnswer": "D",
     "explanation": "O art. 3º do Código Tributário Nacional define tributo exatamente nos termos da alternativa D: prestação pecuniária compulsória, em moeda ou cujo valor nela se possa exprimir, que não constitua sanção de ato ilícito, instituída em lei e cobrada mediante atividade administrativa plenamente vinculada. As demais opções alteram elementos essenciais da definição, como “voluntária”, “sanção de ato ilícito”, “medida provisória” ou “discricionariedade”, que contrariam o texto legal."
   },
@@ -93,7 +93,7 @@
       "C": "Uma Microempresa (ME) aufere, em cada ano-calendário, receita bruta igual ou inferior a R$ 81.000,00, e uma Empresa de Pequeno Porte (EPP) aufere receita bruta superior a R$ 81.000,00 e igual ou inferior a R$ 4.800.000,00.",
       "D": "Os limites de receita bruta para ME e EPP são fixados anualmente por decreto do Comitê Gestor do Simples Nacional."
     },
-    "discipline": "Legislação Empresarial e Tributária",
+    "discipline": "Noções de Direito e Legislação Aplicada",
     "correctAnswer": "B",
     "explanation": "A Lei Complementar nº 123/2006, com as alterações da LC nº 155/2016, define Microempresa como a que aufere receita bruta anual igual ou inferior a R$ 360.000,00, e Empresa de Pequeno Porte como a que aufere receita bruta superior a esse valor e igual ou inferior a R$ 4.800.000,00. Os demais valores apresentados nas outras opções não correspondem aos limites legais vigentes."
   },
@@ -107,7 +107,7 @@
       "C": "divulgar clientes e faturamento sem autorização.",
       "D": "expor conhecimento técnico com artigos e estudos de caso."
     },
-    "discipline": "Ética Profissional",
+    "discipline": "Legislação e Ética Profissional",
     "correctAnswer": "D",
     "explanation": "O Código de Ética (NBC PG 01) veda a promessa de resultados sem embasamento técnico, a comparação/crítica a concorrentes e a divulgação de informações de clientes sem autorização. Já a divulgação de conhecimento técnico por meio de artigos e estudos de caso é uma forma legítima de marketing profissional, pois valoriza a capacitação técnica sem ferir a dignidade da profissão nem captar clientela de forma antiética."
   },
@@ -121,7 +121,7 @@
       "C": "revisar a legislação aplicável.",
       "D": "ignorar as dúvidas do cliente."
     },
-    "discipline": "Ética Profissional",
+    "discipline": "Legislação e Ética Profissional",
     "correctAnswer": "B",
     "explanation": "O caso demonstra que, apesar de tecnicamente corretos, os dados não foram bem compreendidos pela diretoria, indicando falha na comunicação, não na competência técnica. A NBC PG 100 (R1) destaca a habilidade de comunicação, e especificamente a clareza na exposição das informações, como fundamental para que o trabalho técnico seja efetivamente compreendido e utilizado pelos gestores."
   },
@@ -191,7 +191,7 @@
       "C": "I, II e III.",
       "D": "II, apenas."
     },
-    "discipline": "Contabilidade Societária",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "B",
     "explanation": "Propriedade para investimento é classificada no subgrupo de investimentos do ativo não circulante, e não no ativo circulante (I falsa); compreende terreno ou edifício mantido para auferir aluguel ou valorização de capital, mas não veículos (II falsa); e deve ser mensurada inicialmente pelo custo (III verdadeira). Assim, apenas a afirmativa III está correta."
   },
@@ -205,7 +205,7 @@
       "C": "ser interrompida quando o ativo ou grupo de ativos for reclassificado como mantido para venda.",
       "D": "continuar como estava antes da reclassificação."
     },
-    "discipline": "Contabilidade Societária",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "C",
     "explanation": "Pela NBC TG 31 (R4), a partir do momento em que o ativo (ou grupo de ativos) é classificado como mantido para venda, ele deixa de ser depreciado, pois seu valor contábil passa a ser recuperado essencialmente por meio da venda, e não do uso contínuo. Por isso, a depreciação deve ser interrompida na data da reclassificação, e não mantida ou parcialmente aplicada."
   },
@@ -219,7 +219,7 @@
       "C": "III e IV, apenas.",
       "D": "II, III e IV, apenas."
     },
-    "discipline": "Contabilidade Societária",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "D",
     "explanation": "O valor em uso corresponde ao valor presente das estimativas de fluxos de caixa futuros esperados do ativo (III), considerando expectativas de variações em montante ou período (II) e descontados pela taxa de juros livre de risco que representa o valor do dinheiro no tempo (IV). O valor pago na aquisição do ativo (I) é um custo histórico e não integra o cálculo do valor em uso, o que torna corretos apenas os elementos II, III e IV."
   },
@@ -233,7 +233,7 @@
       "C": "gera fluxos de caixa, independentemente de outros ativos ou grupos de ativos.",
       "D": "é equivalente ao goodwill gerado internamente."
     },
-    "discipline": "Contabilidade Societária",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "D",
     "explanation": "A NBC TG 01 veda a reversão da perda por desvalorização do goodwill porque qualquer aumento posterior em seu valor recuperável tende a refletir goodwill gerado internamente (e não amortizável nem sujeito a reconhecimento contábil), e não uma efetiva reversão da perda registrada sobre o goodwill adquirido. Reconhecer essa reversão equivaleria, na prática, a registrar goodwill gerado internamente, o que é proibido pela NBC TG 04."
   },
@@ -247,7 +247,7 @@
       "C": "2 – 4 – 3 – 1.",
       "D": "1 – 3 – 4 – 2."
     },
-    "discipline": "Demonstrações Contábeis",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "D",
     "explanation": "Na DVA, o FGTS integra a remuneração do trabalho (Pessoal); os aluguéis pagos remuneram capital de terceiros; os dividendos distribuídos remuneram capital próprio; e a CSLL é um tributo, classificado em impostos, taxas e contribuições. Essa sequência corresponde exatamente a 1 – 3 – 4 – 2."
   },
@@ -261,7 +261,7 @@
       "C": "R$ 20.000,00.",
       "D": "R$ 15.000,00."
     },
-    "discipline": "Contabilidade Societária",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "C",
     "explanation": "Depreciação original: (350.000 - 50.000)/10 = 30.000/ano; após 4 anos (2020 a 2023), o valor contábil em 31/12/2023 é 350.000 - 4×30.000 = 230.000. Com a revisão de estimativas (NBC TG 27), a nova depreciação anual passa a ser (230.000 - 50.000)/9 = 180.000/9 = R$ 20.000,00 a partir de 2024."
   },
@@ -289,7 +289,7 @@
       "C": "II e III, apenas.",
       "D": "II e IV, apenas."
     },
-    "discipline": "Contabilidade Societária",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "A",
     "explanation": "O valor justo de 100% dos ativos líquidos de Beta é R$ 1.500.000,00; 80% desse valor equivale a R$ 1.200.000,00. Como Alfa pagou R$ 1.300.000,00, o goodwill é de R$ 100.000,00 (1.300.000 - 1.200.000), confirmando a afirmativa I e afastando a compra vantajosa (II). A mais-valia dos ativos líquidos corresponde à diferença entre o valor justo (1.200.000) e o valor contábil (80% × 1.000.000 = 800.000) da parcela adquirida, ou seja, R$ 400.000,00, confirmando a afirmativa III."
   },
@@ -303,7 +303,7 @@
       "C": "Intercâmbio de diretores ou gerentes.",
       "D": "Fornecimento de informação técnica essencial."
     },
-    "discipline": "Contabilidade Societária",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "A",
     "explanation": "A NBC TG 18 lista como evidências de influência significativa a participação em órgãos de administração, transações materiais entre investidor e investida, intercâmbio de diretores/gerentes e fornecimento de informação técnica essencial. A simples indicação de funcionários comuns para a investida não é um dos critérios previstos na norma (que exige representação em cargos de administração, e não indicação de empregados), sendo, portanto, a exceção correta."
   },
@@ -325,9 +325,11 @@
     "question": "A empresa S.A. possuía, em 31/12/2024, obrigações presentes como resultados de eventos passados cuja saída de recursos envolvendo benefícios futuros na liquidação esteve sujeita à análise, com a classificação disposta na tabela a seguir:",
     "table": {
       "headers": [
-        "Tipo de Obrigação",
-        "Valor da mensuração por estimativa confiável",
-        "Probabilidade de ocorrência de saída de recurso"
+        [
+          "Tipo de Obrigação",
+          "Valor da mensuração por estimativa confiável",
+          "Probabilidade de ocorrência de saída de recurso"
+        ]
       ],
       "rows": [
         [
@@ -364,7 +366,7 @@
       "C": "R$ 30.000,00.",
       "D": "R$ 50.000,00."
     },
-    "discipline": "Contabilidade Societária",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "A",
     "explanation": "Segundo a NBC TG 25, reconhece-se provisão quando há obrigação presente, saída de recursos provável e valor mensurável com confiabilidade: isso ocorre com a garantia de venda (R$ 5.000,00) e com o terreno contaminado, cuja obrigação, embora não formalizada, é construtiva, provável e estimável (R$ 15.000,00). O processo trabalhista I é remoto (não gera provisão nem divulgação), o processo trabalhista II e o processo fiscal são apenas possíveis (tratados como passivos contingentes, apenas divulgados em nota, sem provisão), o que resulta em provisão total de R$ 20.000,00."
   },
@@ -392,7 +394,7 @@
       "C": "R$ 9.100,00.",
       "D": "R$ 10.905,00."
     },
-    "discipline": "Contabilidade de Custos e Estoques",
+    "discipline": "Contabilidade de Custos",
     "correctAnswer": "B",
     "explanation": "Pelo custo médio ponderado móvel: em 05/01 o custo unitário é 500 (10.000/20); após a venda de 25/01 restam 10 un. a 500. Em 05/02 entram 12 un. a 600 (7.200/12), formando 22 un. por 12.200 (médio 554,55); a venda de 20/02 não altera o custo médio, restando 11 un. por 6.100. Em 10/03 entram 8 un. a 650 (5.200/8), formando 19 un. por 11.300 (médio 594,74); após a venda de 27/03 de 5 unidades, restam 14 un. por aproximadamente 11.300 - 5×594,74 ≈ R$ 8.326,00."
   },
@@ -406,7 +408,7 @@
       "C": "R$ 60.000,00.",
       "D": "R$ 360.000,00."
     },
-    "discipline": "Demonstrações Contábeis",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "C",
     "explanation": "Considerando apenas os efeitos de caixa: entrada de R$ 200.000,00 (metade recebida da venda do estoque) e saídas de R$ 80.000,00 (compra de estoque), R$ 30.000,00 (aluguel do semestre), R$ 18.000,00 (aluguel antecipado) e R$ 12.000,00 (despesas diversas pagas), totalizando R$ 140.000,00 de saídas operacionais. O fluxo de caixa operacional é 200.000 - 140.000 = R$ 60.000,00 (a integralização de capital e a compra de móveis são atividades de financiamento e investimento, e a depreciação não afeta caixa)."
   },
@@ -420,7 +422,7 @@
       "C": "entre R$ 72.000,00 e R$ 74.999,99.",
       "D": "entre R$ 75.000,00 e R$ 79.999,99."
     },
-    "discipline": "Contabilidade Societária",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "B",
     "explanation": "Para que não haja perda por desvalorização, o valor recuperável (o maior entre o valor em uso e o valor justo líquido de despesas de venda) deve ser igual ou superior ao valor contábil de R$ 80.000,00. Como o valor em uso é de apenas R$ 75.000,00, é necessário que o valor justo líquido de despesas de venda seja de, no mínimo, R$ 80.000,00, ou seja, maior do que R$ 79.999,99."
   },
@@ -434,7 +436,7 @@
       "C": "R$ 1.100.000,00.",
       "D": "R$ 1.250.000,00."
     },
-    "discipline": "Demonstrações Contábeis",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "B",
     "explanation": "A receita de vendas de passagens (R$ 900.000,00) e a receita com marcação de assentos (R$ 150.000,00) compõem a linha de Receita da DRE, totalizando R$ 1.050.000,00. Já o resultado de equivalência patrimonial (R$ 200.000,00) não é receita operacional de vendas, sendo reconhecido em linha própria mais adiante na demonstração, e por isso não integra a primeira linha de Receita."
   },
@@ -448,7 +450,7 @@
       "C": "R$ 4.660,00.",
       "D": "R$ 5.035,00."
     },
-    "discipline": "Contabilidade de Custos e Estoques",
+    "discipline": "Contabilidade de Custos",
     "correctAnswer": "C",
     "explanation": "Pelo método PEPS, o CMV é apurado consumindo primeiro os lotes mais antigos: em 28/01, 10 livros a R$ 80,00 = 800; em 25/02, 10 restantes a R$ 80,00 (800) + 8 a R$ 90,00 (720) = 1.520; em 28/03, os 7 restantes a R$ 90,00 (630) + 18 a R$ 95,00 (1.710) = 2.340. Somando os três períodos (800 + 1.520 + 2.340), o CMV do trimestre é R$ 4.660,00."
   },
@@ -462,7 +464,7 @@
       "C": "II, III e IV, apenas.",
       "D": "I, II, IV e V, apenas."
     },
-    "discipline": "Demonstrações Contábeis",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "A",
     "explanation": "Conforme a NBC TG 26, a recompra de ações para tesouraria é registrada diretamente no patrimônio líquido, sem transitar pelo resultado abrangente (I falsa); o resultado abrangente de fato compreende todos os componentes do resultado e dos outros resultados abrangentes (II verdadeira); a classificação por natureza não usa função (administrativas, comerciais etc. são do método por função, não por natureza — III falsa); a informação sobre a natureza das despesas é útil para prever fluxos de caixa e deve ser divulgada adicionalmente quando se usa a classificação por função (IV verdadeira); e a norma proíbe apresentar itens como “extraordinários” (V falsa). Portanto, apenas II e IV estão corretas."
   },
@@ -476,7 +478,7 @@
       "C": "no início do contrato, pois o pagamento mensal caracteriza o reconhecimento da receita.",
       "D": "ao longo do tempo, pois o desempenho da entidade cria ou melhora ativo que o cliente controla à medida que é construído."
     },
-    "discipline": "Contabilidade Societária",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "D",
     "explanation": "Como a construção ocorre no terreno do cliente e gera um ativo (o galpão) que é controlado e vai sendo aprimorado pelo cliente à medida que a obra avança, a NBC TG 47 determina o reconhecimento da receita ao longo do tempo, proporcionalmente ao progresso da execução, e não apenas na entrega final ou no início do contrato."
   },
@@ -490,7 +492,7 @@
       "C": "reconhecer os pagamentos do arrendamento como despesa no resultado, de forma linear ou sistemática, ao longo do prazo do contrato.",
       "D": "reconhecer um ativo de direito de uso e um passivo de arrendamento, ambos, ao valor presente estipulado no contrato."
     },
-    "discipline": "Contabilidade Societária",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "C",
     "explanation": "Ao optar pela isenção de reconhecimento para ativos de baixo valor prevista no item 5 da NBC TG 06 (R3), a entidade não reconhece ativo de direito de uso nem passivo de arrendamento; em vez disso, reconhece os pagamentos do arrendamento diretamente como despesa no resultado, de forma linear ou outra base sistemática, ao longo do prazo do contrato."
   },
@@ -504,7 +506,7 @@
       "C": "Equipamento 1 por R$ 750.000,00 e Equipamento 2 por R$ 1.500.000,00.",
       "D": "Equipamento 1 por R$ 750.000,00 e Equipamento 2 por R$ 1.250.000,00."
     },
-    "discipline": "Contabilidade Societária",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "A",
     "explanation": "Como o ativo é classificado como mantido para venda, cada equipamento deve ser mensurado pelo menor valor entre o valor contábil e o valor justo líquido de despesas de venda. Para o Equipamento 1, o menor valor é o contábil (R$ 500.000,00, pois é inferior ao valor justo de R$ 750.000,00); para o Equipamento 2, o menor valor é o valor justo (R$ 1.250.000,00, inferior ao contábil de R$ 1.500.000,00, reconhecendo-se a perda correspondente)."
   },
@@ -554,11 +556,13 @@
     "question": "A Indústria Paranaguá Ltda. utiliza o sistema de custeio baseado em atividades (ABC). No mês de junho de 2025, foram apuradas as seguintes informações para os produtos X, Y e Z:",
     "table": {
       "headers": [
-        "Produto",
-        "Material Direto (R$)",
-        "Mão de Obra Direta (R$)",
-        "Pedidos de Mudança",
-        "Quilowatts-hora (kWh)"
+        [
+          "Produto",
+          "Material Direto (R$)",
+          "Mão de Obra Direta (R$)",
+          "Pedidos de Mudança",
+          "Quilowatts-hora (kWh)"
+        ]
       ],
       "rows": [
         [
@@ -612,7 +616,7 @@
       "C": "60%.",
       "D": "70%."
     },
-    "discipline": "Análise das Demonstrações Contábeis",
+    "discipline": "Contabilidade Gerencial",
     "correctAnswer": "A",
     "explanation": "Ativo total = 50.000 + 30.000 + 120.000 = 200.000; Passivo total = 40.000 + 100.000 = 140.000; logo, o patrimônio líquido (capital próprio) é 200.000 - 140.000 = 60.000. A proporção de capital próprio que financia o ativo é 60.000/200.000 = 30%."
   },
@@ -654,7 +658,7 @@
       "C": "R$ 65.000,00.",
       "D": "R$ 73.000,00."
     },
-    "discipline": "Contabilidade Pública",
+    "discipline": "Contabilidade Aplicada ao Setor Público",
     "correctAnswer": "C",
     "explanation": "O valor a ser reconhecido no ativo imobilizado inclui todos os gastos necessários para colocar o bem em condições de uso: aquisição (50.000) + transporte (5.000) + preparação do local (10.000) = R$ 65.000,00. O treinamento dos funcionários (8.000) não integra o custo do ativo, pois não é indispensável ao seu funcionamento, devendo ser reconhecido como despesa do período."
   },
@@ -668,7 +672,7 @@
       "C": "R$ 20.000,00 e R$ 4.000,00.",
       "D": "R$ 24.000,00 e zero."
     },
-    "discipline": "Contabilidade Pública",
+    "discipline": "Contabilidade Aplicada ao Setor Público",
     "correctAnswer": "D",
     "explanation": "A aquisição de frutas, verduras e produtos não perecíveis para consumo nas refeições da escola constitui estoque de itens consumíveis nas atividades normais (operacionais), e não aquisição de ativo imobilizado, mesmo que os produtos não perecíveis sejam estocados para uso futuro. Assim, todo o gasto (4.000 + 20.000 = 24.000) é classificado como saída de caixa da atividade operacional, e nada é classificado como atividade de investimento."
   },
@@ -682,7 +686,7 @@
       "C": "pelo valor justo do ativo na data de aquisição.",
       "D": "por valor nenhum, considerando que não houve pagamento na transação."
     },
-    "discipline": "Contabilidade Pública",
+    "discipline": "Contabilidade Aplicada ao Setor Público",
     "correctAnswer": "C",
     "explanation": "A NBC TSP de Receita de Transação sem Contraprestação determina que, ao adquirir um ativo sem contraprestação (doação, transferência etc.), a entidade deve mensurá-lo inicialmente pelo seu valor justo na data de aquisição, e não por valor simbólico, por valores históricos de aquisições anteriores nem por valor zero."
   },
@@ -696,7 +700,7 @@
       "C": "R$ 484.000,00.",
       "D": "R$ 504.000,00."
     },
-    "discipline": "Controladoria e Orçamento",
+    "discipline": "Controladoria",
     "correctAnswer": "A",
     "explanation": "Receita bruta projetada = 4.000 un. × R$ 120,00 = R$ 480.000,00. Desconto comercial de 5% sobre o total = R$ 480.000,00 × 5% = R$ 24.000,00. Receita líquida estimada = 480.000 - 24.000 = R$ 456.000,00."
   },
@@ -710,7 +714,7 @@
       "C": "o monitoramento da integridade dos controles internos.",
       "D": "o apoio à gestão com foco em desempenho e conformidade."
     },
-    "discipline": "Controladoria e Compliance",
+    "discipline": "Controladoria",
     "correctAnswer": "D",
     "explanation": "A integração entre controladoria (foco em desempenho, indicadores e decisões) e compliance (conformidade com normas legais e regulatórias) é melhor traduzida pelo apoio à gestão com foco simultâneo em desempenho e conformidade, que engloba as duas dimensões descritas no enunciado. As demais opções contemplam apenas um dos aspectos isoladamente (risco, metas ou controles internos)."
   },
@@ -724,7 +728,7 @@
       "C": "o recálculo.",
       "D": "a indagação."
     },
-    "discipline": "Auditoria",
+    "discipline": "Auditoria Contábil",
     "correctAnswer": "C",
     "explanation": "Para confirmar a exatidão matemática de valores já lançados com base em cálculos (como a depreciação linear mensal), a NBC TA 500 (R1) prevê o procedimento de recálculo, que consiste na verificação da exatidão aritmética dos documentos ou registros mediante a reexecução independente do cálculo pelo próprio auditor. Confirmação externa, inspeção e indagação são procedimentos voltados a outros tipos de evidência, não à exatidão de cálculos."
   },
@@ -738,7 +742,7 @@
       "C": "aumenta a admiração e o respeito transferidos pela equipe, proporcionando sinergia para o processo de planejamento.",
       "D": "melhora a proximidade e o relacionamento com a equipe, contribuindo para a qualidade do processo de planejamento."
     },
-    "discipline": "Auditoria",
+    "discipline": "Auditoria Contábil",
     "correctAnswer": "B",
     "explanation": "A NBC TA 300 (R1) destaca que o envolvimento do sócio do trabalho e de outros membros-chave da equipe no planejamento incorpora a experiência e os pontos de vista desses profissionais, o que otimiza a eficácia e a eficiência do processo de planejamento da auditoria, permitindo melhor identificação de riscos e definição da estratégia de auditoria."
   },

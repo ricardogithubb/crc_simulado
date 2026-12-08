@@ -296,8 +296,8 @@
       "D": "depreciação dos ativos imobilizados."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "B",
-    "explanation": "No método indireto da Demonstração dos Fluxos de Caixa, ajusta-se o lucro líquido pelos itens que, no período, ainda não representaram desembolso efetivo de caixa. Encargos de salários apropriados pelo regime de competência, mas ainda não pagos, geram aumento do passivo de salários a pagar, exigindo que esse valor seja somado ao lucro líquido para se apurar o caixa gerado pelas atividades operacionais."
+    "correctAnswer": "D",
+    "explanation": "No método indireto, o lucro líquido é ajustado pelos itens que afetam o resultado sem afetar o caixa. A depreciação é despesa que não envolve saída de caixa, por isso é adicionada ao lucro líquido. Aluguel e salários são despesas que, em regra, envolvem desembolso."
   },
   {
     "question": "Uma empresa que atua na atividade de perícia contábil apresentou as seguintes receitas em 2023: Prestação de serviços: ...... R$200.000; Venda de ativo imobilizado: ...... R$120.000; Equivalência Patrimonial: ...... R$50.000; Financeiras: ......R$30.000. Assinale a opção que indica o valor adicionado recebido em transferência da empresa de acordo com a Demonstração do Valor Adicionado da empresa.",
@@ -308,8 +308,8 @@
       "D": "R$320.000."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "D",
-    "explanation": "A prestação de serviços (R$200.000) e a venda do ativo imobilizado (R$120.000) somam R$320.000, valor associado à geração de riqueza pela própria atividade da empresa no período de 2023, distinto dos valores de equivalência patrimonial e de receitas financeiras, que se relacionam a rendimentos obtidos de outras entidades."
+    "correctAnswer": "B",
+    "explanation": "Na DVA, o valor adicionado recebido em transferência corresponde à riqueza gerada por outras entidades: resultado de equivalência patrimonial (R$ 50.000) + receitas financeiras (R$ 30.000) = R$ 80.000. Prestação de serviços e venda de imobilizado compõem as receitas da própria entidade."
   },
   {
     "question": "A Cia A é controladora da Cia B mediante participação societária equivalente a 90% do capital social da Cia B. No balanço patrimonial, a participação dos não controladores deve ser apresentada",
@@ -320,8 +320,8 @@
       "D": "no patrimônio líquido, no balanço patrimonial consolidado."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "C",
-    "explanation": "A participação de não controladores (participação minoritária) não constitui uma obrigação exigível e, por isso, não deve ser apresentada no passivo; trata-se de uma parcela do patrimônio líquido pertencente a sócios que não integram o grupo controlador, refletindo a visão de entidade econômica adotada na elaboração das demonstrações contábeis do grupo."
+    "correctAnswer": "D",
+    "explanation": "A participação dos não controladores (10% da Cia B) é apresentada no patrimônio líquido do balanço patrimonial consolidado, separadamente do patrimônio líquido dos proprietários da controladora. No balanço individual da Cia A não há essa linha, pois o investimento é avaliado por equivalência patrimonial."
   },
   {
     "question": "As Cias Alfa e Beta apresentavam os seguintes balanços patrimoniais em 31/12/2023: [Cia Alfa: Caixa 650.000, Terrenos 250.000, Investimentos (Cia Beta) 400.000, Total 1.300.000, Capital Social 1.300.000; Cia Beta: Caixa 400.000, Total 400.000, Capital Social 400.000]. Em 10/01/2024, a Cia Beta adquiriu terreno que pertencia à Cia Alfa, por R$280.000, à vista. Assinale a opção que indica os valores de mensuração do terreno, em 31/01/2024, no balanço patrimonial individual da Cia Beta e no balanço patrimonial consolidado, respectivamente.",
@@ -332,8 +332,8 @@
       "D": "R$280.000 e R$280.000."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "B",
-    "explanation": "Nas demonstrações contábeis individuais, os ativos são registrados pelo valor pelo qual foram efetivamente adquiridos pela entidade; já no processo de consolidação, elimina-se o lucro não realizado decorrente de operações entre empresas do mesmo grupo econômico, de modo que o ativo retorne, na ótica consolidada, ao seu custo histórico original antes da transferência interna."
+    "correctAnswer": "C",
+    "explanation": "No balanço individual da Cia Beta, o terreno é registrado pelo custo de aquisição, R$ 280.000. No consolidado, elimina-se o lucro não realizado de R$ 30.000 (280.000 − 250.000) obtido pela Cia Alfa na venda dentro do grupo, e o terreno permanece pelo custo original de R$ 250.000."
   },
   {
     "question": "Uma sociedade empresária apresenta em seu balanço patrimonial itens monetários em moeda estrangeira. De acordo com a NBC TG 02 (R3) - Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis, esses itens devem ser convertidos utilizando-se a taxa de câmbio",
@@ -356,8 +356,8 @@
       "D": "R$1.400."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "D",
-    "explanation": "Da ação judicial movida por Joana decorrem dois pedidos: a devolução do valor do ingresso, de R$400, cuja perda foi avaliada pelos advogados como provável, e a indenização por danos morais, de R$1.000, cuja perda foi avaliada como possível. Somando os valores envolvidos nos dois pedidos da causa, chega-se ao montante de R$1.400."
+    "correctAnswer": "B",
+    "explanation": "Pela NBC TG 25, reconhece-se provisão apenas para a saída de recursos provável: a devolução do ingresso, R$ 400. A indenização por danos morais, com perda possível, não é provisionada, apenas divulgada em nota explicativa como passivo contingente."
   },
   {
     "question": "Em relação aos ativos, no Balanço Patrimonial de uma entidade, assinale a afirmativa correta, de acordo com a Lei nº 6.404/76 e alterações.",
@@ -368,8 +368,8 @@
       "D": "No circulante estão as disponibilidades, os direitos realizáveis no curso do exercício social subsequente e as aplicações de recursos em despesas do exercício seguinte."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "A",
-    "explanation": "O texto reproduz o conceito legal de participações permanentes em outras sociedades e de direitos de qualquer natureza não classificáveis no ativo circulante, previsto no art. 179 da Lei nº 6.404/76 para o grupo de contas do ativo não circulante que reúne esse tipo de aplicação de recursos."
+    "correctAnswer": "D",
+    "explanation": "A alternativa D reproduz o art. 179, I, da Lei nº 6.404/76. As demais trocam os grupos: participações permanentes em outras sociedades ficam em investimentos (e não no intangível); bens corpóreos destinados à manutenção da atividade são imobilizado; bens incorpóreos são intangível."
   },
   {
     "question": "Uma sociedade empresária apresentava os seguintes saldos relacionados ao capital social em 31/12/2023: Capital autorizado: ...... R$500.000; Capital a integralizar: ...... R$40.000; Capital a subscrever: ......R$80.000. Assinale a opção que indica o capital social realizado da sociedade empresária em 31/12/2023.",
@@ -380,8 +380,8 @@
       "D": "R$540.000."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "C",
-    "explanation": "O capital autorizado (R$500.000) representa o limite estatutário de emissão de ações; descontando-se o capital ainda não subscrito pelos sócios (R$80.000), obtém-se o capital subscrito (R$420.000); e descontando-se deste o capital subscrito ainda não integralizado (R$40.000), chega-se ao capital social efetivamente realizado (integralizado) pelos sócios."
+    "correctAnswer": "A",
+    "explanation": "Capital subscrito = capital autorizado − capital a subscrever = 500.000 − 80.000 = R$ 420.000. Capital realizado = capital subscrito − capital a integralizar = 420.000 − 40.000 = R$ 380.000."
   },
   {
     "question": "Em relação às contas apresentadas no balanço patrimonial de uma entidade, avalie se as seguintes contas são de natureza devedora: I. Adiantamento a sócio. II. Receitas antecipadas. III. Ações em tesouraria. São, de fato, contas de natureza devedora",
@@ -404,8 +404,8 @@
       "D": "R$4.200."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "A",
-    "explanation": "Pelo regime de competência, a receita deve ser reconhecida na proporção em que o serviço é efetivamente prestado. Como o pacote de R$4.200 corresponde a seis meses efetivos de aulas (de janeiro a julho, excluído abril), a receita mensal proporcional é de R$700, e as crianças já haviam iniciado as aulas em 01/01, mês em que tem início a prestação do serviço contratado."
+    "correctAnswer": "C",
+    "explanation": "O pacote de R$ 4.200 cobre seis meses efetivos de aulas (janeiro a julho, exceto abril), ou R$ 700 por mês. Pelo regime de competência, a escola reconhece em janeiro a receita do serviço prestado no mês: R$ 700. O restante fica como receita antecipada (passivo)."
   },
   {
     "question": "De acordo com a NBC TG 46 (R2) – Mensuração do Valor Justo, a mensuração do valor justo presume que o ativo ou o passivo é trocado em uma transação não forçada entre participantes do mercado para a venda do ativo ou a transferência do passivo na data de mensuração nas condições atuais de mercado. Na ausência de mercado principal, a mensuração do valor justo presume que a transação para a venda do ativo ocorre no mercado",
@@ -416,8 +416,8 @@
       "D": "onde está localizada a mão de obra relacionada à produção."
     },
     "discipline": "Princípios de Contabilidade e Normas Brasileiras de Contabilidade",
-    "correctAnswer": "B",
-    "explanation": "Na ausência de mercado principal para o ativo ou passivo, a NBC TG 46 determina que a mensuração do valor justo considere o mercado mais vantajoso, isto é, aquele que maximiza o valor a ser recebido pela venda do ativo (ou minimiza o valor a ser pago na transferência do passivo), líquido dos custos de transporte e de transação envolvidos."
+    "correctAnswer": "A",
+    "explanation": "Pela NBC TG 46, na ausência de mercado principal, presume-se que a transação ocorre no mercado mais vantajoso: aquele que maximiza o valor recebido na venda do ativo (ou minimiza o pago na transferência do passivo), após custos de transação e de transporte."
   },
   {
     "question": "Em 01/01/2022, a Editora XYZ adquiriu, por R$540.000, os direitos autorais de um livro por seis anos, a partir dessa data. Em 31/12/2022, a Editora estimou que o valor recuperável dos direitos, a partir dessa data, era de R$470.000. Assinale a opção que indica a amortização acumulada dos direitos autorais em 31/12/2023, antes da realização do teste de recuperabilidade, considerando que a editora segue as normas contábeis de contabilidade brasileiras.",
@@ -428,8 +428,8 @@
       "D": "R$188.000."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "C",
-    "explanation": "A editora amortiza os direitos autorais linearmente à razão de R$540.000 / 6 anos = R$90.000 por ano. Ao final de 2022, o valor contábil (R$450.000) ainda era inferior ao valor recuperável estimado (R$470.000), de modo que nenhuma perda por desvalorização precisou ser reconhecida naquele momento, e a amortização de 2023 seguiu a mesma sistemática, totalizando a amortização acumulada dos dois primeiros anos antes do novo teste de recuperabilidade."
+    "correctAnswer": "B",
+    "explanation": "Amortização anual = 540.000 ÷ 6 = R$ 90.000. Em 31/12/2022 o valor contábil (R$ 450.000) é menor que o recuperável (R$ 470.000), portanto não há perda por desvalorização e a amortização segue igual. Amortização acumulada em 31/12/2023 = 2 × 90.000 = R$ 180.000."
   },
   {
     "question": "Relacione os tipos de gastos a seguir elencados com seus respectivos conceitos. 1. Custo 2. Despesa 3. Investimento ( ) Gasto ativado em função de sua vida útil ou de benefícios atribuíveis a períodos futuros. ( ) Gasto relativo ao consumo de recursos utilizados na produção de outros bens ou serviços. ( ) Gasto relativo a bem ou serviço consumido direta ou indiretamente para obtenção de receitas, manutenção da entidade e remuneração do capital de terceiros. Assinale a opção que mostra a relação correta, na ordem apresentada.",
@@ -452,8 +452,8 @@
       "D": "180."
     },
     "discipline": "Contabilidade de Custos",
-    "correctAnswer": "A",
-    "explanation": "O ponto de equilíbrio financeiro desconsidera os gastos fixos que não representam desembolso de caixa, como a depreciação. Os custos fixos pagos em caixa (secretária, contador e aluguel) somam R$14.000 mensais que, divididos pela margem de contribuição unitária de R$80 (R$200 de preço menos R$120 de custo variável do instrutor), indicam quantas aulas são necessárias para cobrir as saídas de caixa do estúdio."
+    "correctAnswer": "C",
+    "explanation": "O ponto de equilíbrio financeiro exclui os gastos fixos que não envolvem caixa (depreciação de R$ 400). Gastos fixos desembolsáveis = 3.000 + 6.000 + 5.000 = R$ 14.000. Margem de contribuição por aula = 200 − 120 = R$ 80. PEF = 14.000 ÷ 80 = 175 aulas."
   },
   {
     "question": "Uma relojoaria vende um determinado tipo de relógio por R$800 cada. Além disso, o seu ponto de equilíbrio é de 400 unidades de relógio. Em maio de 2024, a receita apurada pela loja foi de R$500.000. A margem de segurança da relojoaria em maio de 2024 foi de",
@@ -464,8 +464,8 @@
       "D": "64,00%."
     },
     "discipline": "Contabilidade de Custos",
-    "correctAnswer": "B",
-    "explanation": "A receita no ponto de equilíbrio equivale ao preço unitário multiplicado pela quantidade de equilíbrio (R$800 × 400 = R$320.000). Como a receita apurada em maio de 2024 foi de R$500.000, a margem de segurança mede o quanto as vendas efetivas superam, percentualmente, essa receita de equilíbrio, com base na fórmula (Receita atual − Receita de equilíbrio) / Receita atual."
+    "correctAnswer": "A",
+    "explanation": "Receita no ponto de equilíbrio = 400 × 800 = R$ 320.000. Margem de segurança = (receita atual − receita de equilíbrio) ÷ receita atual = (500.000 − 320.000) ÷ 500.000 = 36%."
   },
   {
     "question": "Em 31/12/2023, o passivo de uma sociedade empresária era de R$400.000, já o seu patrimônio líquido era de R$600.000. O indicador de endividamento geral da sociedade empresária na data era:",

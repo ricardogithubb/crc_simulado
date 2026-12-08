@@ -1,6 +1,5 @@
 [
   {
-    "number": 1,
     "question": "Determinada indústria financiou a aquisição de uma máquina de R$ 550.000,00. O pagamento será realizado em 48 prestações mensais e consecutivas de R$ 14.000,00, com a primeira prestação vencendo um mês após a compra. A indústria dispendeu mais R$ 5.000,00 em documentações e transporte para deixar a máquina apta à utilização; estima utilizar a máquina durante 8 anos, vendendo-a após este período por R$ 70.000,00. Segundo dados do fabricante, esta máquina tem a capacidade produtiva de 500.000 unidades e sua vida útil é de quinze anos. Os gastos anuais de manutenção são de R$ 6.000,00. Após o início de sua utilização, no dia 01/07/2020, a máquina produziu 58.000 unidades até o final do período de 2020. Considerando essas informações e, ainda, de acordo com a NBC TG 27 (R3) – Ativo Imobilizado, é correto afirmar que a despesa de depreciação desta máquina, no ano de 2019, foi de:",
     "options": {
       "A": "R$ 56.260,00 apurados com base nas Unidades Produzidas.",
@@ -13,8 +12,7 @@
     "explanation": "A base depreciável é de R$ 485.000,00 (custo de R$ 550.000,00 + R$ 5.000,00 de gastos para colocar o bem em uso, menos o valor residual de R$ 70.000,00). Dividindo-se pela capacidade produtiva de 500.000 unidades, obtém-se uma taxa de R$ 0,97 por unidade produzida. Como a máquina produziu 58.000 unidades no período de utilização, a despesa de depreciação pelo método das unidades produzidas é 58.000 × 0,97 = R$ 56.260,00, conforme permite a NBC TG 27 (R3), que exige o uso do método que melhor reflita o padrão de consumo dos benefícios econômicos do ativo."
   },
   {
-    "number": 2,
-    "question": "Uma empresa apresentou os seguintes saldos e movimentações no encerramento do exercício de 2020: [dados da tabela]. Considerando exclusivamente essas informações e a NBC TG 03 (R2) – Demonstração dos Fluxos de Caixa, indique, respectivamente, os caixas gerados (+) ou consumidos (–) com os fornecedores e com os clientes de acordo com o método direto.",
+    "question": "Uma empresa apresentou os seguintes saldos e movimentações no encerramento do exercício de 2020:",
     "options": {
       "A": "–R$ 25,00 e R$ 250,00",
       "B": "–R$ 25,00 e –R$ 250,00",
@@ -22,11 +20,137 @@
       "D": "–R$ 2.640,00 e R$ 4.800,00"
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "A",
-    "explanation": "Pelo método direto da NBC TG 03 (R2), o caixa pago a fornecedores é apurado a partir das compras do período ajustadas pela variação dos saldos de estoques e de fornecedores a pagar, e o caixa recebido de clientes é apurado a partir das vendas ajustadas pela variação das contas a receber. Aplicando essas variações aos saldos e movimentações apresentados, chega-se a uma saída líquida de R$ 25,00 relacionada aos fornecedores e a uma entrada líquida de R$ 250,00 relacionada aos clientes, o que corresponde à alternativa A."
+    "correctAnswer": "C",
+    "explanation": "Compras = CMV + estoque final − estoque inicial = 2.660 + 510 − 530 = 2.640. Pagamento a fornecedores = saldo inicial 745 + compras 2.640 − saldo final 770 = 2.615 (caixa consumido: –R$ 2.615,00).\nRecebimento de clientes = saldo inicial 1.200 + vendas 4.800 − saldo final 950 = R$ 5.050,00.",
+    "table": {
+      "headers": [
+        [
+          "Conta",
+          "2019",
+          "2020"
+        ]
+      ],
+      "rows": [
+        [
+          "Disponíveis",
+          "400",
+          "470"
+        ],
+        [
+          "Clientes",
+          "1.200",
+          "950"
+        ],
+        [
+          "Estoques",
+          "530",
+          "510"
+        ],
+        [
+          "Aplicações Financeiras",
+          "155",
+          "180"
+        ],
+        [
+          "Investimentos (ANC)",
+          "500",
+          "400"
+        ],
+        [
+          "Imobilizado (ANC)",
+          "2.600",
+          "2.500"
+        ],
+        [
+          "Intangível (ANC)",
+          "300",
+          "310"
+        ],
+        [
+          "Total do Ativo",
+          "5.685",
+          "5.320"
+        ],
+        [
+          "Fornecedor",
+          "745",
+          "770"
+        ],
+        [
+          "Salários a Pagar",
+          "200",
+          "200"
+        ],
+        [
+          "Financiamento (PNC)",
+          "2.800",
+          "3.000"
+        ],
+        [
+          "Capital Social",
+          "1.200",
+          "1.200"
+        ],
+        [
+          "Reservas de Lucro",
+          "740",
+          "150"
+        ],
+        [
+          "Total do Passivo + PL",
+          "5.685",
+          "5.320"
+        ],
+        [
+          "DRE 2020: Receita de Vendas",
+          "",
+          "4.800"
+        ],
+        [
+          "DRE 2020: (−) CMV",
+          "",
+          "(2.660)"
+        ],
+        [
+          "DRE 2020: (=) Lucro Bruto",
+          "",
+          "2.140"
+        ],
+        [
+          "DRE 2020: (−) Despesas Administrativas",
+          "",
+          "(1.200)"
+        ],
+        [
+          "DRE 2020: (−) Despesas de Vendas",
+          "",
+          "(1.000)"
+        ],
+        [
+          "DRE 2020: (−) Resultado Financeiro",
+          "",
+          "(550)"
+        ],
+        [
+          "DRE 2020: (=) Lucro Operacional",
+          "",
+          "(610)"
+        ],
+        [
+          "DRE 2020: (+) Outras Receitas",
+          "",
+          "20"
+        ],
+        [
+          "DRE 2020: (=) Prejuízo",
+          "",
+          "(590)"
+        ]
+      ]
+    },
+    "afterTableText": "Considerando exclusivamente essas informações e a NBC TG 03 (R2) – Demonstração dos Fluxos de Caixa, indique, respectivamente, os caixas gerados (+) ou consumidos (–) com os fornecedores e com os clientes de acordo com o método direto."
   },
   {
-    "number": 3,
     "question": "Determinada indústria definiu em seu estatuto a constituição da Reserva Estatutária de 10% do Lucro Líquido. No exercício de 2020, a indústria obteve R$ 890.000,00 de Lucro Líquido e os saldos anteriores das contas que compunham o Patrimônio Líquido eram: • Capital Social = R$ 4.800.000,00; • Reserva Estatutária = R$ 560.000,00; e, • Reserva Legal = R$ 950.000,00. Dessa forma, de acordo com o disposto na Lei nº 6.404/76, qual é o valor a ser contabilizado como Reserva Estatutária no período de 2020?",
     "options": {
       "A": "R$ 80.100,00",
@@ -39,7 +163,6 @@
     "explanation": "Como a Reserva Legal (R$ 950.000,00) está a apenas R$ 10.000,00 de atingir o limite de 20% do Capital Social (20% de R$ 4.800.000,00 = R$ 960.000,00), o art. 193 da Lei nº 6.404/76 só permite constituir mais R$ 10.000,00 de Reserva Legal no exercício, e não os 5% integrais do lucro. Assim, a base de cálculo da Reserva Estatutária passa a ser o lucro líquido menos essa parcela de reserva legal ainda constituível: R$ 890.000,00 − R$ 10.000,00 = R$ 880.000,00. Aplicando os 10% estatutários sobre essa base, a Reserva Estatutária do período é de R$ 88.000,00."
   },
   {
-    "number": 4,
     "question": "Segundo o regime de caixa, certa empresa apresentou um lucro líquido de R$ 330.000,00, em 2020. Durante este período, houve os seguintes fatos contábeis: • Os salários de dezembro de 2020, no valor de R$ 25.000,00, foram adiantados em novembro; • Serão pagas, em 2021, quando do vencimento do montante final, as despesas de juros no valor de R$ 7.000,00, já vencidos no exercício; • Foram pagos, em 2020, os aluguéis de R$ 11.300,00 referentes a janeiro de 2021; • Clientes adiantaram R$ 6.600,00 para a compra de insumos. Estima-se entregar os produtos finais em fevereiro de 2021; • As comissões de R$ 15.500,00 pagas em setembro de 2020 se referem a serviços a serem recebidos no exercício seguinte; • Do total das receitas de vendas recebidas em 2020, R$ 12.000,00 foram obtidas pelas vendas realizadas em 2019; e, • Parte dos salários de janeiro de 2021, no valor de R$ 8.000,00, foi adiantada em dezembro de 2020. Considerando tão somente essas informações, após os ajustes pelo Regime de Competência, o lucro líquido do exercício de 2020 passou a ser de:",
     "options": {
       "A": "R$ 300.600,00",
@@ -48,12 +171,11 @@
       "D": "R$ 341.600,00"
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "A",
-    "explanation": "Pelo regime de competência, as receitas devem ser reconhecidas quando ganhas (independentemente do recebimento) e as despesas quando incorridas (independentemente do pagamento), diferentemente do regime de caixa, que só registra o fluxo monetário. Assim, o lucro de caixa de R$ 330.000,00 precisa ser ajustado: excluem-se receitas recebidas antecipadamente ou pertencentes a outro exercício (adiantamento de clientes e vendas de 2019) e incluem-se despesas já incorridas mas ainda não pagas (juros vencidos), além dos demais itens que não pertencem à competência de 2020. O efeito líquido desses ajustes reduz o lucro para R$ 300.600,00, conforme a alternativa A."
+    "correctAnswer": "B",
+    "explanation": "Ajustes do lucro de caixa para a competência: juros vencidos e não pagos (−7.000); aluguel pago de janeiro/2021 (+11.300); adiantamento de clientes, receita ainda não ganha (−6.600); comissões pagas de serviços do exercício seguinte (+15.500); recebimento de vendas de 2019 (−12.000); salários de janeiro/2021 adiantados (+8.000). Os salários de dezembro adiantados em novembro pertencem a 2020 e não exigem ajuste.\nPor esse raciocínio, o lucro seria R$ 339.200,00, valor que não consta nas alternativas. O gabarito preliminar da banca indicou a alternativa B (R$ 316.600,00), que equivale a reduzir o lucro de caixa em R$ 13.400,00. Observação: este exame só tem gabarito preliminar publicado."
   },
   {
-    "number": 5,
-    "question": "Determinada empresa S.A. apresentou as seguintes movimentações obtidas na demonstração das mutações do patrimônio líquido: [dados da tabela]. Considerando exclusivamente tais informações e, ainda, a NBC TG 26 (R1) – Apresentação das Demonstrações Contábeis, o total do resultado abrangente do período é:",
+    "question": "Determinada empresa S.A. apresentou as seguintes movimentações obtidas na demonstração das mutações do patrimônio líquido:\n• Dividendos propostos e pagos no exercício: R$ 5.400,00\n• Perdas atuariais em planos de pensão com benefício definido: R$ 480,00\n• Constituição de reservas de lucro: R$ 780,00\n• Ações em tesouraria vendidas: R$ 600,00\n• Perdas em conversão de demonstrações contábeis para o exterior: R$ 270,00\n• Aumento de capital com reservas de capital: R$ 330,00\n• Ações em tesouraria adquiridas: R$ 70,00\n• Novas integralizações de capital: R$ 14.490,00\n• Dispêndios com emissões de ações: R$ 130,00\n• Lucro líquido do período: R$ 15.600,00\n• Receitas não realizadas com instrumentos financeiros: R$ 80,00\nConsiderando exclusivamente tais informações e, ainda, a NBC TG 26 (R1) – Apresentação das Demonstrações Contábeis, o total do resultado abrangente do período é:",
     "options": {
       "A": "R$ 14.800,00",
       "B": "R$ 14.850,00",
@@ -62,10 +184,9 @@
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "C",
-    "explanation": "O resultado abrangente total, conforme a NBC TG 26 (R1), corresponde à soma do lucro líquido do período com os demais componentes do resultado abrangente (como ajustes de avaliação patrimonial e outras variações reconhecidas diretamente no patrimônio líquido, sem transitar pelo resultado do exercício). Somando o lucro líquido às demais mutações patrimoniais evidenciadas na demonstração das mutações do patrimônio líquido que não decorrem de transações com os sócios, chega-se ao total de R$ 14.930,00, correspondente à alternativa C."
+    "explanation": "Resultado abrangente = lucro líquido + outros resultados abrangentes = 15.600 − perdas atuariais 480 − perdas de conversão 270 + ganhos não realizados com instrumentos financeiros 80 = R$ 14.930,00. Transações com sócios (dividendos, integralizações, ações em tesouraria, gastos com emissão) e movimentações entre contas do PL não fazem parte do resultado abrangente."
   },
   {
-    "number": 6,
     "question": "Certa empresa comercial enquadrada no Lucro Real realizou as seguintes transações em julho de 2021: - Compra de mercadorias à vista por R$ 25.000,00. Nesse valor, estão incluídos: ICMS à alíquota de 18%; PIS à alíquota de 1,65%; e, Cofins à alíquota de 7,6%. Destacado na nota a empresa pagou mais 8% de IPI; e, - Venda à vista no valor de R$ 70.000,00 de 80% das mercadorias adquiridas. Não havia estoques iniciais. Considerando apenas tais transações, o valor final do ICMS a recolher e o Lucro Bruto obtido por esta empresa, no mês de julho de 2021, são, respectivamente:",
     "options": {
       "A": "R$ 8.100,00 e R$ 34.775,00",
@@ -78,7 +199,6 @@
     "explanation": "O ICMS a recolher corresponde ao débito sobre as vendas menos o crédito sobre as compras: 18% de R$ 70.000,00 (R$ 12.600,00) menos 18% de R$ 25.000,00 (R$ 4.500,00), resultando em R$ 8.100,00. Para o Lucro Bruto, o custo das mercadorias compradas deve ser depurado dos tributos recuperáveis (ICMS, PIS e COFINS, não cumulativos no Lucro Real) e acrescido do IPI não recuperável pelo comércio, chegando a um custo de R$ 20.187,50 para o total adquirido, ou R$ 16.150,00 para os 80% vendidos. A receita líquida de vendas (R$ 70.000,00 menos ICMS, PIS e COFINS sobre a venda) é de R$ 50.925,00, de modo que o Lucro Bruto é R$ 50.925,00 − R$ 16.150,00 = R$ 34.775,00, confirmando a alternativa A."
   },
   {
-    "number": 7,
     "question": "Certa indústria detém um maquinário adquirido à vista e especializado na confecção de lingotes de alumínio utilizados no processo produtivo das unidades de estoque. No dia 26/04/2021, após estudos de viabilidade, a administração da indústria optou por comprar os lingotes de um fornecedor, colocando este maquinário especializado à venda. Este imobilizado estava, assim, reconhecido no Balanço Patrimonial: - Máquina: R$ 220.000,00; e, - Depreciação acumulada: R$ 30.000,00. Sabe-se que a estimativa de valor de venda desta máquina é de R$ 180.000,00. As despesas estimadas para se vender a máquina, incluindo vistoria e manutenção para facilitar a negociação, são de R$ 4.000,00. Considerando exclusivamente tais informações e a NBC TG 31 (R3) – Ativo não circulante mantido para venda e operação descontinuada, informe a conta e o valor que tal ativo deve ser reconhecido em 26/04/2021.",
     "options": {
       "A": "Ativo mantido para venda (AC) R$ 176.000,00",
@@ -91,7 +211,6 @@
     "explanation": "Pela NBC TG 31 (R3), um ativo não circulante mantido para venda deve ser reconhecido pelo menor valor entre o valor contábil e o valor justo menos as despesas de venda. O valor contábil líquido da máquina é R$ 220.000,00 − R$ 30.000,00 = R$ 190.000,00, enquanto o valor justo líquido das despesas de venda é R$ 180.000,00 − R$ 4.000,00 = R$ 176.000,00. Como R$ 176.000,00 é menor, a máquina deve ser reclassificada para o Ativo Circulante como 'Ativo mantido para venda' por esse valor, interrompendo sua depreciação, conforme a alternativa A."
   },
   {
-    "number": 8,
     "question": "Uma empresa S.A. captou recursos no mercado financeiro, via debêntures, no valor de R$ 40.000,00. Os investidores, por considerarem as debêntures vantajosas, pagaram um prêmio pelo título no valor de R$ 1.900,00 na data da emissão. A taxa de juros contratual dessa operação é de 12% ao ano, e os títulos serão resgatados por meio de um único pagamento de R$ 50.176,00 no final de dois anos. Considerando tais informações e, ainda, a NBC TG 08 (R1) – Custos de transação e prêmios na emissão de títulos e valores mobiliários, informe o lançamento contábil a ser feito pela empresa S.A. na data da captação dos recursos.",
     "options": {
       "A": "Débito Caixa (Ativo) R$ 41.900,00 / Crédito Debêntures (Passivo) R$ 40.000,00 / Crédito Reserva de Emissão de Debêntures (Patrimônio Líquido) R$ 1.900,00",
@@ -104,7 +223,6 @@
     "explanation": "Segundo a NBC TG 08 (R1), o prêmio recebido na emissão de debêntures não constitui receita nem reserva de patrimônio líquido, mas um passivo a ser apropriado ao resultado ao longo do prazo da dívida, reduzindo a despesa financeira efetiva. Assim, no recebimento dos R$ 41.900,00 (R$ 40.000,00 de valor nominal mais R$ 1.900,00 de prêmio), debita-se Caixa pelo total recebido, credita-se Debêntures (Passivo) pelo valor nominal de R$ 40.000,00 e credita-se Prêmios na Emissão de Debêntures a Apropriar (Passivo) pelos R$ 1.900,00, conforme a alternativa C."
   },
   {
-    "number": 9,
     "question": "No dia 01/11/2020, a empresa S.A. realizou uma aplicação financeira de R$ 75.000,00. Sabe-se que, após quatro meses, serão resgatados o capital e os juros. A taxa de juros compostos desta aplicação é de 1% a.m. Considerando exclusivamente essas informações, qual o lançamento contábil a ser feito pela empresa S.A., a fim de reconhecer a receita financeira ocorrida no ano de 2020?",
     "options": {
       "A": "Débito Juros a Apropriar (AC) / Crédito Receita Financeira (DRE) R$ 1.507,50",
@@ -117,7 +235,6 @@
     "explanation": "A aplicação de R$ 75.000,00 rende juros compostos de 1% ao mês, e a receita financeira do exercício de 2020 deve ser reconhecida pelo regime de competência, correspondendo apenas aos dois meses decorridos entre 01/11/2020 e 31/12/2020 (o resgate só ocorre após 4 meses, em 2021). O montante de juros ao final de dois meses é R$ 75.000,00 × (1,01² − 1) = R$ 75.000,00 × 0,0201 = R$ 1.507,50. Como o valor ainda não foi recebido, contabiliza-se um ativo (Juros a Apropriar) em contrapartida à Receita Financeira, conforme a alternativa A."
   },
   {
-    "number": 10,
     "question": "Em 28/12/2020, a Companhia A S.A. adquiriu um imóvel para ser utilizado como escritório de suas atividades administrativas. Esta compra ocorreu por meio de contrato, estabelecendo o pagamento de uma entrada em 28/12/2020 no valor de R$ 300.000,00, em dinheiro, e o restante financiado para pagamento em quatro prestações semestrais e consecutivas no valor de R$ 200.000,00/cada com juros embutidos neste valor. Sabe-se que a taxa de juros compostos envolvida na transação foi de 5% ao semestre e a primeira prestação deveria ser quitada seis meses após o pagamento da entrada. Considerando exclusivamente as informações apresentadas, bem como as Normas Brasileiras de Contabilidade NBC TG 12 – Ajuste a valor presente e NBC TG Estrutura Conceitual – Estrutura conceitual para relatório financeiro, assinale os lançamentos contábeis corretos no momento do reconhecimento initial das informações apresentadas anteriormente. Admita, ainda, que o exercício social da Companhia A S.A. ocorre de 01/01 a 31/12 a cada ano e que a instituição adota o ano comercial de 360 dias para o pagamento das prestações.",
     "options": {
       "A": "Débito: Imóveis (Ativo Não Circulante Imobilizado) R$ 1.009.190,10 / Débito: Juros a Apropriar (Passivo Circulante) R$ 28.117,91 / Débito: Juros a Apropriar (Passivo Não Circulante) R$ 62.691,99 / Crédito: Financiamento a Pagar (Passivo Circulante) R$ 400.000,00 / Crédito: Financiamento a Pagar (Passivo Não Circulante) R$ 400.000,00 / Crédito: Caixa (Ativo Circulante) R$ 300.000,00",
@@ -130,8 +247,7 @@
     "explanation": "O valor presente das quatro prestações semestrais de R$ 200.000,00 a 5% ao semestre é R$ 200.000,00 × [(1 − 1,05⁻⁴)/0,05] ≈ R$ 709.190,10; somado à entrada de R$ 300.000,00, o valor do imóvel a valor presente é R$ 1.009.190,10, conforme exige a NBC TG 12 – Ajuste a Valor Presente. Os juros embutidos totalizam R$ 800.000,00 − R$ 709.190,10 = R$ 90.809,90, os quais devem ser segregados entre passivo circulante (parcelas com vencimento em até 12 meses, R$ 28.117,91) e não circulante (parcelas após 12 meses, R$ 62.691,99), conforme a necessidade de classificação por prazo. Apenas a alternativa A realiza corretamente essa segregação."
   },
   {
-    "number": 11,
-    "question": "Uma determinada companhia apresentou o seguinte Balanço Patrimonial referente ao 2º trimestre/2021 (de 01/04/2021 a 30/06/2021): [dados do balanço]. Ao decorrer do 3º trimestre/2021 (de 01/07/2021 a 30/09/2021), a companhia: [eventos ocorridos]. Considerando exclusivamente as informações apresentadas e a Norma Brasileira de Contabilidade NBC TG 03 (R3) – Demonstração dos fluxos de caixa, assinale a alternativa que indica, respectivamente, o valor do Caixa Líquido Gerado pelas Atividades Operacionais e o valor do Caixa Líquido Consumido pelas Atividades de Investimento que deverão constar na Demonstração dos Fluxos de Caixa do 3º trimestre/2021. Desconsidere, ainda, qualquer incidência de tributos.",
+    "question": "Uma determinada companhia apresentou o seguinte Balanço Patrimonial referente ao 2º trimestre/2021 (encerrado em 30/06/2021):\n• Ativo Circulante R$ 2.008.000,00: Caixa R$ 1.910.000,00; Duplicatas a Receber R$ 8.000,00; Estoque de Mercadorias para Venda R$ 90.000,00.\n• Ativo Não Circulante – Imobilizado R$ 300.000,00: Imóveis R$ 331.500,00; (−) Depreciação Acumulada (R$ 31.500,00).\n• Ativo Total R$ 2.308.000,00.\n• Passivo Circulante R$ 108.000,00: Obrigações Sociais e Trabalhistas R$ 80.000,00; Contas a Pagar (energia elétrica, água e comunicação) R$ 28.000,00. Passivo Não Circulante R$ 0,00.\n• Patrimônio Líquido R$ 2.200.000,00: Capital Social Realizado R$ 1.800.000,00; Reservas de Lucros R$ 400.000,00.\nNo 3º trimestre/2021 (de 01/07/2021 a 30/09/2021), a companhia:\n• adquiriu, em dinheiro, um galpão de R$ 700.000,00, para uso em atividades operacionais de produção e armazenagem de mercadorias ao longo de vários anos;\n• adquiriu, em dinheiro, um lote por R$ 150.000,00, para valorização de capital a longo prazo, sem intenção de vendê-lo no curso ordinário dos negócios nem de ocupá-lo;\n• comprou mercadorias para venda por R$ 30.000,00, com pagamento pactuado para novembro/2021;\n• reconheceu R$ 151.500,00 em despesas operacionais: R$ 43.500,00 de depreciação, R$ 80.000,00 de pessoal e R$ 28.000,00 de energia elétrica, água e comunicação; e\n• reconheceu receita líquida de venda de mercadorias de R$ 120.000,00, sendo 70% recebidos em dinheiro no período e 30% a receber em novembro/2021.\nOutras informações: o estoque de mercadorias em 30/09/2021 é de R$ 45.000,00; e as despesas com pessoal, energia elétrica, água e comunicação do trimestre foram pagas, em dinheiro, no próprio período.\nDe acordo com a NBC TG 03 (R3), assinale o Caixa Líquido Gerado pelas Atividades Operacionais e o Caixa Líquido Consumido pelas Atividades de Investimento do 3º trimestre/2021, respectivamente. Desconsidere a incidência de tributos.",
     "options": {
       "A": "–24.000,00; –850.000,00",
       "B": "–24.000,00; –874.000,00",
@@ -140,10 +256,9 @@
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "A",
-    "explanation": "Pela NBC TG 03 (R3), o Caixa Líquido das Atividades Operacionais é apurado a partir do resultado operacional ajustado pelas variações do capital de giro (contas a receber, estoques, fornecedores etc.), enquanto o Caixa Líquido das Atividades de Investimento reflete os desembolsos e recebimentos relacionados a ativos não circulantes, como aquisições de imobilizado. Aplicando essas classificações aos saldos do Balanço do 2º trimestre/2021 e aos eventos ocorridos no 3º trimestre/2021, obtém-se um consumo líquido de R$ 24.000,00 nas atividades operacionais e de R$ 850.000,00 nas atividades de investimento, conforme a alternativa A."
+    "explanation": "Operacional: recebimento de clientes 70% × 120.000 = 84.000; pagamentos de pessoal 80.000 e de energia/água/comunicação 28.000 = 108.000. Caixa operacional = 84.000 − 108.000 = −24.000 (a compra de mercadorias foi a prazo e a depreciação não afeta o caixa).\nInvestimento: galpão (imobilizado) 700.000 + lote (propriedade para investimento) 150.000 = −850.000."
   },
   {
-    "number": 12,
     "question": "Analise as afirmativas a seguir: - Em setembro de 2021, a Sociedade Alfa S.A. comprou um imóvel residencial para ser ocupado por seus empregados durante a fase de colheita de suas lavouras. A intenção da entidade, após a colheita, seria manter esse imóvel para ser ocupado para fins de seu escritório administrativo e almoxarifado. Este imóvel foi comprado por R$ 320.000,00 com recursos do caixa. - Em setembro de 2021, a Sociedade Alfa S.A. se comprometeu a alienar algumas de suas máquinas colheitadeiras e, para tanto, estabeleceu um plano de venda para esses ativos e iniciou um programa firme para localizar comprador(es) e concluir o plano. As máquinas colheitadeiras constavam reconhecidas no imobilizado de Alfa ao valor contábil total de R$ 3.000.000,00 e já estavam disponíveis para venda imediata em suas condições atuais, quando Alfa se comprometeu a este plano de venda. Inclusive, a alienação foi considerada altamente provável ainda em 2021, conforme expectativas de mercado para esse tipo de ativo. O valor contábil total de R$ 3.000.000,00 das máquinas colheitadeiras foi considerado menor que o valor justo menos as despesas para a venda desses ativos. - Em setembro de 2021, a Sociedade Alfa S.A. adquiriu, com recursos do caixa, uma propriedade rural (lote de terra nua) pelo valor de R$ 800.000,00. No momento dessa aquisição, Alfa ainda não havia determinado se utilizaria a propriedade rural como propriedade ocupada por ela, ou para venda a curto prazo no curso ordinário do negócio. Considerando exclusivamente as informações apresentadas, bem como as Normas Brasileiras de Contabilidade NBC TG 16 (R2) – Estoques, NBC TG 28 (R4) – Propriedade para investimento, NBC TG 27 (R4) – Ativo imobilizado e NBC TG 31 (R4) – Ativo não circulante mantido para venda e operação descontinuada, quando a Sociedade Alfa S.A. comprou o imóvel residencial, se comprometeu a alienar as máquinas colheitadeiras e, ainda, comprou a propriedade rural, ela deveria realizar os seguintes lançamentos contábeis para reconhecimento das operações apresentadas:",
     "options": {
       "A": "Débito: Imóvel Residencial – Investimentos (Ativo Não Circulante) 320.000,00 / Débito: Máquinas Colheitadeiras – Ativos Não Circulantes Mantidos para Venda (Ativo Não Circulante) 3.000.000,00 / Débito: Propriedade Rural – Ativo Realizável a Longo Prazo (Ativo Não Circulante) 800.000,00 / Crédito: Máquinas Colheitadeiras – Imobilizado (Ativo Não Circulante) 3.000.000,00 / Crédito: Caixa (Ativo Circulante) 1.120.000,00",
@@ -156,7 +271,6 @@
     "explanation": "O imóvel residencial destinado a uso próprio (escritório/almoxarifado) da entidade não é propriedade para investimento, mas sim Imobilizado (Ativo Não Circulante), pois é ocupado pela própria entidade. As máquinas colheitadeiras, com plano de venda firme, disponibilidade imediata e venda altamente provável dentro de um ano, atendem aos critérios da NBC TG 31 para reclassificação como Ativo Circulante Mantido para Venda, permanecendo pelo valor contábil de R$ 3.000.000,00, já que este é inferior ao valor justo líquido das despesas de venda. Já a propriedade rural cuja destinação futura (uso próprio ou venda) ainda não foi definida deve ser classificada como Propriedade para Investimento (Ativo Não Circulante), conforme a NBC TG 28 — combinação que só a alternativa D reproduz corretamente, com a baixa do custo das máquinas do Imobilizado e o desembolso de caixa de R$ 1.120.000,00 (R$ 320.000,00 + R$ 800.000,00)."
   },
   {
-    "number": 13,
     "question": "Considere que no andamento do encerramento do Balanço Patrimonial, em 31/12/2021, a Sociedade A.S.A. tenha um ativo individual utilizado no processo de fabricação de seus produtos. Sabe-se, ainda, que esse ativo não sofreu qualquer tipo de reavaliação e está reconhecido no patrimônio da Sociedade A.S.A. ao valor contábil de R$ 600.000,00. Considerando fatores adversos, admita que, no decorrer do ano 2021, a Sociedade A.S.A. observou que o valor desse ativo diminuiu significativamente, mais do que o esperado como resultado da passagem do tempo, ou do seu uso normal, impactando negativamente a produtividade futura esperada desse ativo, que não seria alcançada. Diante desse cenário, a Sociedade A.S.A. estima que, considerando as expectativas de mercado, os valores projetados dos fluxos de caixa futuros anuais esperados – líquidos de despesas de alienação – para esse ativo em 2022 e 2023 sejam R$ 230.000,00 e R$ 160.000,00, respectivamente. Outras informações: – a Sociedade A.S.A. entende que não há razões para acreditar que o valor em uso desse ativo exceda materialmente seu valor justo líquido de despesas de alienação e, além disso, considera que o seu valor residual será zero ao final de 2023 (final de sua vida útil remanescente); e, – a Sociedade A.S.A. deliberou por mensurar o valor justo do ativo com base nas expectativas de mercado, considerando o valor presente dos fluxos de caixa futuros anuais esperados líquidos de despesas de alienação. De acordo com as informações apresentadas e a Norma Brasileira de Contabilidade NBC TG 01 (R4) – Redução ao valor recuperável de ativos, assinale o valor contábil que a Sociedade A.S.A. deverá registrar o ativo no Balanço Patrimonial a ser encerrado em 31/12/2021, para que este não exceda o seu valor de recuperação. Admita, ainda, que a taxa de desconto que reflete as avaliações de mercado sobre o valor do dinheiro no tempo e dos riscos específicos do ativo seja de 3% ao ano.",
     "options": {
       "A": "R$ 210.000,00",
@@ -169,7 +283,6 @@
     "explanation": "Pela NBC TG 01 (R4), o valor recuperável de um ativo é o maior entre o valor justo líquido de despesas de venda e o valor em uso (valor presente dos fluxos de caixa futuros esperados). Como o valor justo não excede materialmente o valor em uso, calcula-se este último trazendo a valor presente os fluxos de R$ 230.000,00 e R$ 160.000,00 à taxa de 3% ao ano: R$ 230.000,00/1,03 + R$ 160.000,00/1,03² = R$ 223.300,97 + R$ 150.815,35 = R$ 374.116,32. Como esse valor recuperável é inferior ao valor contábil de R$ 600.000,00, deve ser reconhecida uma perda por desvalorização, reduzindo o ativo para R$ 374.116,32 no Balanço, conforme a alternativa C."
   },
   {
-    "number": 14,
     "question": "A Companhia Gama S.A. tem o controle individual de 80% da participação na sociedade Beta e sabe-se que a participação dos não controladores no Patrimônio Líquido de Beta corresponde a 20%. No encerramento do exercício referente ao 3º trimestre/2021 (de 01/07/2021 a 30/09/2021), os relatórios obtidos na Companhia Gama e sociedade Beta apontavam as seguintes informações: - Patrimônio Líquido de Beta já ajustado com o lucro líquido do 3º trimestre/2021...... R$ 20.000.000,00 - Receita Líquida obtida com a venda de estoques de mercadorias para Gama no 3º trimestre/2021...... R$ 8.000.000,00 - Margem de lucro obtida por Beta na venda de estoques de mercadorias para Gama no 3º trimestre/2021...... 33% Outras informações obtidas mediante o encerramento do exercício referente ao 3º trimestre/2021, antes da Equivalência Patrimonial: – valor do investimento em Beta registrado no Balanço Patrimonial de Gama encerrado em 30/06/2021: R$ 12.000.000,00; – Gama vendeu, a terceiros, 40% do total de estoques de mercadorias que foram adquiridos de Beta. O restante dos estoques de mercadorias adquiridos de Beta ainda constava registrado em Gama; e, – as informações apresentadas foram as únicas que impactaram em mutações no Patrimônio Líquido de Beta. De acordo com as informações apresentadas e a Norma Brasileira de Contabilidade NBC TG 18 (R3) – Investimento em coligada, em controlada e em empreendimento controlado em conjunto, assinale o valor do Resultado da Equivalência Patrimonial apurado por Gama em relação ao seu investimento em Beta no encerramento do exercício de 01/07/2021 a 30/09/2021. Admita, ainda, que não há qualquer tipo de ágio envolvido na questão e que as informações evidenciadas são as únicas relevantes para apuração do resultado do exercício. Desconsidere a incidência de tributos.",
     "options": {
       "A": "R$ 1.584.000,00",
@@ -178,12 +291,11 @@
       "D": "R$ 4.000.000,00"
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "A",
-    "explanation": "Pela NBC TG 18 (R3), o resultado de equivalência patrimonial corresponde à participação da investidora (80%) na variação do patrimônio líquido da investida no período, deduzida da parcela do lucro intercompany ainda não realizado. Como Gama ainda mantém em estoque 60% das mercadorias adquiridas de Beta (só revendeu 40% a terceiros), e a margem de lucro de Beta nessa venda foi de 33% sobre a receita de R$ 8.000.000,00 (R$ 2.640.000,00 de lucro total), há um lucro não realizado de R$ 1.584.000,00 embutido no estoque de Gama que deve ser eliminado do resultado de equivalência antes de seu reconhecimento por Gama. Combinando a participação de Gama no resultado de Beta no trimestre com essa eliminação de lucros não realizados, chega-se ao valor de R$ 1.584.000,00 apurado como Resultado de Equivalência Patrimonial, conforme a alternativa A."
+    "correctAnswer": "B",
+    "explanation": "O investimento de R$ 12.000.000,00 em 30/06 corresponde a 80% de um PL de R$ 15.000.000,00, logo o lucro de Beta no trimestre foi de R$ 5.000.000,00 (PL final de 20.000.000). A participação de Gama no lucro é 80% × 5.000.000 = 4.000.000.\nLucro não realizado: 8.000.000 × 33% = 2.640.000, dos quais 60% ainda estão no estoque de Gama = 1.584.000. Na controladora, o lucro não realizado de operações com a controlada é eliminado integralmente: 4.000.000 − 1.584.000 = R$ 2.416.000,00."
   },
   {
-    "number": 15,
-    "question": "Considere os seguintes saldos das contas referentes a uma sociedade empresária brasileira, cuja moeda funcional é o Real (R$), sendo constituída por uma empresa norte-americana em 03/01/2020: [dados da tabela]. Considerando tão somente as informações apresentadas e o disposto na NBC TG 02 (R3) – Efeitos das mudanças nas taxas de câmbio e conversão de demonstrações contábeis, analise as afirmativas a seguir. I. O total dos Ativos Monetários após a Conversão é de US$ 9.341,43. II. O total dos Passivos Monetários após a Conversão é de US$ 2.335,36. III. O total dos Ativos não Monetários após a Conversão é de US$ 39.320,49. IV. Não há Passivos não Monetários. V. O Ajuste de Conversão corresponde a US$ 24.588,75. Está correto o que se afirma apenas em",
+    "question": "Considere os seguintes saldos das contas de uma sociedade empresária brasileira, cuja moeda funcional é o Real (R$), constituída por uma empresa norte-americana em 03/01/2020:",
     "options": {
       "A": "II e IV.",
       "B": "III e V.",
@@ -191,12 +303,118 @@
       "D": "I, III e IV."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "B",
-    "explanation": "Pela NBC TG 02 (R3), os itens monetários (caixa, contas a receber/pagar) devem ser convertidos pela taxa de câmbio da data do balanço, enquanto os itens não monetários (como imobilizado e estoques mensurados ao custo histórico) são convertidos pela taxa da data da transação original. Aplicando essas regras aos saldos apresentados, confirma-se que o total dos Ativos não Monetários após a conversão é de US$ 39.320,49 (afirmativa III) e que o Ajuste de Conversão acumulado corresponde a US$ 24.588,75 (afirmativa V), enquanto os demais totais apresentados nas afirmativas I, II e IV não conferem com os valores obtidos a partir das taxas aplicadas, tornando correta apenas a combinação da alternativa B."
+    "correctAnswer": "D",
+    "explanation": "Pela NBC TG 02, na conversão os itens monetários usam a taxa de fechamento (R$ 4,2820) e os não monetários mensurados ao custo histórico usam a taxa da data da transação. IV é verdadeira: todos os passivos (fornecedores e financiamentos) são monetários. II é falsa: os passivos monetários somam R$ 30.000,00, ou US$ 7.006,07 (o valor da afirmativa, US$ 2.335,36, corresponde apenas aos fornecedores).\nO gabarito preliminar da banca considerou corretas I, III e IV (alternativa D). Os valores das afirmativas I e III não se reproduzem diretamente com os saldos da tabela (I corresponde a R$ 40.000,00 ÷ 4,2820). Observação: este exame só tem gabarito preliminar publicado.",
+    "table": {
+      "headers": [
+        [
+          "Conta",
+          "Saldo (R$)",
+          "Informação"
+        ]
+      ],
+      "rows": [
+        [
+          "Caixa",
+          "20.000,00",
+          ""
+        ],
+        [
+          "Bancos",
+          "40.000,00",
+          ""
+        ],
+        [
+          "Clientes",
+          "60.000,00",
+          ""
+        ],
+        [
+          "Estoques",
+          "85.000,00",
+          "Adquirido em 10/01"
+        ],
+        [
+          "Imóveis",
+          "145.000,00",
+          "Adquirido em 20/01"
+        ],
+        [
+          "Fornecedores",
+          "10.000,00",
+          ""
+        ],
+        [
+          "Financiamentos",
+          "20.000,00",
+          ""
+        ],
+        [
+          "Capital Social",
+          "200.000,00",
+          "Integralizado em 03/01"
+        ],
+        [
+          "Lucros Acumulados",
+          "120.000,00",
+          ""
+        ],
+        [
+          "Receita de Vendas",
+          "450.000,00",
+          ""
+        ],
+        [
+          "CMV",
+          "210.000,00",
+          ""
+        ],
+        [
+          "Despesas Gerais",
+          "170.000,00",
+          ""
+        ],
+        [
+          "Tributos sobre o Lucro",
+          "20.000,00",
+          ""
+        ],
+        [
+          "Lucro do Exercício",
+          "50.000,00",
+          ""
+        ],
+        [
+          "Cotação US$ 1,00 em 03/01/2020",
+          "R$ 4,0669",
+          ""
+        ],
+        [
+          "Cotação US$ 1,00 em 10/01/2020",
+          "R$ 4,0960",
+          ""
+        ],
+        [
+          "Cotação US$ 1,00 em 20/01/2020",
+          "R$ 4,1898",
+          ""
+        ],
+        [
+          "Cotação US$ 1,00 em 31/01/2020",
+          "R$ 4,2820",
+          ""
+        ],
+        [
+          "Cotação média mensal",
+          "R$ 4,1473",
+          ""
+        ]
+      ]
+    },
+    "afterTableText": "Considerando tão somente as informações apresentadas e o disposto na NBC TG 02 (R3) – Efeitos das mudanças nas taxas de câmbio e conversão de demonstrações contábeis, analise as afirmativas a seguir.\nI. O total dos Ativos Monetários após a Conversão é de US$ 9.341,43.\nII. O total dos Passivos Monetários após a Conversão é de US$ 2.335,36.\nIII. O total dos Ativos não Monetários após a Conversão é de US$ 39.320,49.\nIV. Não há Passivos não Monetários.\nV. O Ajuste de Conversão corresponde a US$ 24.588,75.\nEstá correto o que se afirma apenas em"
   },
   {
-    "number": 16,
-    "question": "Uma empresa brasileira, cuja moeda funcional é o Real (R$), possui investimento significativo em uma instituição nos Estados Unidos da América (EUA), cuja moeda funcional é o dólar americano (US$); as atividades se iniciaram em 02/04/2020. O Balanço dessa empresa apresentou, em 31/12/2020, os seguintes saldos em dólar americano (US$): [dados do balanço]. Outras informações: [informações adicionais]. Considerando exclusivamente as informações apresentadas e o disposto na NBC TG 02 (R3) – Efeitos das mudanças nas taxas de câmbio e conversão das demonstrações contábeis, é correto afirmar que:",
+    "question": "Uma empresa brasileira, cuja moeda funcional é o Real (R$), possui investimento significativo em uma instituição nos Estados Unidos (EUA), cuja moeda funcional é o dólar americano (US$); as atividades se iniciaram em 02/04/2020. O Balanço Patrimonial da investida em 31/12/2020 (período de 01/04/2020 a 31/12/2020, em US$) era:\n• Ativo Circulante: Bancos Conta Movimento 20.000,00; Estoques 40.000,00; Clientes 30.000,00.\n• Ativo Não Circulante: Investimentos 55.000,00; Imobilizado 110.000,00.\n• Total do Ativo: 255.000,00.\n• Passivo Circulante: Fornecedores 45.000,00; Contas a Pagar 25.000,00; Salários a Pagar 20.000,00.\n• Patrimônio Líquido: Capital Social 150.000,00; Lucros Acumulados 15.000,00.\n• Total do Passivo: 255.000,00.\nOutras informações: o Capital Social foi integralizado em 02/04/2020, em dólar; estoques, imobilizado e investimentos foram adquiridos em 20/04/2020; não houve flutuações significativas do câmbio, e o resultado foi gerado uniformemente ao longo do período; o lucro já consta em Lucros Acumulados.\nTaxas de câmbio (R$ por US$): 02/04/2020 – 5,2533; 20/04/2020 – 5,3168; 31/12/2020 – 5,1935; média do período – 5,2513.\nDe acordo com a NBC TG 02 (R3), é correto afirmar que:",
     "options": {
       "A": "O valor do Ativo Total após a Conversão corresponde a R$ 1.334.179,50.",
       "B": "O valor do Ajuste Acumulado de Conversão corresponde a (R$ 9.837,00).",
@@ -205,11 +423,10 @@
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "B",
-    "explanation": "Conforme a NBC TG 02 (R3), na conversão das demonstrações de uma investida no exterior, os ativos e passivos são convertidos pela taxa de câmbio de fechamento, as contas de resultado pela taxa média ou histórica, e a diferença resultante é registrada como Ajuste Acumulado de Conversão diretamente no Patrimônio Líquido (sem transitar pelo resultado). Aplicando as taxas de câmbio informadas aos saldos do Balanço em dólares de 31/12/2020, a diferença entre a variação do Patrimônio Líquido pela taxa histórica e pela taxa de fechamento gera um Ajuste Acumulado de Conversão negativo de R$ (9.837,00), conforme a alternativa B."
+    "explanation": "Ativos e passivos usam a taxa de fechamento: ativo 255.000 × 5,1935 = 1.324.342,50; passivo 90.000 × 5,1935 = 467.415,00. O capital usa a taxa histórica (150.000 × 5,2533 = 787.995,00) e o lucro usa a taxa média (15.000 × 5,2513 = 78.769,50).\nAjuste acumulado de conversão = (1.324.342,50 − 467.415,00) − (787.995,00 + 78.769,50) = −R$ 9.837,00.\nObservação: o PL total convertido, já com o ajuste, também é R$ 856.927,50 (valor da alternativa C). O gabarito preliminar indicou B."
   },
   {
-    "number": 17,
-    "question": "Uma sociedade empresária brasileira, cuja moeda funcional é o Real (R$), realizou um empréstimo no valor de £ 50.000 em uma instituição financeira localizada na Europa, cuja moeda funcional é o Euro (£), em 31/03/2021, e o pagamento ocorreu em 30/04/2021, um mês após a contratação em uma única parcela. Nesse período, considere que a cotação foi a seguinte: [tabela de câmbio]. Para registrar a operação desde a contratação até a sua liquidação foram realizados os seguintes lançamentos: [lançamentos contábeis]. Considerando exclusivamente as informações apresentadas e o disposto na NBC TG 02 (R3) – Efeitos das mudanças das taxas de câmbio e conversão das demonstrações contábeis, é correto afirmar que os lançamentos estão",
+    "question": "Uma sociedade empresária brasileira, cuja moeda funcional é o Real (R$), realizou um empréstimo de € 50.000 em uma instituição financeira localizada na Europa, cuja moeda funcional é o Euro (€), em 31/03/2021. O pagamento ocorreu em 30/04/2021, em parcela única. Cotações do euro: 31/03/2021 – R$ 6,6046; 30/04/2021 – R$ 6,5337; 31/05/2021 – R$ 6,3780.\nPara registrar a operação foram feitos os seguintes lançamentos:\n1) D – Bancos c/ Movimento / C – Empréstimos em Moeda Estrangeira: R$ 330.230,00\n2) D – Empréstimos em Moeda Estrangeira / C – Variação Cambial Ativa: R$ 3.545,00\n3) D – Empréstimos em Moeda Estrangeira / C – Bancos c/ Movimento: R$ 326.685,00\nDe acordo com a NBC TG 02 (R3), é correto afirmar que os lançamentos estão",
     "options": {
       "A": "incorretos, pois a diferença cambial foi apropriada ao valor dos empréstimos.",
       "B": "corretos, porque demonstram com fidedignidade os efeitos econômicos da transação.",
@@ -218,11 +435,10 @@
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "B",
-    "explanation": "Pela NBC TG 02 (R3), as variações cambiais sobre itens monetários em moeda estrangeira devem ser reconhecidas como receita ou despesa financeira no resultado do período em que ocorrem, e não incorporadas ao valor do passivo (empréstimo), nem tratadas como se a moeda estrangeira fosse a moeda funcional da entidade brasileira. Os lançamentos descritos reconhecem o empréstimo pela taxa de contratação e a variação cambial entre a contratação (31/03) e a liquidação (30/04) como resultado financeiro do período, refletindo fidedignamente os efeitos econômicos da transação, o que torna corretos os lançamentos, conforme a alternativa B."
+    "explanation": "Contratação: 50.000 × 6,6046 = R$ 330.230,00. Liquidação: 50.000 × 6,5337 = R$ 326.685,00. A queda do euro reduziu a dívida em R$ 3.545,00, reconhecidos como variação cambial ativa no resultado. Os três lançamentos estão corretos e refletem fielmente a transação."
   },
   {
-    "number": 18,
-    "question": "A Berlu é uma empresa que produz caixas. Ao contador sênior da empresa foi solicitada a estimativa do resultado operacional para 2021, considerando os mesmos dados do ano anterior (2020). O nível de utilização da capacidade do orçamento general dos custos indiretos fixos é de 90.000 unidades (900 horas x 100 unidades por hora). Sabe-se que a empresa distribui a variação no volume de produção para o custo de produtos vendidos. Os dados a seguir são para o ano findo em 31 de dezembro de 2021: - Estoque inicial de 1º de janeiro de 2021 = 5.000 unidades; - Estoque Final em 31 de dezembro de 2021 = 15.000 unidades; - Vendas de 2021 = 70.000 unidades; - Preço de venda = R$ 15,00; - Custo Variável por Unidade, incluindo materiais diretos = R$ 4,00 por unidade; - Despesa Variável por unidade vendida = R$ 1,00 por unidade vendida; - Custos Indiretos Fixos = R$ 270.000,00; - Horas-máquina do Nível do Denominador = 900 horas; - Taxa-Padrão de Produção = 100 unidades por hora-máquina; e, - Despesas Fixas = R$ 50.000,00. Considere que os custos-padrão por unidade sejam os mesmo para unidades no estoque inicial e unidades produzidas durante o ano, e, ainda, que não há variação de preço, de eficiência ou de orçamento. Com base nas informações apresentadas, o resultado operacional da Berlu, em 2021, pelo método de custeio por absorção, é:",
+    "question": "A Berlu é uma empresa que produz caixas. Ao contador sênior da empresa foi solicitada a estimativa do resultado operacional para 2021, considerando os mesmos dados do ano anterior (2020). O nível de utilização da capacidade do orçamento geral dos custos indiretos fixos é de 90.000 unidades (900 horas x 100 unidades por hora). Sabe-se que a empresa distribui a variação no volume de produção para o custo de produtos vendidos. Os dados a seguir são para o ano findo em 31 de dezembro de 2021: - Estoque inicial de 1º de janeiro de 2021 = 5.000 unidades; - Estoque Final em 31 de dezembro de 2021 = 15.000 unidades; - Vendas de 2021 = 70.000 unidades; - Preço de venda = R$ 15,00; - Custo Variável por Unidade, incluindo materiais diretos = R$ 4,00 por unidade; - Despesa Variável por unidade vendida = R$ 1,00 por unidade vendida; - Custos Indiretos Fixos = R$ 270.000,00; - Horas-máquina do Nível do Denominador = 900 horas; - Taxa-Padrão de Produção = 100 unidades por hora-máquina; e, - Despesas Fixas = R$ 50.000,00. Considere que os custos-padrão por unidade sejam os mesmo para unidades no estoque inicial e unidades produzidas durante o ano, e, ainda, que não há variação de preço, de eficiência ou de orçamento. Com base nas informações apresentadas, o resultado operacional da Berlu, em 2021, pelo método de custeio por absorção, é:",
     "options": {
       "A": "R$ 330.000,00",
       "B": "R$ 360.000,00",
@@ -230,38 +446,35 @@
       "D": "R$ 420.000,00"
     },
     "discipline": "Contabilidade de Custos",
+    "correctAnswer": "B",
+    "explanation": "Produção = vendas 70.000 + estoque final 15.000 − estoque inicial 5.000 = 80.000 unidades. Taxa fixa padrão = 270.000 ÷ 90.000 = R$ 3,00; custo padrão unitário = 4 + 3 = R$ 7,00.\nReceita 70.000 × 15 = 1.050.000. CPV padrão 70.000 × 7 = 490.000 + variação de volume desfavorável (90.000 − 80.000) × 3 = 30.000 → CPV 520.000. Lucro bruto 530.000 − despesas variáveis 70.000 − despesas fixas 50.000 = R$ 410.000,00."
+  },
+  {
+    "question": "O sistema de custeio variável oferece muitas informações úteis e relevantes para a tomada de decisão. Adotando este sistema, observou-se, em uma empresa, que a quantidade que iguala o custo total à receita total é de 300 unidades. O custo total (incluindo o custo fixo) para a referida quantidade equivale a R$ 600.000,00. O preço de venda representa uma margem de 60% sobre o custo variável unitário. Não há despesas fixas e variáveis. Considerando o sistema de custeio variável e o mesmo valor para o custo fixo, o resultado operacional antes do imposto de renda para a venda de 500 unidades será de:",
+    "options": {
+      "A": "R$ 150.000,00",
+      "B": "R$ 375.000,00",
+      "C": "R$ 500.000,00",
+      "D": "R$ 600.000,00"
+    },
+    "discipline": "Contabilidade de Custos",
     "correctAnswer": "A",
-    "explanation": "Pelo custeio por absorção, o custo fixo de produção é aplicado aos produtos com base na taxa-padrão de R$ 3,00 por unidade (R$ 270.000,00 ÷ 90.000 unidades do nível denominador). Como a produção real do período (calculada por vendas + estoque final − estoque inicial = 70.000 + 15.000 − 5.000 = 80.000 unidades) ficou abaixo do nível denominador de 90.000 unidades, surge uma variação de volume desfavorável de R$ 30.000,00 [(90.000−80.000) × R$ 3,00], que a empresa lança no Custo dos Produtos Vendidos. Considerando a receita de vendas, o custo padrão das unidades vendidas, essa variação desfavorável e as despesas variáveis e fixas do período, o resultado operacional apurado pelo custeio por absorção é de R$ 330.000,00, conforme a alternativa A."
+    "explanation": "No ponto de equilíbrio, receita = custo total = 600.000 → preço = 600.000 ÷ 300 = R$ 2.000,00. Preço = 1,6 × custo variável → custo variável = R$ 1.250,00. Custo fixo = 600.000 − 300 × 1.250 = 225.000.\nCom 500 unidades: margem de contribuição 500 × 750 = 375.000 − 225.000 = R$ 150.000,00."
   },
   {
-    "number": 19,
-    "question": "A empresa ABC produz e vende o produto X. Em determinado período, a empresa produziu 4.000 unidades e vendeu 3.000 unidades. O preço de venda unitário é de R$ 50,00. Os custos e despesas variáveis unitários são de R$ 20,00. Os custos e despesas fixos totalizam R$ 60.000,00. Com base nessas informações, o lucro operacional líquido pelo custeio por absorção e pelo custeio variável são, respectivamente:",
+    "question": "Com a seca intensa no ano de 2021, há uma diminuição da oferta de energia para residências e indústrias. Identificando uma oportunidade de mercado, pretende-se investir na fabricação e venda de placas solares. Considere que o salário médio equivale a R$ 1.100,00 e os encargos equivalem ao mesmo valor (100%) e, ainda, que cada funcionário trabalha o equivalente a 220 horas mensais. Para fabricar uma placa solar, gastam-se dez horas de trabalho produtivo de um funcionário. Os custos com materiais diretos para fabricar uma unidade são de R$ 200,00. Considere, também, que não ocorrerão outros custos. É correto afirmar que o custo total unitário será de:",
     "options": {
-      "A": "R$ 30.000,00 e R$ 30.000,00",
-      "B": "R$ 30.000,00 e R$ 45.000,00",
-      "C": "R$ 45.000,00 e R$ 30.000,00",
-      "D": "R$ 45.000,00 e R$ 45.000,00"
+      "A": "R$ 205,00",
+      "B": "R$ 210,00",
+      "C": "R$ 250,00",
+      "D": "R$ 300,00"
     },
     "discipline": "Contabilidade de Custos",
-    "correctAnswer": "C",
-    "explanation": "No custeio por absorção, o custo fixo de produção (R$ 60.000,00) é rateado pelas 4.000 unidades produzidas (R$ 15,00/unidade), compondo um custo unitário de R$ 35,00 (R$ 20,00 variável + R$ 15,00 fixo); como apenas 3.000 unidades foram vendidas, o lucro é (R$ 50,00 − R$ 35,00) × 3.000 = R$ 45.000,00. No custeio variável, os custos fixos são tratados integralmente como despesa do período: a margem de contribuição é (R$ 50,00 − R$ 20,00) × 3.000 = R$ 90.000,00, da qual se deduzem os R$ 60.000,00 fixos, resultando em R$ 30.000,00 de lucro. A diferença de R$ 15.000,00 entre os dois métodos corresponde ao custo fixo retido nas 1.000 unidades do estoque final, confirmando a alternativa C."
+    "correctAnswer": "D",
+    "explanation": "Custo da hora = (1.100 + 1.100) ÷ 220 = R$ 10,00. Mão de obra por placa = 10 h × 10 = R$ 100,00. Custo unitário = 100 + 200 de materiais = R$ 300,00."
   },
   {
-    "number": 20,
-    "question": "Uma empresa industrial fabrica dois produtos: A e B. No mês de janeiro, foram produzidas 1.000 unidades de A e 2.000 unidades de B. Os custos indiretos de fabricação totalizaram R$ 60.000,00. A empresa utiliza o custo da mão de obra direta como base de rateio. Os custos da mão de obra direta foram de R$ 20.000,00 para o produto A e R$ 30.000,00 para o produto B. O custo primário do produto A é de R$ 50.000,00. Com base nessas informações, o custo total do produto A é:",
-    "options": {
-      "A": "R$ 54.000,00",
-      "B": "R$ 64.000,00",
-      "C": "R$ 74.000,00",
-      "D": "R$ 84.000,00"
-    },
-    "discipline": "Contabilidade de Custos",
-    "correctAnswer": "C",
-    "explanation": "O custo primário do produto A (R$ 50.000,00) já inclui a mão de obra direta de R$ 20.000,00, restando R$ 30.000,00 de matéria-prima direta. O rateio dos Custos Indiretos de Fabricação (R$ 60.000,00) com base na mão de obra direta total (R$ 20.000,00 + R$ 30.000,00 = R$ 50.000,00) gera uma taxa de R$ 1,20 por real de mão de obra direta; aplicada aos R$ 20.000,00 do produto A, resulta em R$ 24.000,00 de CIF alocado. Somando ao custo primário, o custo total do produto A é R$ 50.000,00 + R$ 24.000,00 = R$ 74.000,00, conforme a alternativa C."
-  },
-  {
-    "number": 21,
-    "question": "Azulejos Limaco, um modesto distribuidor de azulejos de mármore, determina as três principais atividades e grupos de custos: de pedido; recebimento/armazenagem; e, despachos. Considere que a empresa registrou os seguintes detalhes para 2020: [dados da tabela]. Considere que a Azulejos Limaco compra de seus fornecedores 100 mil azulejos de mármore a um custo médio de R$ 4,00 por azulejo e os vende para os varejistas a um preço médio de R$ 10,00 por azulejo. Considere, ainda, que a empresa não tem custos fixos. Para 2021, os compradores estão exigindo um desconto de 5% e os fornecedores dispostos a conceder 2% de desconto. A Azulejos Limaco espera vender a mesma quantidade de azulejos de mármore. Se todas as demais informações de custos e direcionadores permanecerem as mesmas, ao atender as exigências dos consumidores e aceitar o desconto dos fornecedores, o resultado operacional será de:",
+    "question": "Azulejos Limaco, um modesto distribuidor de azulejos de mármore, determina três principais atividades e grupos de custos: de pedido; recebimento/armazenagem; e despachos. A empresa registrou os seguintes dados para 2020:",
     "options": {
       "A": "R$ 556.100,00",
       "B": "R$ 558.200,00",
@@ -270,36 +483,64 @@
     },
     "discipline": "Contabilidade de Custos",
     "correctAnswer": "A",
-    "explanation": "No custeio ABC, os custos das atividades de pedido, recebimento/armazenagem e despachos são direcionados aos produtos conforme o consumo de cada direcionador de custo, e não simplesmente rateados pelo volume de vendas. Reduzindo o preço de venda em 5% (exigência dos compradores) e o custo de compra em 2% (desconto dos fornecedores), mas mantendo o mesmo volume de vendas e os mesmos custos das atividades e direcionadores, o novo resultado operacional apurado com base nos custos da Azulejos Limaco é de R$ 556.100,00, conforme a alternativa A."
+    "explanation": "Receita 2021: 100.000 × R$ 10,00 × 0,95 = 950.000. Custo das mercadorias: 100.000 × R$ 4,00 × 0,98 = 392.000. Custos das atividades: 50 × 10 + 100 × 5 + 60 × 15 = 1.900.\nResultado operacional = 950.000 − 392.000 − 1.900 = R$ 556.100,00.",
+    "table": {
+      "headers": [
+        [
+          "Atividade",
+          "Direcionador de custo",
+          "Quantidade",
+          "Custo unitário do direcionador"
+        ]
+      ],
+      "rows": [
+        [
+          "Fazendo e pagando os pedidos de azulejos",
+          "Número de pedidos",
+          "50",
+          "R$ 10,00 por pedido"
+        ],
+        [
+          "Recebimento e armazenagem",
+          "Cargas movimentadas",
+          "100",
+          "R$ 5,00 por carga"
+        ],
+        [
+          "Envio dos azulejos para os varejistas",
+          "Número de despachos",
+          "60",
+          "R$ 15,00 por envio"
+        ]
+      ]
+    },
+    "afterTableText": "A empresa compra de seus fornecedores 100 mil azulejos a um custo médio de R$ 4,00 por azulejo e os vende aos varejistas a um preço médio de R$ 10,00 por azulejo, sem custos fixos. Para 2021, os compradores estão exigindo um desconto de 5% e os fornecedores estão dispostos a conceder 2% de desconto. A empresa espera vender a mesma quantidade, e as demais informações de custos e direcionadores permanecem as mesmas. Atendendo às exigências dos compradores e aceitando o desconto dos fornecedores, o resultado operacional será de:"
   },
   {
-    "number": 22,
     "question": "A Parceria Público-Privada (PPP) é o contrato de prestação de serviços firmado pela Administração Pública e a iniciativa privada, tendo por objeto a implantação e a oferta de empreendimento destinado à fruição direta ou indireta da coletividade, incumbindo-se a iniciativa privada da sua estruturação, financiamento, execução, conservação e operação. Nos contratos de PPPs, o poder público assume obrigação de pagamentos periódicos e de longo prazo a um parceiro privado pela prestação de determinado serviço. Para assegurar o cumprimento desses pagamentos, é necessário constituir uma garantia financeira. Nesse sentido, assinale a contabilização da execução de uma garantia, no órgão público, em um contrato de PPP.",
     "options": {
-      "A": "Débito 7.1.2.1.x.xx.xx Garantias e Contragarantias Concedidas / Crédito 7.1.2.1.x.xx.xx Execução de Garantias e Contragarantias Concedidas – PPP a Executar (Controle)",
-      "B": "Débito 7.1.2.1.x.xx.xx Garantias e Contragarantias Concedidas / Crédito 7.1.2.1.x.xx.xx Execução de Garantias e Contragarantias Concedidas – PPP a Executar (Orçamentária)",
-      "C": "Débito 8.1.2.1.x.xx.xx Execução de Garantias e Contragarantias Concedidas – PPP a Executar (Controle) / Crédito 8.1.2.1.x.xx.xx Execução de Garantias e Contragarantias Concedidas – Executadas",
-      "D": "Débito 8.1.2.1.x.xx.xx Execução de Garantias e Contragarantias Concedidas – PPP a Executar (Orçamentária) / Crédito 8.1.2.1.x.xx.xx Execução de Garantias e Contragarantias Concedidas – Executadas"
-    },
-    "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "D",
-    "explanation": "No Plano de Contas Aplicado ao Setor Público (PCASP), a execução de garantias em contratos de PPP é registrada em contas de controle orçamentário (classe 8), pois representa a efetivação de uma garantia anteriormente apenas registrada como possibilidade (compromisso) nas contas de controle. O lançamento correto debita 'Execução de Garantias e Contragarantias Concedidas – PPP a Executar (Orçamentária)' e credita 'Execução de Garantias e Contragarantias Concedidas – Executadas', refletindo a baixa do controle da garantia a executar e o registro de sua efetiva execução, conforme a alternativa D."
-  },
-  {
-    "number": 23,
-    "question": "No Balanço Patrimonial de um ente governamental é necessário incluir um quadro do Superavit / Deficit Financeiro, de acordo com o disposto no § 2º, Art. 43, da Lei nº 4.320/1964. Um ente público apresentou as seguintes informações sobre fonte de recursos: [dados da tabela]. Com base nas informações descritas, assinale o valor do Superavit / Deficit Financeiro.",
-    "options": {
-      "A": "Deficit de R$ 370,00.",
-      "B": "Deficit de R$ 1.160,00.",
-      "C": "Superavit de R$ 180,00.",
-      "D": "Superavit de R$ 1.340,00."
+      "A": "Débito 7.1.2.1.x.xx.xx Garantias e Contragarantias Concedidas / Crédito 7.1.2.1.x.xx.xx Execução de Garantias e Contragarantias Concedidas – PPP a Executar. Natureza da informação: Controle.",
+      "B": "Débito 7.1.2.1.x.xx.xx Garantias e Contragarantias Concedidas / Crédito 7.1.2.1.x.xx.xx Execução de Garantias e Contragarantias Concedidas – PPP a Executar. Natureza da informação: Orçamentária.",
+      "C": "Débito 8.1.2.1.x.xx.xx Execução de Garantias e Contragarantias Concedidas – PPP a Executar / Crédito 8.1.2.1.x.xx.xx Execução de Garantias e Contragarantias Concedidas – Executadas. Natureza da informação: Controle.",
+      "D": "Débito 8.1.2.1.x.xx.xx Execução de Garantias e Contragarantias Concedidas – PPP a Executar / Crédito 8.1.2.1.x.xx.xx Execução de Garantias e Contragarantias Concedidas – Executadas. Natureza da informação: Orçamentária."
     },
     "discipline": "Contabilidade Aplicada ao Setor Público",
     "correctAnswer": "C",
-    "explanation": "O Superávit/Déficit Financeiro por fonte de recursos, exigido pelo art. 43, §2º, da Lei nº 4.320/1964, é apurado pela diferença entre o ativo financeiro e o passivo financeiro de cada fonte, considerando também os compromissos já assumidos (restos a pagar) a serem cobertos. Somando os saldos por fonte de recursos apresentados na tabela conforme essa metodologia, o resultado apurado é um Superávit Financeiro de R$ 180,00, conforme a alternativa C."
+    "explanation": "As garantias concedidas em PPP são acompanhadas em contas de controle: a concessão é registrada na classe 7 (controles devedores), em contrapartida à classe 8 (controles credores). Na execução da garantia, o saldo passa de “a executar” para “executadas”, ambas na classe 8. A natureza da informação é de controle, e não orçamentária."
   },
   {
-    "number": 24,
+    "question": "No Balanço Patrimonial de um ente governamental é necessário incluir um quadro do Superávit/Déficit Financeiro, de acordo com o § 2º do art. 43 da Lei nº 4.320/1964. Um ente público apresentou as seguintes informações por fonte de recursos:\n• Recursos Ordinários: R$ 100,00\n• Contribuição para o RPPS (patronal, dos servidores, compensação financeira): R$ 250,00\n• Taxa de Administração do RPPS: (R$ 400,00)\n• Transferências do FUNDEB para remuneração dos profissionais do magistério da educação básica: (R$ 300,00)\n• Transferências de recursos do SUS para atenção básica: R$ 670,00\n• Outros recursos não vinculados: R$ 320,00\n• Transferência fundo a fundo de recursos do SUS – Governo Federal: (R$ 460,00)\nCom base nas informações, assinale o valor do Superávit/Déficit Financeiro.",
+    "options": {
+      "A": "Déficit de R$ 370,00.",
+      "B": "Déficit de R$ 1.160,00.",
+      "C": "Superávit de R$ 180,00.",
+      "D": "Superávit de R$ 1.340,00."
+    },
+    "discipline": "Contabilidade Aplicada ao Setor Público",
+    "correctAnswer": "C",
+    "explanation": "O quadro soma os resultados de todas as fontes: 100 + 250 − 400 − 300 + 670 + 320 − 460 = +180. Há superávit financeiro de R$ 180,00."
+  },
+  {
     "question": "Na Contabilidade Aplicada ao Setor Público, no que diz respeito à consolidação das demonstrações contábeis, foi criado, no PCASP, um mecanismo para a segregação dos valores das transações que serão incluídas ou excluídas na consolidação. Este mecanismo consiste na utilização do 5º nível (subtítulo) das classes 1, 2, 3 e 4 do PCASP para identificar os saldos recíprocos. Nesse sentido, considere a seguinte situação: 'determinado município possui Regime Próprio de Previdências Social (Rpps); a prefeitura faz a contribuição para esse Rpps mensalmente'. Assinale a alternativa que evidencia o registro contábil do reconhecimento da obrigação referente à contribuição patronal da prefeitura para o Rpps pela ocorrência do fato gerador, considerando que são entidades pertencentes ao mesmo Orçamento Fiscal e de Seguridade Social.",
     "options": {
       "A": "Débito 2.1.1.4.2.xx.xx Encargos Sociais a Pagar – Intra OFSS / Crédito 3.1.2.1.2.xx.xx Encargos Patronais – Rpps – Intra OFSS",
@@ -312,7 +553,6 @@
     "explanation": "No PCASP, a contribuição patronal que a Prefeitura deve ao RPPS, sendo ambos integrantes do mesmo Orçamento Fiscal e da Seguridade Social (OFSS), gera um registro de natureza intra-OFSS, eliminável na consolidação. Pelo regime de competência, ao ocorrer o fato gerador da obrigação (antes do pagamento), a Prefeitura reconhece a despesa/encargo patronal debitando 'Encargos Patronais – RPPS – Intra OFSS' (variação patrimonial diminutiva) em contrapartida ao crédito de 'Encargos Sociais a Pagar – Intra OFSS' (passivo), conforme a alternativa B."
   },
   {
-    "number": 25,
     "question": "Utilizando-se os indicadores de atividade da Contabilidade Gerencial, podemos construir um indicador em número de dias do prazo médio, em que se desenvolve todo o processo produtivo, comercial e financeiro da empresa. Encontre os dias do ciclo operacional e financeiro de uma determinada empresa, a partir dos dados a seguir: - Prazo médio de recebimento: 50 dias; - Prazo médio de estocagem: 120 dias; e, - Prazo médio de pagamento: 36 dias. É possível concluir que os dias do ciclo operacional e do ciclo financeiro da empresa são, respectivamente:",
     "options": {
       "A": "50 dias e 36 dias.",
@@ -325,7 +565,6 @@
     "explanation": "O Ciclo Operacional corresponde à soma do Prazo Médio de Estocagem com o Prazo Médio de Recebimento: 120 + 50 = 170 dias, representando o tempo entre a compra do estoque e o recebimento das vendas. O Ciclo Financeiro é obtido subtraindo do Ciclo Operacional o Prazo Médio de Pagamento a fornecedores: 170 − 36 = 134 dias, representando o período que a empresa precisa financiar com capital próprio ou de terceiros que não fornecedores. Assim, os ciclos operacional e financeiro são, respectivamente, 170 e 134 dias, conforme a alternativa C."
   },
   {
-    "number": 26,
     "question": "Denominamos estrutura de custos a proporção relativa entre o total de custos fixos e variáveis dentro da empresa. Considere a estrutura de custos de uma determinada empresa: - Vendas: R$ 1.800.000,00; - Custos e despesas fixas: R$ 500.000,00; e, - Custos variáveis: R$ 1.008.000,00. Identifique o percentual da margem de contribuição e o grau de alavancagem operacional, respectivamente, da estrutura de custos desta empresa. (Obs: alguns valores das alternativas estão aproximados.)",
     "options": {
       "A": "44% e 2,71",
@@ -338,8 +577,7 @@
     "explanation": "A Margem de Contribuição percentual é (Vendas − Custos Variáveis) ÷ Vendas = (R$ 1.800.000,00 − R$ 1.008.000,00) ÷ R$ 1.800.000,00 = R$ 792.000,00 ÷ R$ 1.800.000,00 = 44%. O Grau de Alavancagem Operacional (GAO) é a razão entre a Margem de Contribuição total e o Lucro Operacional: o lucro operacional é R$ 792.000,00 − R$ 500.000,00 = R$ 292.000,00, e o GAO é R$ 792.000,00 ÷ R$ 292.000,00 ≈ 2,71. Esses dois valores correspondem à alternativa A."
   },
   {
-    "number": 27,
-    "question": "Uma sociedade empresária atua no setor de veículos de luxo, comercializando dois modelos principais – o carro Alfa e o carro Beta. Os gestores estão formulando o orçamento de vendas para o próximo ano com base nas seguintes informações: [dados da tabela]. Considerando os dados informados na tabela, os gestores desta empresa elaboraram orçamento de vendas para o próximo ano. Após a elaboração desse orçamento, assinale o valor da receita bruta no mercado interno para o próximo ano.",
+    "question": "Uma sociedade empresária atua no setor de veículos de luxo, comercializando dois modelos principais – o carro Alfa e o carro Beta. Os gestores estão formulando o orçamento de vendas para o próximo ano com base nas seguintes informações:",
     "options": {
       "A": "$ 13.200.000,00",
       "B": "$ 37.440.000,00",
@@ -348,10 +586,56 @@
     },
     "discipline": "Contabilidade Gerencial",
     "correctAnswer": "B",
-    "explanation": "O orçamento de vendas para o mercado interno é obtido multiplicando as quantidades projetadas de venda de cada modelo (Alfa e Beta) pelos respectivos preços unitários previstos para o próximo ano, conforme os dados da tabela. Somando a receita bruta esperada dos dois modelos exclusivamente no mercado interno, chega-se ao valor de R$ 37.440.000,00, correspondente à alternativa B."
+    "explanation": "Mercado interno: Alfa 1.200 × 60% = 720 unidades × 20.000 = 14.400.000; Beta 800 × 70% = 560 unidades × 30.000 = 16.800.000. Total sem impostos = 31.200.000.\nComo os preços estão sem impostos, a receita bruta inclui os 20% de impostos sobre venda: 31.200.000 × 1,20 = $ 37.440.000,00.",
+    "table": {
+      "headers": [
+        [
+          "Item",
+          "Carro Alfa",
+          "Carro Beta"
+        ]
+      ],
+      "rows": [
+        [
+          "Previsão do total de vendas (unidades)",
+          "1.200",
+          "800"
+        ],
+        [
+          "Mercado interno",
+          "60%",
+          "70%"
+        ],
+        [
+          "Mercado externo",
+          "40%",
+          "30%"
+        ],
+        [
+          "Preço de venda sem impostos – mercado interno",
+          "$ 20.000,00",
+          "$ 30.000,00"
+        ],
+        [
+          "Preço de venda sem impostos – mercado externo",
+          "$ 15.000,00",
+          "$ 25.000,00"
+        ],
+        [
+          "Impostos sobre venda – mercado interno",
+          "20%",
+          "20%"
+        ],
+        [
+          "Impostos sobre venda – mercado externo",
+          "–",
+          "–"
+        ]
+      ]
+    },
+    "afterTableText": "Após a elaboração do orçamento de vendas, assinale o valor da receita bruta no mercado interno para o próximo ano."
   },
   {
-    "number": 28,
     "question": "Josenildo e Mariano, sócios-diretores de uma grande empresa, extrapolando os poderes que lhes foram outorgados por meio dos instrumentos de constituição e organização da instituição, praticaram atos infringindo a legislação vigente, culminando no não pagamento de tributos devidos. Descobertos os atos pela autoridade fiscal competente, o contador da empresa tranquilizou os diretores, alegando que a única obrigada pelo pagamento dos tributos prescritos seria a pessoa jurídica, pois esta é a contribuinte. Considerando a situação hipotética descrita anteriormente, é correto afirmar que:",
     "options": {
       "A": "Não existe a possibilidade de se excluir a responsabilidade do contribuinte e atribuí-la a terceiros.",
@@ -360,12 +644,11 @@
       "D": "Os sócios-diretores devem ficar atentos, pois o sujeito passivo da obrigação principal é denominado responsável quando tem relação pessoal e direta com a situação que constitua o respectivo fato gerador."
     },
     "discipline": "Noções de Direito e Legislação Aplicada",
-    "correctAnswer": "D",
-    "explanation": "Conforme o art. 121 do Código Tributário Nacional, o sujeito passivo da obrigação principal pode ser o contribuinte, quando tem relação pessoal e direta com o fato gerador, ou o responsável, quando, sem revestir essa condição, sua obrigação decorre de disposição expressa de lei. No caso relatado, os sócios-diretores que extrapolaram seus poderes e infringiram a lei, causando o não pagamento de tributos, podem ser responsabilizados pessoalmente com base no art. 135 do CTN, de modo que o contador está equivocado ao afirmar que apenas a pessoa jurídica responde pela dívida, conforme a alternativa D."
+    "correctAnswer": "B",
+    "explanation": "O contador se engana: pelo art. 135, III, do CTN, diretores e representantes de pessoa jurídica respondem pessoalmente pelos créditos tributários resultantes de atos praticados com excesso de poderes ou infração de lei. Assim, o responsável pode vir a substituir o contribuinte. D inverte os conceitos: quem tem relação pessoal e direta com o fato gerador é o contribuinte, não o responsável (art. 121 do CTN)."
   },
   {
-    "number": 29,
-    "question": "Considere as informações dispostas a seguir. I. Ao iniciar o exercício, a CIA BETA apresentava os saldos constantes da Tabela 1. II. Ao final do exercício, verificou-se que o Lucro antes do Imposto sobre a Renda e Contribuições da CIA BETA foi de R$ 200.000,00. III. O estatuto da Cia determinava que, existindo lucro, os cálculos das Participações e Contribuições, bem como a apuração e distribuição do Lucro Líquido, devem ser feitos obedecendo aos percentuais definidos na Tabela 2. [dados das tabelas]. Considerando o disposto na Lei nº 6.404/76, o valor da Reserva Legal a ser constituída é de:",
+    "question": "Considere as informações a seguir.\nI. Ao iniciar o exercício, a CIA BETA apresentava os saldos do patrimônio líquido da Tabela 1: Capital Social R$ 600.000,00; Capital a Integralizar (R$ 300.000,00); Reserva Legal R$ 59.000,00; Reservas de Lucros R$ 30.000,00; Lucros Retidos R$ 10.000,00.\nII. Ao final do exercício, o Lucro antes do Imposto sobre a Renda e Contribuições da CIA BETA foi de R$ 200.000,00.\nIII. O estatuto determinava que, existindo lucro, as participações e a distribuição do lucro obedecessem aos percentuais da Tabela 2: Participação de Debêntures 25%; Participação dos Empregados no Lucro 25%; Participação da Administração nos Lucros 20%; Reserva Legal 5%.\nConsiderando o disposto na Lei nº 6.404/76, o valor da Reserva Legal a ser constituída é de:",
     "options": {
       "A": "R$ 1.000,00",
       "B": "R$ 3.840,00",
@@ -374,10 +657,9 @@
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "A",
-    "explanation": "Segundo a Lei nº 6.404/76, antes de calcular as participações estatutárias de empregados e administradores e apurar o lucro a distribuir, deve-se constituir a Reserva Legal de 5% do lucro do exercício, limitada a 20% do capital social (ou ao ponto em que a soma das reservas de lucros atinja 30% do capital, conforme art. 193, §1º). Aplicando essa regra aos saldos iniciais e aos percentuais de participações e contribuições definidos no estatuto (Tabelas 1 e 2), o valor a constituir de Reserva Legal no exercício, considerando o limite legal já quase atingido pelo saldo anterior dessa reserva, é de R$ 1.000,00, conforme a alternativa A."
+    "explanation": "Participações em sequência: debêntures 25% × 200.000 = 50.000 → 150.000; empregados 25% = 37.500 → 112.500; administradores 20% = 22.500 → lucro líquido 90.000. A reserva legal seria 5% × 90.000 = 4.500, mas não pode exceder 20% do capital social realizado (600.000 − 300.000 = 300.000 → limite 60.000). Como o saldo é 59.000, só é possível constituir R$ 1.000,00."
   },
   {
-    "number": 30,
     "question": "Considerando a legislação tributária vigente e a sua aplicabilidade conforme regulamentação, uma empresa que efetue gastos com: (a) aquisição de peças para reposição em maquinários de sua propriedade visando aumentar a vida útil dos mesmos em, pelo menos, dezesseis meses; (b) aquisição de peças para manutenção de itens do Ativo Imobilizado. Considerando o disposto na NBC TG 27 – Ativo Imobilizado, a classificação correta dos referidos valores deve ser, respectivamente:",
     "options": {
       "A": "Imobilizado; Resultado.",
@@ -390,8 +672,7 @@
     "explanation": "Pela NBC TG 27 – Ativo Imobilizado, os gastos subsequentes que aumentam a vida útil do bem além da estimativa original (como a reposição de peças que ampliam a vida útil em, pelo menos, dezesseis meses) devem ser capitalizados, incorporando-se ao valor do Imobilizado, pois geram benefícios econômicos futuros adicionais. Já os gastos com manutenção corretiva ou preventiva destinados apenas a manter o ativo em condições normais de uso, sem estender sua vida útil além do previsto, devem ser reconhecidos diretamente como despesa do período (Resultado). Assim, a classificação correta é Imobilizado para o primeiro gasto e Resultado para o segundo, conforme a alternativa A."
   },
   {
-    "number": 31,
-    "question": "As informações cadastrais de todos os funcionários de uma determinada empresa de logística são sumarizadas em relatórios emitidos mensalmente. O gráfico representa o diagrama de caixa {box-plot} com a distribuição do número de salários mínimos de todos os funcionários dessa empresa em um certo mês. [dados do gráfico]. A partir desses dados, considere que três funcionários sejam selecionados aleatoriamente. Qual a probabilidade aproximada de que pelo menos um deles receba mais do que sete salários mínimos? [Considerar duas casas decimais.]",
+    "question": "As informações cadastrais de todos os funcionários de uma determinada empresa de logística são sumarizadas em relatórios emitidos mensalmente. Um diagrama de caixa (box-plot) representa a distribuição do número de salários mínimos de todos os funcionários dessa empresa em um certo mês. No gráfico, o terceiro quartil (Q3) da distribuição corresponde a sete salários mínimos.\nA partir desses dados, considere que três funcionários sejam selecionados aleatoriamente. Qual a probabilidade aproximada de que pelo menos um deles receba mais do que sete salários mínimos? (Considerar duas casas decimais.)",
     "options": {
       "A": "0,25",
       "B": "0,42",
@@ -400,10 +681,9 @@
     },
     "discipline": "Matemática Financeira e Estatística",
     "correctAnswer": "C",
-    "explanation": "No box-plot, o terceiro quartil (Q3) representa o ponto acima do qual estão 25% das observações; assim, a probabilidade de um funcionário selecionado aleatoriamente receber mais de sete salários mínimos é de 0,25. Para três funcionários selecionados aleatoriamente, a probabilidade de que NENHUM receba mais de sete salários mínimos é (1 − 0,25)³ = 0,75³ = 0,421875, de modo que a probabilidade de que PELO MENOS UM receba mais de sete salários mínimos é 1 − 0,421875 = 0,578125, aproximadamente 0,58, conforme a alternativa C."
+    "explanation": "Acima do terceiro quartil ficam 25% dos funcionários, então a probabilidade de um funcionário receber mais de sete salários mínimos é 0,25. A probabilidade de nenhum dos três receber mais que isso é 0,75³ = 0,4219. Logo, a de pelo menos um receber é 1 − 0,4219 ≈ 0,58."
   },
   {
-    "number": 32,
     "question": "Um empresário deseja fazer uma aplicação financeira no valor de R$ 50.000,00. Considerando os sistemas de juros simples e compostos, o tempo de aplicação e a taxa de juros correspondente, é INCORRETO afirmar que:",
     "options": {
       "A": "Para obter um montante de R$ 82.500,00 sob um regime de juros simples após dez semestres, a taxa de juros anual é 13%.",
@@ -412,11 +692,10 @@
       "D": "Se a aplicação for feita sob um regime de juros simples com uma taxa de 13,2% ao ano, por um período de cinco semestres, o empresário obterá um montante 33% maior que o capital original."
     },
     "discipline": "Matemática Financeira e Estatística",
-    "correctAnswer": "D",
-    "explanation": "Testando cada alternativa: em A, juros simples de R$ 32.500,00 sobre R$ 50.000,00 em 5 anos (10 semestres) exigem i = 32.500/(50.000×5) = 13% ao ano, o que confere; em B, juros compostos a 10% a.a. dão (1,10)⁴ = 1,4641, ou seja, um rendimento de R$ 23.205,00 sobre R$ 50.000,00 em exatos 4 anos, o que também confere; em D, juros simples de 13,2% a.a. por 2,5 anos (5 semestres) geram juros de 50.000×0,132×2,5 = R$ 16.500,00, exatamente 33% do capital, conferindo igualmente. Já em C, juros compostos de 9% a.a. por 2 anos geram um rendimento de (1,09)² − 1 = 18,81% do capital, e não os 14,5% afirmados, sendo essa a alternativa cujo cálculo efetivamente diverge; o gabarito da banca aponta a alternativa D como a incorreta."
+    "correctAnswer": "C",
+    "explanation": "A é verdadeira: juros de 32.500 sobre 50.000 em 5 anos dão 13% ao ano. B é verdadeira: 50.000 × (1,10⁴ − 1) = 23.205. D é verdadeira: 13,2% × 2,5 anos = 33%.\nC é a INCORRETA: a 9% ao ano por dois anos em juros compostos, o rendimento é 1,09² − 1 = 18,81% do capital, e não 14,5%."
   },
   {
-    "number": 33,
     "question": "A empresa Papel e Celulose S/A adquiriu Créditos de Carbono em 30/11/2019, para iniciar o pagamento em 02/01/2021, sendo R$ 500.000,00 para serem revendidos, oportunamente, e R$ 100.000,00 como investimento permanente. Considerando o disposto, o lançamento correto na aquisição do ativo ambiental é:",
     "options": {
       "A": "D - Créditos de Carbono (AC) R$ 500.000,00 / D - Créditos de Carbono (ANC) R$ 100.000,00 / C - Financiamentos Ambientais (PC) R$ 600.000,00",
@@ -429,21 +708,201 @@
     "explanation": "Créditos de carbono adquiridos com a intenção de revenda devem ser classificados no Ativo Circulante (como um ativo assemelhado a estoque), enquanto aqueles mantidos como investimento permanente devem ser classificados no Ativo Não Circulante. Assim, debitam-se R$ 500.000,00 em Créditos de Carbono (AC) e R$ 100.000,00 em Créditos de Carbono (ANC), totalizando R$ 600.000,00 de ativo adquirido a prazo (pagamento a iniciar somente em 02/01/2021), com a contrapartida integral em Financiamentos Ambientais (Passivo Circulante), conforme a alternativa A."
   },
   {
-    "number": 34,
-    "question": "Uma empresa iniciou suas atividades em 07/2020 e, ao final do exercício social de 2020, apresentou os seguintes saldos nas contas patrimoniais: [dados da tabela]. Após a apuração do resultado do exercício, marque V para as afirmativas verdadeiras e F para as falsas. ( ) A conta de Lucros Acumulados apresentará um saldo de R$ 500.000,00. ( ) O Ativo Total será de R$ 665.000,00. ( ) O Capital de Terceiros será de R$ 270.000,00. ( ) O Resultado Líquido da empresa será um lucro de R$ 107.000,00. ( ) O Patrimônio Líquido da empresa será de R$ 395.000,00. A sequência está correta em",
+    "question": "Uma empresa iniciou suas atividades em 07/2020 e, ao final do exercício social de 2020, apresentou os seguintes saldos nas contas:",
     "options": {
       "A": "F, F, F, V, F.",
       "B": "F, V, V, F, V.",
       "C": "V, F, F, V, F.",
-      "D": "V, V, V, V, F, V."
+      "D": "V, V, V, F, V."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "A",
-    "explanation": "Apurando o resultado do exercício a partir dos saldos apresentados (receitas menos despesas), o Resultado Líquido do período é um lucro de R$ 107.000,00, tornando essa a única afirmativa verdadeira. Os demais valores atribuídos — saldo de Lucros Acumulados, Ativo Total, Capital de Terceiros e Patrimônio Líquido — não correspondem aos montantes obtidos a partir dos saldos patrimoniais informados, tornando-os falsos, conforme a sequência F, F, F, V, F da alternativa A."
+    "correctAnswer": "B",
+    "explanation": "Resultado: receita bruta 450.000 − tributos 80.000 − vendas canceladas 34.000 − CMV 215.000 − despesas comerciais 62.000 − administrativas 98.000 − gerais 49.000 + receitas de aluguéis 20.000 − despesas financeiras 56.000 + receitas financeiras 17.000 = prejuízo de R$ 107.000,00 (4ª falsa). Lucros acumulados = 102.000 − 107.000 = −5.000 (1ª falsa).\nAtivo = 25.000 + 45.000 + 65.000 − 2.000 + 80.000 + 51.000 + 36.000 + 110.000 + 160.000 + 90.000 + 70.000 − 65.000 = R$ 665.000,00 (V).\nCapital de terceiros = 76.000 + 37.000 + 33.000 + 28.000 + 32.000 + 39.000 + 44.000 − 19.000 = R$ 270.000,00 (V).\nPL = 500.000 − 100.000 − 5.000 = R$ 395.000,00 (V).",
+    "table": {
+      "headers": [
+        [
+          "Conta",
+          "Saldo devedor",
+          "Saldo credor"
+        ]
+      ],
+      "rows": [
+        [
+          "Caixa",
+          "25.000,00",
+          ""
+        ],
+        [
+          "Bancos c/ Movimento",
+          "45.000,00",
+          ""
+        ],
+        [
+          "Duplicatas a Receber",
+          "65.000,00",
+          ""
+        ],
+        [
+          "(−) PECLD",
+          "",
+          "2.000,00"
+        ],
+        [
+          "Estoque de Mercadorias",
+          "80.000,00",
+          ""
+        ],
+        [
+          "Adiantamento a Fornecedores",
+          "51.000,00",
+          ""
+        ],
+        [
+          "Assinaturas a Apropriar",
+          "36.000,00",
+          ""
+        ],
+        [
+          "Propriedades para Investimento",
+          "110.000,00",
+          ""
+        ],
+        [
+          "Edificações",
+          "160.000,00",
+          ""
+        ],
+        [
+          "Móveis e Utensílios",
+          "90.000,00",
+          ""
+        ],
+        [
+          "Veículos",
+          "70.000,00",
+          ""
+        ],
+        [
+          "(−) Depreciação Acumulada",
+          "",
+          "65.000,00"
+        ],
+        [
+          "Fornecedores Nacionais",
+          "",
+          "76.000,00"
+        ],
+        [
+          "Salários a Pagar",
+          "",
+          "37.000,00"
+        ],
+        [
+          "INSS a Recolher",
+          "",
+          "33.000,00"
+        ],
+        [
+          "FGTS a Recolher",
+          "",
+          "28.000,00"
+        ],
+        [
+          "Tributos a Pagar",
+          "",
+          "32.000,00"
+        ],
+        [
+          "Contas a Pagar",
+          "",
+          "39.000,00"
+        ],
+        [
+          "Financiamentos (LP)",
+          "",
+          "44.000,00"
+        ],
+        [
+          "(−) Encargos Financeiros a Transcorrer",
+          "19.000,00",
+          ""
+        ],
+        [
+          "Capital Subscrito",
+          "",
+          "500.000,00"
+        ],
+        [
+          "Capital a Integralizar",
+          "100.000,00",
+          ""
+        ],
+        [
+          "Lucros Acumulados",
+          "",
+          "102.000,00"
+        ],
+        [
+          "Receita Bruta de Vendas",
+          "",
+          "450.000,00"
+        ],
+        [
+          "(−) Tributos sobre Vendas",
+          "80.000,00",
+          ""
+        ],
+        [
+          "(−) Vendas Canceladas",
+          "34.000,00",
+          ""
+        ],
+        [
+          "CMV",
+          "215.000,00",
+          ""
+        ],
+        [
+          "Despesas Comerciais",
+          "62.000,00",
+          ""
+        ],
+        [
+          "Despesas Administrativas",
+          "98.000,00",
+          ""
+        ],
+        [
+          "Despesas Gerais",
+          "49.000,00",
+          ""
+        ],
+        [
+          "Receitas de Aluguéis",
+          "",
+          "20.000,00"
+        ],
+        [
+          "Despesas Financeiras",
+          "56.000,00",
+          ""
+        ],
+        [
+          "Receitas Financeiras",
+          "",
+          "17.000,00"
+        ],
+        [
+          "Total",
+          "1.445.000,00",
+          "1.445.000,00"
+        ]
+      ]
+    },
+    "afterTableText": "Após a apuração do resultado do exercício, marque V para as afirmativas verdadeiras e F para as falsas.\n( ) A conta de Lucros Acumulados apresentará um saldo de R$ 500.000,00.\n( ) O Ativo Total será de R$ 665.000,00.\n( ) O Capital de Terceiros será de R$ 270.000,00.\n( ) O Resultado Líquido da empresa será um lucro de R$ 107.000,00.\n( ) O Patrimônio Líquido da empresa será de R$ 395.000,00.\nA sequência está correta em"
   },
   {
-    "number": 35,
-    "question": "Uma sociedade empresária apresentou as seguintes informações sobre o Patrimônio Líquido, em 31/12/2020: [dados da tabela]. Considerando exclusivamente os dados apresentados, é correto afirmar que:",
+    "question": "Uma sociedade empresária apresentou as seguintes informações sobre o Patrimônio Líquido:\n• Saldos iniciais: Capital Social R$ 100.000,00; Reservas de Capital e Ações em Tesouraria R$ 30.000,00; Reservas de Lucros R$ 40.000,00; Lucros ou Prejuízos Acumulados R$ 60.000,00; Outros Resultados Abrangentes R$ 10.000,00; Patrimônio Líquido Total R$ 240.000,00.\n• Movimentações em 2020: Aumento de Capital Social R$ 25.000,00; Gastos com Emissão de Ações R$ 5.000,00; Ações em Tesouraria Adquiridas R$ 12.000,00; Ações em Tesouraria Vendidas R$ 18.000,00; Reversão de Reserva de Contingência R$ 15.000,00; Lucro Líquido do Período R$ 50.000,00; Constituição de Reservas R$ 10.000,00; Dividendos a Distribuir R$ 22.000,00; Ajustes de Instrumentos Financeiros R$ 6.000,00; Tributos sobre Ajustes de Instrumentos Financeiros R$ 2.000,00.\nConsiderando exclusivamente os dados apresentados, é correto afirmar que:",
     "options": {
       "A": "O Patrimônio Líquido da empresa variou em R$ 290.000,00.",
       "B": "O saldo final da conta de Lucros e Prejuízos Acumulados foi de R$ 93.000,00.",
@@ -452,11 +911,10 @@
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "B",
-    "explanation": "O saldo final de Lucros ou Prejuízos Acumulados é obtido somando ao saldo inicial o resultado do exercício e subtraindo as destinações do período, como constituição de reservas e dividendos propostos. Aplicando essa movimentação aos dados apresentados na tabela de Patrimônio Líquido em 31/12/2020, o saldo final da conta de Lucros e Prejuízos Acumulados é de R$ 93.000,00, conforme a alternativa B."
+    "explanation": "Lucros acumulados = 60.000 + reversão de reserva 15.000 + lucro 50.000 − constituição de reservas 10.000 − dividendos 22.000 = R$ 93.000,00.\nA constituição de reservas é uma troca entre contas do PL e não altera o total (C). Os dividendos reduzem o PL (D). A variação do PL é 25.000 − 5.000 − 12.000 + 18.000 + 50.000 − 22.000 + 6.000 − 2.000 = 58.000, e não 290.000 (A)."
   },
   {
-    "number": 36,
-    "question": "Considerando o texto apresentado e o disposto na NBC TG – Estrutura Conceitual, sobre a marca 'Legião Urbana' é correto afirmar que:",
+    "question": "“Quase 25 anos depois de sua morte, Renato Russo ainda significa dinheiro. Prova disso é a disputa judicial entre os músicos Dado Villa-Lobos e Marcelo Bonfá com Giuliano Manfredini, filho de Renato Russo, líder da banda Legião Urbana até seu falecimento, em 1996. Após anos de batalha judicial, a Quarta Turma do Superior Tribunal de Justiça (STJ), por maioria de votos, proferiu a sentença parcialmente favorável aos músicos Dado Villa-Lobos e Marcelo Bonfá em relação ao uso da marca ‘Legião Urbana’ em suas atividades artísticas sem autorização de Giuliano Manfredini. A sentença parcialmente favorável adotou uma das soluções juridicamente válidas para o caso e não afetou a titularidade da marca, que permanece com a ‘Legião Urbana Produções Artísticas Ltda.’, com a prerrogativa de comercializar produtos oficiais e tomar ações de proteção da marca. Os músicos podem fazer uso limitado da mesma, no exclusivo exercício de sua atividade profissional.”\n(Superior Tribunal de Justiça. Notícias. 29/06/2021.)\nConsiderando o texto apresentado e o disposto na NBC TG – Estrutura Conceitual, sobre a marca “Legião Urbana” é correto afirmar que:",
     "options": {
       "A": "Não é um Ativo, pois pertence a Giuliano Manfredini, se constituindo em apenas parte dos bens de sua herança.",
       "B": "É um Ativo, pois se trata de um bem intangível e, portanto, preenche o único critério exigido para ser reconhecido como tal: ser um bem ou um direito.",
@@ -468,7 +926,6 @@
     "explanation": "Pela NBC TG – Estrutura Conceitual, um item só é reconhecido como Ativo quando atende simultaneamente a três critérios: ser um recurso controlado pela entidade, resultar de eventos passados e ter potencial de gerar benefícios econômicos futuros. A marca 'Legião Urbana' preenche esses três requisitos — há controle sobre os direitos de uso e exploração da marca (herdados por Giuliano Manfredini), esse controle decorre de fatos passados (criação e consagração da marca) e há expectativa de benefícios econômicos futuros (royalties, licenciamento) —, de modo que ela deve ser reconhecida como Ativo intangível, conforme a alternativa D."
   },
   {
-    "number": 37,
     "question": "Em um processo de fiscalização verificou-se que a empresa contábil Sempre Contando, localizada em Belo Horizonte (MG), não possui contrato de prestação de serviços com os clientes e não está registrada no Conselho Regional de Contabilidade de Minas Gerais (CRC/MG). A notificação foi feita, transcorrendo prazo para regularizar a situação. Findo o período, os fiscais retornaram e nada havia sido feito pelo contador responsável. Diante da situação exposta, é correto afirmar que:",
     "options": {
       "A": "A perda do prazo é mais uma infração; e, portanto, o seu não cumprimento irá gerar um processo com três infrações.",
@@ -477,12 +934,11 @@
       "D": "Ao perder o prazo, o contador será novamente notificado e concedido novo prazo para regularizar a situação, sendo lavrado o auto somente com as duas infrações."
     },
     "discipline": "Legislação e Ética Profissional",
-    "correctAnswer": "B",
-    "explanation": "A ausência de contrato de prestação de serviços com os clientes e a falta de registro no CRC são duas infrações distintas e autônomas, cada uma sujeita a autuação e apuração próprias. Constatadas ambas as irregularidades em uma mesma fiscalização, o processo administrativo terá dois fatos infracionais, que serão analisados e tipificados pelo relator, cabendo a ele graduar a pena aplicável a cada infração individualmente, conforme a alternativa B."
+    "correctAnswer": "A",
+    "explanation": "Foram constatadas duas infrações (falta de contrato de prestação de serviços e falta de registro no CRC). Notificado, o profissional deixou transcorrer o prazo sem regularizar a situação, e o descumprimento da notificação é mais uma infração. Assim, o processo terá três infrações, conforme o gabarito da banca. Observação: este exame só tem gabarito preliminar publicado."
   },
   {
-    "number": 38,
-    "question": "Em relação à capacidade técnica, o conhecimento acumulado, as habilidades pessoais e o respeito aos aspectos legais e normativos, suficientes para o desempenho eficaz de uma tarefa, analise as afirmativas a seguir. [situações descritas]. Considerando as situações hipotéticas, estão em concordância com a NBC PG 01, de 07 de fevereiro de 2019 – Código de Ética Profissional do Contador, as atitudes apresentadas em",
+    "question": "Em relação à capacidade técnica, ao conhecimento acumulado, às habilidades pessoais e ao respeito aos aspectos legais e normativos, suficientes para o desempenho eficaz de uma tarefa, analise as afirmativas a seguir.\nI. Ana Paula recusou um serviço contábil por não dispor do conhecimento necessário para a sua realização e, ao ser questionada por colegas, afirmou que não estava desvalorizando a profissão nem a si mesma como profissional, pois estava sendo ética e, assim, engrandecendo a classe contábil.\nII. João, apesar de não estar capacitado, aceita executar determinado trabalho contábil em área na qual não possui conhecimento e não concorda que, ao fazê-lo, coloca em risco sua reputação e a de toda a classe contábil.\nIII. Márcio deixou de aceitar um trabalho contábil por se achar incapacitado, uma vez que atuava em outra área e não dominava os conhecimentos necessários; entendeu que precisaria se instruir para vir a prestar serviços de qualidade nessa área e evitar danos a terceiros.\nIV. Maria demonstra incapacidade técnica para conduzir um trabalho contábil, mas, ainda assim, aceita fazê-lo por acreditar que, ao recusá-lo, estaria se denegrindo como profissional. Porém, não concordava que poderia induzir os usuários das informações a decisões equivocadas.\nConsiderando as situações hipotéticas, estão em concordância com a NBC PG 01 – Código de Ética Profissional do Contador as atitudes apresentadas em",
     "options": {
       "A": "I, II, III e IV.",
       "B": "IV, apenas.",
@@ -491,10 +947,9 @@
     },
     "discipline": "Legislação e Ética Profissional",
     "correctAnswer": "C",
-    "explanation": "O Código de Ética Profissional do Contador (NBC PG 01/2019) exige que o profissional só aceite e execute tarefas para as quais possua capacidade técnica, conhecimento atualizado e observância aos aspectos legais e normativos pertinentes, recusando trabalhos que estejam além de sua competência ou que violem a legislação. Das situações apresentadas, apenas aquelas em que o contador respeitou esses limites — buscando capacitação adequada e atuando dentro dos preceitos legais — estão em conformidade com o Código, o que corresponde às afirmativas I e III, conforme a alternativa C."
+    "explanation": "O Código de Ética veda aceitar trabalho para o qual o profissional não esteja capacitado. Ana Paula (I) e Márcio (III) recusaram serviços fora de sua competência, como exige a norma. João (II) e Maria (IV) aceitaram trabalhos sem capacitação, o que expõe a classe e pode induzir usuários a erro."
   },
   {
-    "number": 39,
     "question": "'Antônio, contador da Empresa Ganha Sempre Ltda., recebeu a proposta de ter parte dos ganhos de um contrato com a prefeitura, caso concordasse em manipular os resultados da empresa, para que a licitação fosse ganhada.' Tendo aceitado a proposta, é correto afirmar que Antônio cometeu:",
     "options": {
       "A": "Fraude.",
@@ -507,7 +962,6 @@
     "explanation": "Ao aceitar receber parte dos ganhos de um contrato em troca de manipular deliberadamente os resultados da empresa para vencer uma licitação, Antônio praticou um ato intencional e doloso de adulteração de informações contábeis, o que caracteriza fraude, e não mera imperícia (falta de habilidade técnica), negligência (omissão de cuidado) ou imprudência (ação precipitada sem má-fé). Trata-se de conduta antiética e ilícita, correspondendo à alternativa A."
   },
   {
-    "number": 40,
     "question": "'A Ética Profissional envolve aqueles que só se preocupam com os lucros e, por isso, tendem a ter uma menor consciência de grupo.' (SA, 2013.) Sobre a Ética Profissional, é correto afirmar que:",
     "options": {
       "A": "A formação e a atualização profissional constantes permitem aos profissionais exercerem suas atividades de forma mais competente, leal, justa e honesta, atuando sempre dentro da Ética Profissional.",
@@ -520,8 +974,7 @@
     "explanation": "A Ética Profissional do contador pressupõe formação técnica sólida e atualização constante, pois isso permite ao profissional exercer suas atividades com competência, lealdade, justiça e honestidade, valores centrais do Código de Ética Profissional do Contador (NBC PG 01). As demais alternativas contrariam esses princípios ao sugerirem conhecimento parcial, descumprimento de obrigações ou desrespeito à hierarquia institucional como posturas aceitáveis, o que não condiz com a Ética Profissional, tornando correta apenas a alternativa A."
   },
   {
-    "number": 41,
-    "question": "A NBC TG 25 (R1) – Provisões, Passivos Contingentes e Ativos Contingentes estabelece critérios de reconhecimento e bases de mensuração apropriados a provisões e a passivos e ativos contingentes. Diante disso, o contador de uma entidade empresária fez a contabilização da provisão para contingência de cinco processos trabalhistas, com base em seus documentos. Contudo, ele verificou que seria imprescindível consultar o departamento jurídico da entidade sobre quais as probabilidades de perda desses processos. Após a resposta do departamento jurídico, o contador comparou os seus registros com as informações dos advogados, verificando as seguintes classificações: [dados da tabela]. Diante de tais informações, o contador constatou que deveria fazer a contabilização com base nas classificações do departamento jurídico, pois os advogados possuem maior conhecimento e experiência sobre o assunto. Nesse sentido, considerando apenas os dados da tabela, assinale o valor total da provisão a ser contabilizado no Balanço Patrimonial.",
+    "question": "A NBC TG 25 (R1) – Provisões, Passivos Contingentes e Ativos Contingentes estabelece critérios de reconhecimento e bases de mensuração apropriados a provisões e a passivos e ativos contingentes. O contador de uma entidade empresária contabilizou a provisão para contingência de cinco processos trabalhistas com base em seus documentos, mas verificou que seria imprescindível consultar o departamento jurídico sobre as probabilidades de perda. Após a resposta, comparou as classificações:",
     "options": {
       "A": "R$ 133.000,00",
       "B": "R$ 155.000,00",
@@ -530,23 +983,64 @@
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "B",
-    "explanation": "Pela NBC TG 25 (R1), somente as contingências classificadas como de perda provável devem ser reconhecidas como provisão no Balanço Patrimonial; as classificadas como possíveis apenas são divulgadas em nota explicativa (passivo contingente), e as remotas não requerem sequer divulgação. Como o próprio contador reconheceu que a avaliação do departamento jurídico deve prevalecer sobre a sua, somando-se apenas os valores dos processos que os advogados classificaram como de perda provável, chega-se ao valor total de R$ 155.000,00 a ser provisionado, conforme a alternativa B."
+    "explanation": "Pelas classificações do jurídico, só os processos 1 e 2 são de perda provável e devem ser provisionados: 80.000 + 75.000 = R$ 155.000,00. O processo 4 (possível) é apenas divulgado, e os processos 3 e 5 (remotos) não são reconhecidos nem divulgados.",
+    "table": {
+      "headers": [
+        [
+          "Processo",
+          "Classificação do contador",
+          "Classificação do departamento jurídico",
+          "Valor (R$)"
+        ]
+      ],
+      "rows": [
+        [
+          "1",
+          "possível",
+          "provável",
+          "80.000,00"
+        ],
+        [
+          "2",
+          "remota",
+          "provável",
+          "75.000,00"
+        ],
+        [
+          "3",
+          "provável",
+          "remota",
+          "28.000,00"
+        ],
+        [
+          "4",
+          "remota",
+          "possível",
+          "95.000,00"
+        ],
+        [
+          "5",
+          "remota",
+          "remota",
+          "10.000,00"
+        ]
+      ]
+    },
+    "afterTableText": "O contador concluiu que deveria contabilizar com base nas classificações do departamento jurídico. Considerando apenas os dados da tabela, assinale o valor total da provisão a ser contabilizado no Balanço Patrimonial."
   },
   {
-    "number": 42,
-    "question": "O contador de determinada Sociedade Empresária, ao apurar a Demonstração do Resultado para o ano de X1, dispunha das seguintes informações: [dados da tabela]. Considerando tais informações, é correto afirmar que, em X1:",
+    "question": "O contador de determinada Sociedade Empresária, ao apurar a Demonstração do Resultado de X1, dispunha das seguintes informações:\n• Receita Bruta: R$ 100.000,00\n• Lucro Bruto: R$ 48.000,00\n• Participação para Empregados (10%): R$ 1.000,00\n• Prejuízos Acumulados: R$ 20.000,00\n• Receita Líquida: R$ 88.000,00\n• Despesas Operacionais: R$ 4.000,00\n• Abatimentos sobre Vendas: R$ 2.000,00\n• Participação para Administradores (10%): R$ 900,00\n• Custo da Mercadoria Vendida: R$ 40.000,00\n• Despesa com ICMS: R$ 10.000,00\n• Destinação para Imposto de Renda e Contribuição Social: R$ 5.000,00\n• Lucro Líquido: o contador deve calcular esse valor\n• Participação para Partes Beneficiárias (5%)\nConsiderando tais informações, é correto afirmar que, em X1:",
     "options": {
       "A": "O Lucro Líquido é R$ 44.000,00.",
       "B": "O Valor Total das participações é de R$ 10.000,00.",
       "C": "O Resultado do Exercício antes das Participações Societárias é R$ 27.695,00.",
-      "D": "O Lucro antes do Imposto de Renda e Contribuição Social sobre Lucro Líquido é de R$ 35.000,00."
+      "D": "O Lucro antes do Imposto de Renda e Contribuição Social sobre o Lucro Líquido é de R$ 35.000,00."
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "D",
-    "explanation": "Pela Lei nº 6.404/76, a apuração do resultado segue uma ordem específica: primeiro apura-se o Resultado do Exercício antes das Participações, depois se calculam as participações de empregados e administradores sobre o lucro antes do Imposto de Renda e da Contribuição Social (e não depois), para só então se apurar o Lucro Líquido final. Aplicando essa ordem de precedência às informações apresentadas, o Lucro antes do Imposto de Renda e da Contribuição Social sobre o Lucro Líquido em X1 é de R$ 35.000,00, conforme a alternativa D."
+    "explanation": "As participações informadas permitem reconstituir o cálculo: a participação dos empregados (R$ 1.000,00 = 10%) incide sobre R$ 10.000,00, que é o lucro após IR/CS (R$ 30.000,00) deduzido dos prejuízos acumulados (R$ 20.000,00). Logo, o lucro antes do IR/CS é 30.000 + 5.000 = R$ 35.000,00.\nAdministradores: 10% × 9.000 = 900. Partes beneficiárias: 5% × 8.100 = 405. Total das participações = 2.305 (B falsa). Lucro líquido = 30.000 − 2.305 = 27.695, que é o lucro após as participações, e não antes (A e C falsas).\nObservação: pelos dados da DRE (lucro bruto 48.000 − despesas 4.000), o LAIR seria 44.000. O enunciado é inconsistente, e o gabarito preliminar indicou D."
   },
   {
-    "number": 43,
     "question": "De acordo com o que preconiza a Resolução CFC nº 1.328/2011, assinale a afirmativa correta.",
     "options": {
       "A": "Determinado contador, quando atua como perito contador, não precisa seguir as Normas Brasileiras de Contabilidade, pois se trata de um trabalho além do que preconiza tal regulamento.",
@@ -555,12 +1049,11 @@
       "D": "Quando se elabora uma Norma Brasileira de Contabilidade para ser aplicada em casos de asseguração convergente com as Normas Internacionais de Asseguração emitidas pela IFAC, trata-se de uma Norma de Asseguração de Informação Não Histórica – NBC TO."
     },
     "discipline": "Legislação e Ética Profissional",
-    "correctAnswer": "C",
-    "explanation": "A Resolução CFC nº 1.328/2011 estrutura as Normas Brasileiras de Contabilidade em normas profissionais (de conduta) e normas técnicas (procedimentos técnicos), além de prever as Interpretações Técnicas, que são documentos emitidos pelo Conselho Federal de Contabilidade para esclarecer aspectos de natureza contábil ainda não suficientemente definidos nas normas, estabelecendo procedimentos a serem observados pelos profissionais. Essa definição corresponde exatamente à alternativa C, enquanto as demais alternativas descrevem incorretamente o alcance das NBCs ou de suas categorias."
+    "correctAnswer": "D",
+    "explanation": "Pela Resolução CFC nº 1.328/2011, as normas técnicas de asseguração convergentes com as normas da IFAC dividem-se em NBC TA (auditoria), NBC TR (revisão), NBC TO (outros trabalhos de asseguração, ou asseguração de informação não histórica) e NBC TSC (serviços correlatos). Por isso D é correta.\nC descreve o Comunicado Técnico, que esclarece assuntos de natureza contábil com definição de procedimentos, e não a Interpretação Técnica. A: o perito também segue as NBC (NBC PP e NBC TP). B: as normas profissionais tratam da conduta e não dos procedimentos técnicos."
   },
   {
-    "number": 44,
-    "question": "O contador de uma Sociedade Empresarial deverá elaborar a Demonstração do Valor Adicionado para o exercício de X1, com base nas seguintes informações: [detalhes das informações]. De acordo com as informações, é correto afirmar que:",
+    "question": "O contador de uma Sociedade Empresarial deverá elaborar a Demonstração do Valor Adicionado do exercício de X1, com base nas seguintes informações:\n1. Aquisição à vista de mercadoria no valor de R$ 2.000,00, com ICMS à alíquota de 18%;\n2. Receita de vendas de mercadorias de R$ 6.000,00, com destaque do ICMS (alíquota de 18%);\n3. Despesas com pessoal de R$ 200,00, sendo R$ 20,00 de contribuições devidas ao INSS;\n4. Despesas administrativas de consumo de energia elétrica de R$ 150,00;\n5. Venda de um veículo por R$ 600,00, cujo custo de aquisição foi de R$ 500,00, já depreciado em R$ 150,00;\n6. IR e CSLL calculados à alíquota de 10% sobre o lucro; e\n7. Lucro distribuído: 50% retido e 50% como juros sobre o capital próprio e dividendos.\nDemonstração do Resultado: Receita Bruta 6.000,00; (−) ICMS (1.080,00); (=) Vendas Líquidas 4.920,00; (−) CMV (820,00); (=) Lucro Bruto 4.100,00; (−) Despesas operacionais: salários e encargos (200,00) e administrativas (150,00); Lucro na venda de imobilizado 250,00; (=) Lucro antes do IR/CS 4.000,00; (−) IR/CS (400,00); (=) Lucro Líquido 3.600,00.\nDe acordo com as informações, é correto afirmar que:",
     "options": {
       "A": "O Valor Adicionado Bruto é de R$ 5.100,00.",
       "B": "O Valor Adicionado Líquido Produzido pela Entidade é de R$ 5.430,00.",
@@ -568,11 +1061,10 @@
       "D": "O Valor Adicionado distribuído com Juros s/ Capital Próprio e Dividendos e Lucros Retidos é de R$ 5.100,00."
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "C",
-    "explanation": "Na Demonstração do Valor Adicionado, elaborada conforme a NBC TG 09, o Valor Adicionado a Distribuir é repartido entre pessoal, impostos/taxas/contribuições, remuneração de capitais de terceiros e remuneração de capitais próprios. Somando os tributos federais, estaduais e municipais incidentes sobre a atividade da entidade, informados nos dados apresentados, o Valor Adicionado distribuído com Impostos, Taxas e Contribuições totaliza R$ 1.480,00, conforme a alternativa C."
+    "correctAnswer": "A",
+    "explanation": "Na DVA, receitas e insumos entram com os tributos: vendas 6.000 + ganho na venda do imobilizado 250 = 6.250. Insumos: CMV com ICMS (820 ÷ 0,82 = 1.000) + energia 150 = 1.150. Valor adicionado bruto = 6.250 − 1.150 = R$ 5.100,00. Como não há depreciação no período, o valor adicionado líquido também é 5.100 (B falsa).\nDistribuição: pessoal 180; impostos = ICMS líquido (1.080 − 180) 900 + INSS 20 + IR/CS 400 = 1.320 (C falsa); capitais próprios 3.600 (D falsa). Total: 180 + 1.320 + 3.600 = 5.100."
   },
   {
-    "number": 45,
     "question": "'APHA S/A, empresa do setor de energia elétrica, contratou serviços de auditoria independente. Durante a realização dos trabalhos, o auditor observou que os procedimentos contábeis adotados, assim como a escrituração contábil efetuada, apresentaram significativas, importantes e graves discordâncias com as normas estabelecidas pelo Conselho Federal de Contabilidade. Frente à situação, o auditor levou ao conhecimento da administração da empresa, com a qual discutiu a extrema gravidade da situação, haja vista a interpretação equivocada, inclusive, das normas expedidas pela agência reguladora, e propôs os ajustes contábeis necessários e devidos. Após a exposição e as sugestões do auditor, mesmo ciente do alto grau de discordâncias apontado, a empresa decidiu que não seriam promovidas as alterações sugeridas, alegando que a empresa teria seguido o que fora estabelecido pela agência reguladora do setor de energia elétrica, no que tange aos procedimentos e escrituração contábil das empresas reguladas.' Frente à situação descrita, o auditor deverá emitir relatório:",
     "options": {
       "A": "Com 'opinião adversa'.",
@@ -585,12 +1077,11 @@
     "explanation": "Quando o auditor identifica discordâncias significativas, importantes e generalizadas em relação às normas contábeis, e a administração se recusa a promover os ajustes necessários mesmo após serem discutidos e propostos, a distorção é considerada material e generalizada nas demonstrações contábeis. Nessas condições, as normas de auditoria (NBC TA 700/705) exigem a emissão de opinião adversa, e não apenas ressalva (reservada a distorções materiais, porém não generalizadas), conforme a alternativa A."
   },
   {
-    "number": 46,
-    "question": "Os Arts. 171 a 179 do Decreto-Lei nº 2848 de 1940 (Código Penal Brasileiro) versam sobre estelionato e outras fraudes. São inúmeros os tipos de fraudes e catastróficos os impactos causados à instituição vitimada e à sociedade. A fraude é um risco classificado no grupo de risco operacional, pois, habitualmente, ocorre em virtude de adulteração de controles, descumprimento e/ou interpretação discricionária tendenciosa de procedimentos contábeis, desvio de valores, divulgação ilegal de informações etc. Como resultados de estudos feitos, no Brasil, em determinado ano, foram elaborados os gráficos dispostos nas figuras 1, 2 e 3 a seguir: [descrição dos gráficos]. Considerando os conhecimentos contábeis sobre as áreas de uma empresa/organização/instituição, bem como a interpretação dos dados divulgados nas figuras anteriores, resultantes dos estudos realizados, um auditor chegará às seguintes conclusões, EXCETO:",
+    "question": "Os Arts. 171 a 179 do Decreto-Lei nº 2848 de 1940 (Código Penal Brasileiro) versam sobre estelionato e outras fraudes. São inúmeros os tipos de fraudes e catastróficos os impactos causados à instituição vitimada e à sociedade. A fraude é um risco classificado no grupo de risco operacional, pois, habitualmente, ocorre em virtude de adulteração de controles, descumprimento e/ou interpretação discricionária tendenciosa de procedimentos contábeis, desvio de valores, divulgação ilegal de informações etc. Como resultados de estudos feitos, no Brasil, em determinado ano, foram elaborados os gráficos dispostos nas figuras 1, 2 e 3 a seguir: Figura 1 – Áreas mais suscetíveis às fraudes; Figura 2 – Índice de recuperação de perdas (% de recuperação das perdas × % de empresas vitimadas); Figura 3 – Origem dos atos fraudulentos. (Os gráficos originais não são reproduzidos aqui; a alternativa a ser identificada não depende dos valores exatos.). Considerando os conhecimentos contábeis sobre as áreas de uma empresa/organização/instituição, bem como a interpretação dos dados divulgados nas figuras anteriores, resultantes dos estudos realizados, um auditor chegará às seguintes conclusões, EXCETO:",
     "options": {
       "A": "As áreas mais suscetíveis de fraudes são aquelas onde, normalmente, podem estar concentrados os principais ativos da empresa.",
       "B": "Os maiores responsáveis por fraudes são os funcionários, seguidos pelos prestadores de serviços e fornecedores, respectivamente.",
-      "C": "Menos de 10% das vítimas de fraudes conseguen recuperar suas perdas totalmente; e, mais de 20% conseguem recuperar em torno de 25% de suas perdas.",
+      "C": "Menos de 10% das vítimas de fraudes conseguem recuperar suas perdas totalmente; e, mais de 20% conseguem recuperar em torno de 25% de suas perdas.",
       "D": "A atenção na contratação e no acompanhamento de funcionários, principalmente aqueles alocados na área financeira e na área contábil, reduzirá as fraudes em 58%."
     },
     "discipline": "Auditoria Contábil",
@@ -598,7 +1089,6 @@
     "explanation": "As figuras descrevem estatísticas observacionais sobre quem comete fraudes, em quais áreas elas se concentram e a taxa de recuperação das perdas pelas vítimas — dados que permitem inferências sobre correlação e frequência, mas não sustentam uma afirmação de causalidade precisa como 'reduzirá as fraudes em 58%'. Não é possível, a partir de dados estatísticos descritivos sobre ocorrências passadas, garantir um percentual exato de redução futura decorrente de uma medida de controle específica, o que torna a alternativa D a conclusão indevida (EXCETO), diferentemente das demais, que são inferências diretas e razoáveis a partir dos gráficos."
   },
   {
-    "number": 47,
     "question": "'Luciano, proprietário de uma determinada empresa falece, e, após divergências conciliatórias de seus beneficiários, o Juiz nomeia o perito contador Bertoldo, devidamente registrado, com o objetivo de inventariar contabilmente os bens dos herdeiros. Uma das filhas de Luciano, Marinete, para se certificar da transparência dos trabalhos do perito nomeado pelo Juiz, resolve contratar Pedro, um contador, como perito assistente técnico. Ao final dos trabalhos, Bertoldo elaborou um laudo pericial com a sua opinião sobre o patrimônio disputado pelos familiares na Justiça. Marinete não ficou satisfeita com o laudo publicado pelo perito e chama Pedro (perito assistente) para uma conversa a respeito.' Mesmo não havendo determinação em juízo, definindo o prazo para emissão do seu parecer, cabe a Pedro, perito assistente:",
     "options": {
       "A": "Emitir, imediatamente, outro laudo pericial.",
@@ -611,7 +1101,6 @@
     "explanation": "Não havendo prazo fixado pelo juízo para a manifestação do perito assistente técnico, aplica-se por analogia a norma processual que prevê o prazo de dez dias, contado da entrega/publicação do laudo pericial oficial, para que os assistentes técnicos apresentem seus pareceres. Assim, Pedro deve aguardar esse prazo de dez dias após a publicação do laudo de Bertoldo antes de emitir seu parecer técnico, conforme a alternativa C."
   },
   {
-    "number": 48,
     "question": "'O Juiz, em perícia judicial, nomeou Roberto (contador), como perito contábil para realizar o levantamento do balanço patrimonial de empresas envolvidas em um processo litigioso.' Ao elaborar a proposta de honorários, Roberto NÃO deverá considerar:",
     "options": {
       "A": "Laudos interprofissionais.",
@@ -620,12 +1109,11 @@
       "D": "Local da coleta de provas e realização da perícia."
     },
     "discipline": "Perícia Contábil",
-    "correctAnswer": "A",
-    "explanation": "Na elaboração da proposta de honorários periciais, o perito contábil deve considerar fatores como os prazos de execução, o local de coleta de provas e realização da perícia e eventuais quesitos suplementares, pois todos impactam diretamente o tempo e o custo do seu próprio trabalho técnico. Já os laudos interprofissionais (de outros profissionais, de áreas distintas da contábil) não integram o escopo da perícia contábil nem servem de base para os honorários do perito contador, conforme a alternativa A."
+    "correctAnswer": "C",
+    "explanation": "Na proposta de honorários, o perito considera, entre outros fatores, os prazos de execução, o local de coleta de provas e realização da perícia e, se for o caso, os laudos interprofissionais. O gabarito preliminar indicou C: os quesitos suplementares não são previsíveis no momento da proposta e, se apresentados, podem gerar pedido de honorários complementares.\nObservação: a NBC PP 01 (R1), de 2020, passou a orientar o perito a considerar na proposta a possibilidade de quesitos suplementares. Observação: este exame só tem gabarito preliminar publicado."
   },
   {
-    "number": 49,
-    "question": "Dentre os variados aspectos linguísticos que foram empregados no texto, destaca-se a flexão de algumas palavras mediante a necessidade do acréscimo de morfemas desinenciais. Assim, leia e analise as afirmativas a seguir sobre o aspecto mencionado e assinale a correta.",
+    "question": "Leia o texto a seguir para responder à questão.\n“O futebol é uma das principais práticas desportivas e, inclusive, atração cultural para o povo brasileiro, o que, consequentemente, provoca reflexos na economia do país ao gerar empregos diretos e indiretos no mercado, por seu potencial econômico. A notoriedade do futebol, como modalidade esportiva, foi um dos principais fatores a fazer com que o esporte se consolidasse também como uma área de negócio. A importância social e econômica do esporte tornou praticamente necessário que os clubes de futebol utilizassem a contabilidade, aliada às ferramentas de gestão, no processo de geração de informações para a tomada de decisão.\nEmbora o futebol movimente grandes volumes de recursos, é destacado por Silva, Teixeira e Niyama (2009, p. 1) que “as discussões recentes na imprensa esportiva sobre a viabilidade financeira de alguns clubes, o elevado endividamento, a falta de controle financeiro e os problemas de governança corporativa alertam para a relevância da contabilidade para estas entidades”. Por isso, o estudo da contabilidade aplicada às entidades desportivas é considerado relevante e, nesse sentido, normas contábeis foram instituídas para orientar o processo de contabilização dos fatos relativos às transações de entidades desportivas profissionais, de tal modo que se atribui à Contabilidade um papel imprescindível para a transparência econômico-financeira dessas entidades, bem como no auxílio à sua gestão.”\n(BRAGATO, C. M. A. V.; SILVA, M. A. RBC nº 243, maio/jun. 2020. Fragmento adaptado.)\nDentre os variados aspectos linguísticos que foram empregados no texto, destaca-se a flexão de algumas palavras mediante a necessidade do acréscimo de morfemas desinenciais. Assim, leia e analise as afirmativas a seguir sobre o aspecto mencionado e assinale a correta.",
     "options": {
       "A": "O emprego do adjetivo 'necessário', conforme visto no 1º§ ou como parte integrante de uma expressão, será sempre invariável.",
       "B": "A forma verbal 'tornou' em 'tornou praticamente necessário' não apresenta flexão de número por tratar-se de verbo impessoal.",
@@ -637,8 +1125,7 @@
     "explanation": "Na construção 'um dos principais fatores a fazer', a expressão infinitiva 'a fazer' equivale a uma oração relativa reduzida, podendo ser desenvolvida tanto como 'que fizeram' (concordância com o núcleo plural 'fatores') quanto como 'que fez' (concordância com o numeral 'um', tomado como referência singular), ambas as construções sendo gramaticalmente corretas em expressões partitivas do tipo 'um dos que'. A escolha entre uma ou outra forma depende apenas da ênfase ou intenção discursiva do autor, sem comprometer a correção gramatical, conforme a alternativa D."
   },
   {
-    "number": 50,
-    "question": "O segundo parágrafo do texto é composto por dois períodos iniciados por elementos específicos de conexão textual que contribuem para a progressão das ideias apresentadas e produção de efeito de sentido desejado pelas autoras. Sobre a referência anterior, pode-se afirmar que:",
+    "question": "Leia o texto a seguir para responder à questão.\n“O futebol é uma das principais práticas desportivas e, inclusive, atração cultural para o povo brasileiro, o que, consequentemente, provoca reflexos na economia do país ao gerar empregos diretos e indiretos no mercado, por seu potencial econômico. A notoriedade do futebol, como modalidade esportiva, foi um dos principais fatores a fazer com que o esporte se consolidasse também como uma área de negócio. A importância social e econômica do esporte tornou praticamente necessário que os clubes de futebol utilizassem a contabilidade, aliada às ferramentas de gestão, no processo de geração de informações para a tomada de decisão.\nEmbora o futebol movimente grandes volumes de recursos, é destacado por Silva, Teixeira e Niyama (2009, p. 1) que “as discussões recentes na imprensa esportiva sobre a viabilidade financeira de alguns clubes, o elevado endividamento, a falta de controle financeiro e os problemas de governança corporativa alertam para a relevância da contabilidade para estas entidades”. Por isso, o estudo da contabilidade aplicada às entidades desportivas é considerado relevante e, nesse sentido, normas contábeis foram instituídas para orientar o processo de contabilização dos fatos relativos às transações de entidades desportivas profissionais, de tal modo que se atribui à Contabilidade um papel imprescindível para a transparência econômico-financeira dessas entidades, bem como no auxílio à sua gestão.”\n(BRAGATO, C. M. A. V.; SILVA, M. A. RBC nº 243, maio/jun. 2020. Fragmento adaptado.)\nO segundo parágrafo do texto é composto por dois períodos iniciados por elementos específicos de conexão textual que contribuem para a progressão das ideias apresentadas e produção de efeito de sentido desejado pelas autoras. Sobre a referência anterior, pode-se afirmar que:",
     "options": {
       "A": "O primeiro período apresenta uma representação hipotética seguida de uma explicação iniciada no segundo período.",
       "B": "O parágrafo inicia-se com uma informação considerada como fato real seguindo-se, no segundo período, de expressão da continuação lógica do raciocínio.",
@@ -646,7 +1133,7 @@
       "D": "O fato de o futebol ser apresentado como uma atividade capaz de movimentar uma quantia considerável de recursos é visto como fundamental para que a Contabilidade tenha, nessa área, uma forte e necessária atuação."
     },
     "discipline": "Língua Portuguesa Aplicada",
-    "correctAnswer": "D",
-    "explanation": "O segundo parágrafo é introduzido pela conjunção concessiva 'Embora', que apresenta uma ideia dada como fato (o futebol efetivamente movimenta uma quantia considerável de recursos), e não uma hipótese, sendo seguida de uma conclusão sobre a atuação da Contabilidade nessa área. Assim, o texto reconhece a relevância econômica do futebol como fundamento para justificar a necessidade e a importância da atuação contábil nesse setor, conforme descreve corretamente a alternativa D."
+    "correctAnswer": "B",
+    "explanation": "O primeiro período começa com “Embora”, concessiva que apresenta um fato real (o futebol movimenta grandes volumes de recursos), e não uma hipótese (A falsa). O segundo período começa com “Por isso”, que expressa a continuação lógica (conclusão) do raciocínio (B correta). Trocar por “Ainda que o futebol movimentasse” traria sentido hipotético (C falsa). D inverte a ideia: o texto destaca os problemas financeiros e de governança como motivo da relevância da contabilidade, e não o volume de recursos em si."
   }
 ]

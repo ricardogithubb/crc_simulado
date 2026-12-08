@@ -102,6 +102,7 @@ $(document).ready(function () {
             'https://ricardogithubb.github.io/crc_simulado/www/questions/questions_crc_2023_1.json',
             'https://ricardogithubb.github.io/crc_simulado/www/questions/questions_crc_2023_2.json',
             'https://ricardogithubb.github.io/crc_simulado/www/questions/questions_crc_2024_1.json',
+            'https://ricardogithubb.github.io/crc_simulado/www/questions/questions_crc_2024_1_nacional.json',
             'https://ricardogithubb.github.io/crc_simulado/www/questions/questions_crc_2024_2.json',
             'https://ricardogithubb.github.io/crc_simulado/www/questions/questions_crc_2025_1.json',
             'https://ricardogithubb.github.io/crc_simulado/www/questions/questions_crc_2025_2.json',
@@ -133,6 +134,7 @@ $(document).ready(function () {
                     'questions/questions_crc_2023_1.json',
                     'questions/questions_crc_2023_2.json',
                     'questions/questions_crc_2024_1.json',
+                    'questions/questions_crc_2024_1_nacional.json',
                     'questions/questions_crc_2024_2.json',
                     'questions/questions_crc_2025_1.json',
                     'questions/questions_crc_2025_2.json',
@@ -275,6 +277,10 @@ $(document).ready(function () {
         const currentQuestion = filteredQuestions[currentQuestionIndex];
         questionTextElement.textContent = currentQuestion.question;
 
+        // Sempre exibir a questão a partir do topo do enunciado
+        questionContainer.closest('.quiz-content').scrollTop = 0;
+        window.scrollTo(0, 0);
+
         const tableContainer = document.getElementById('question-table-container');
         tableContainer.innerHTML = '';
 
@@ -291,7 +297,11 @@ $(document).ready(function () {
             // Cabeçalho
             html += '<thead>';
 
-            currentQuestion.table.headers.forEach(headerRow => {
+            // Aceita cabeçalho com uma linha simples (["A","B"]) ou várias linhas ([["A","B"]])
+            const headers = currentQuestion.table.headers;
+            const headerRows = headers.length && !headers.every(Array.isArray) ? [headers] : headers;
+
+            headerRows.forEach(headerRow => {
                 html += '<tr>';
 
                 headerRow.forEach(header => {
@@ -307,7 +317,7 @@ $(document).ready(function () {
                 html += '</tr>';
             });
 
-            html += '</thead>';
+            html += '</thead><tbody>';
 
             // Dados
             currentQuestion.table.rows.forEach(row => {
@@ -323,6 +333,11 @@ $(document).ready(function () {
             html += '</tbody></table>';
 
             tableContainer.innerHTML = html;
+
+            // Tabela mais larga que a tela: avisar que dá para arrastar para o lado
+            if (tableContainer.scrollWidth > tableContainer.clientWidth + 1) {
+                tableContainer.insertAdjacentHTML('afterbegin', '<div class="table-scroll-hint">↔ Arraste a tabela para o lado para ver todas as colunas</div>');
+            }
         }
 
         currentQuestionElement.textContent = `Questão ${currentQuestionIndex + 1}`;
@@ -352,6 +367,9 @@ $(document).ready(function () {
         const selectedOption = event.currentTarget;
         const selectedAnswer = selectedOption.getAttribute('data-option');
         const correctAnswer = filteredQuestions[currentQuestionIndex].correctAnswer;
+        // Questão anulada pela banca (gabarito "*"): qualquer resposta vale o ponto, como no exame
+        const annulled = !/^[ABCD]$/.test(correctAnswer);
+        const isCorrect = annulled || selectedAnswer === correctAnswer;
 
         // Desabilitar clique em outras opções
         optionElements.forEach(option => {
@@ -363,20 +381,19 @@ $(document).ready(function () {
         });
 
         // Verificar se a resposta está correta
-        if (selectedAnswer === correctAnswer) {
-            selectedOption.classList.add('correct');
-            score++;
-        } else {
-            selectedOption.classList.add('incorrect');
-        }
+        selectedOption.classList.add(isCorrect ? 'correct' : 'incorrect');
 
         // Registrar resposta do usuário
         userAnswers[currentQuestionIndex] = {
             question: filteredQuestions[currentQuestionIndex].question,
             selected: selectedAnswer,
             correct: correctAnswer,
-            isCorrect: selectedAnswer === correctAnswer
+            isCorrect
         };
+
+        // Recalcula o placar a partir das respostas (evita contar a mesma questão
+        // duas vezes quando o simulado é retomado depois de sair sem avançar)
+        score = userAnswers.filter(a => a && a.isCorrect).length;
 
         // Mostrar botão próximo
         nextButton.classList.remove('hidden');
@@ -498,6 +515,11 @@ $(document).ready(function () {
     }
 
 
-    // Iniciar o aplicativo quando a página carregar
-    window.addEventListener('load', init);
+    // Iniciar o aplicativo quando a página carregar. O ready do jQuery 3 é assíncrono:
+    // se o "load" já tiver disparado, o listener nunca seria chamado e o app não iniciaria.
+    if (document.readyState === 'complete') {
+        init();
+    } else {
+        window.addEventListener('load', init);
+    }
 });

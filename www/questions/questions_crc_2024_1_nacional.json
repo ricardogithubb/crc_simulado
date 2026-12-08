@@ -1,0 +1,809 @@
+[
+  {
+    "question": "O escritor Érico Veríssimo falou sobre o consumidor: “O objetivo do consumidor não é o de possuir coisas, mas de consumir cada vez mais e mais, a fim de com isso compensar seu vácuo interior, sua passividade, sua solidão, seu tédio e sua ansiedade.”\nSeguindo a opinião do autor, o consumidor inveterado",
+    "options": {
+      "A": "pretende possuir cada vez mais.",
+      "B": "procura compensar algumas deficiências.",
+      "C": "mostra tendência a economizar exageradamente.",
+      "D": "vive permanentemente com dificuldades econômicas."
+    },
+    "discipline": "Língua Portuguesa Aplicada",
+    "correctAnswer": "B",
+    "explanation": "Segundo o autor, o consumidor consome “a fim de compensar” vácuo interior, passividade, solidão, tédio e ansiedade, isto é, deficiências pessoais. A alternativa A contradiz o texto (“não é o de possuir coisas”); C e D não têm apoio no trecho."
+  },
+  {
+    "question": "Os adjetivos podem representar estados, características, qualidades ou relações. Assinale a frase em que o adjetivo destacado indica um estado.",
+    "options": {
+      "A": "Profetizar o futuro não é difícil, mas é perigoso.",
+      "B": "Para o homem trabalhador, o tempo é elástico.",
+      "C": "Estamos sempre preocupados com o que vai acontecer.",
+      "D": "O futuro é a mais valiosa fonte de renda da imaginação."
+    },
+    "discipline": "Língua Portuguesa Aplicada",
+    "correctAnswer": "C",
+    "explanation": "“Preocupados”, ligado ao verbo “estar”, expressa uma condição passageira do sujeito, ou seja, um estado. Nas demais frases os adjetivos indicam características ou qualidades atribuídas aos seres (difícil/perigoso, trabalhador/elástico, valiosa)."
+  },
+  {
+    "question": "Um determinado investimento foi realizado em 31/12/20X1, sob o regime de juros compostos, cuja taxa era de 2% ao mês. O aporte inicial foi de R$ 12.000. O valor total dos juros obtidos na operação, se ela for liquidada em 31/12/20X2, é de",
+    "options": {
+      "A": "R$ 15.218,90.",
+      "B": "R$ 14.880,00.",
+      "C": "R$ 3.218,90.",
+      "D": "R$ 2.880,00."
+    },
+    "discipline": "Matemática Financeira e Estatística",
+    "correctAnswer": "C",
+    "explanation": "São 12 meses de aplicação. Montante = 12.000 × (1,02)^12 = 12.000 × 1,268242 ≈ R$ 15.218,90. Juros = montante − capital = 15.218,90 − 12.000 = R$ 3.218,90. A alternativa A é o montante; D seria o juro simples (12.000 × 2% × 12)."
+  },
+  {
+    "question": "Uma firma de auditoria foi contratada para realizar um trabalho em uma empresa do ramo automobilístico. Os auditores independentes definiram, em seu processo de amostragem, que irão selecionar a partir do método aleatório (disposto como um dos principais pela NBC TA 530 – Amostragem) apenas uma nota fiscal de venda por mês para sua posterior análise. Para o mês de novembro de 20X1, as notas fiscais de venda foram assim distribuídas:",
+    "options": {
+      "A": "5%.",
+      "B": "20%.",
+      "C": "25%.",
+      "D": "50%."
+    },
+    "discipline": "Matemática Financeira e Estatística",
+    "correctAnswer": "B",
+    "explanation": "Total de notas fiscais = 5 + 7 + 7 + 6 = 25. Notas de veículos pretos com câmbio manual = 5. Probabilidade = 5 ÷ 25 = 0,20 = 20%.",
+    "table": {
+      "headers": [
+        [
+          "Cor do veículo / Tipo de câmbio",
+          "Preto",
+          "Prateado"
+        ]
+      ],
+      "rows": [
+        [
+          "Câmbio manual",
+          "5",
+          "7"
+        ],
+        [
+          "Câmbio automático",
+          "7",
+          "6"
+        ]
+      ]
+    },
+    "afterTableText": "Considerando o exposto, a probabilidade de que seja selecionada uma nota fiscal referente à venda de um veículo de cor preta e de câmbio manual na amostragem de novembro de 20X1 é igual a"
+  },
+  {
+    "question": "João comunicou a Maria que:\nI. a Lei nº X, editada pela União, disciplinou as situações em que poderia ocorrer a renúncia a determinada posição jurídica;\nII. a renúncia, para ser válida, deveria observar os estritos termos legais;\nIII. Pedro renunciou a um direito que deixou de integrar a sua esfera jurídica e, automaticamente, passou a integrar a esfera jurídica de Maria.\nNas situações descritas por João em I, II e III, estamos perante, respectivamente, os denominados:",
+    "options": {
+      "A": "poder estatal, direito positivo e direito natural.",
+      "B": "direito objetivo, direito natural e faculdade jurídica.",
+      "C": "direito positivo, direito objetivo e direito subjetivo.",
+      "D": "direito subjetivo, direito natural e dinâmica relacional."
+    },
+    "discipline": "Noções de Direito e Legislação Aplicada",
+    "correctAnswer": "C",
+    "explanation": "I – Lei editada pelo Estado: direito positivo. II – A norma que impõe a observância dos termos legais é o direito objetivo (norma agendi). III – O poder de agir que integra a esfera jurídica de uma pessoa é o direito subjetivo (facultas agendi)."
+  },
+  {
+    "question": "Pedro é empregado, há exatos três anos, da sociedade empresária Alfa, que cumpria todas as suas obrigações, a começar pelo rigoroso pagamento do salário mensal dos seus empregados. No entanto, Maria, sua superior hierárquica, decidiu que Pedro não vinha cumprindo a contento suas obrigações, logo, deveria ser demitido. À luz desse quadro, Maria consultou o Departamento de Recursos Humanos em relação à concessão de aviso prévio a Pedro, sendo-lhe corretamente informado que",
+    "options": {
+      "A": "cabe a Alfa optar pela concessão de aviso prévio ou pela permanência de Pedro em casa, sem remuneração.",
+      "B": "o aviso prévio a ser dado a Pedro é de 30 (trinta) dias.",
+      "C": "é necessário o pagamento de indenização correspondente a um mês de trabalho.",
+      "D": "o aviso prévio a ser dado a Pedro é de 39 (trinta e nove) dias."
+    },
+    "discipline": "Noções de Direito e Legislação Aplicada",
+    "correctAnswer": "D",
+    "explanation": "Pela Lei nº 12.506/2011, o aviso prévio é de 30 dias para até um ano de serviço, acrescido de 3 dias por ano completo trabalhado, até o máximo de 90 dias. Com três anos: 30 + 3 × 3 = 39 dias."
+  },
+  {
+    "question": "A sociedade empresária Delta acabou de ser constituída, o que foi feito com estrita observância da sistemática legal, tendo por objeto a venda de livros. No dia imediatamente anterior ao início de suas atividades, os sócios da Delta questionaram o seu contador sobre a respectiva carga tributária, mais especificamente a respeito dos tributos que Delta estava obrigada a recolher. O contador respondeu corretamente que Delta, em razão do seu objeto social,",
+    "options": {
+      "A": "não recolheria nenhum tributo.",
+      "B": "somente recolheria impostos.",
+      "C": "recolheria taxas.",
+      "D": "somente recolheria contribuições de melhoria."
+    },
+    "discipline": "Noções de Direito e Legislação Aplicada",
+    "correctAnswer": "C",
+    "explanation": "A Constituição (art. 150, VI, “d”) dá imunidade apenas de impostos aos livros, jornais, periódicos e ao papel destinado à sua impressão. A imunidade não alcança taxas, que continuam devidas. Por isso Delta recolheria taxas (A e B estão erradas; D é limitada demais)."
+  },
+  {
+    "question": "Na aplicação das sanções éticas, avalie os itens a seguir:\nI. A gravidade da infração.\nII. A punição ética anterior transitada em julgado.\nIII. A aplicação de salvaguardas.\nIV. A ação ou omissão que macule publicamente a imagem do contador.\nPodem ser considerados agravantes os itens",
+    "options": {
+      "A": "I e II, apenas.",
+      "B": "I, II e III.",
+      "C": "I, II e IV.",
+      "D": "II, III e IV."
+    },
+    "discipline": "Legislação e Ética Profissional",
+    "correctAnswer": "C",
+    "explanation": "O Código de Ética Profissional do Contador (NBC PG 01) considera agravantes: a ação ou omissão que macule publicamente a imagem do contador, a punição ética anterior transitada em julgado e a gravidade da infração. A aplicação de salvaguardas é medida que reduz ameaças e pode ser atenuante, não agravante."
+  },
+  {
+    "question": "Avalie, com base no Código de Ética do contador, se os deveres do contador incluem, entre outros:\nI. exercer a profissão com zelo, diligência, honestidade e capacidade técnica, observando as Normas Brasileiras de Contabilidade e a legislação vigente, resguardando o interesse público, os interesses de seus clientes ou empregadores, sem prejuízo da dignidade e independência profissionais;\nII. recusar sua indicação em trabalho quando reconheça não se achar capacitado para a especialização requerida;\nIII. guardar sigilo sobre o que souber em razão do exercício profissional, inclusive no âmbito do serviço público, ressalvados os casos previstos em lei ou quando solicitado por autoridades competentes, entre estas os Conselhos Federal e Regionais de Contabilidade.\nEstá correto o que se afirma em:",
+    "options": {
+      "A": "I e II, apenas.",
+      "B": "I e III, apenas.",
+      "C": "II e III, apenas.",
+      "D": "I, II e III."
+    },
+    "discipline": "Legislação e Ética Profissional",
+    "correctAnswer": "D",
+    "explanation": "Os três itens reproduzem deveres do contador previstos no Código de Ética Profissional (NBC PG 01, item 4): zelo e capacidade técnica, recusa de trabalho para o qual não esteja capacitado e sigilo profissional, ressalvados os casos legais e as solicitações dos Conselhos."
+  },
+  {
+    "question": "A ética pode ser aplicada em praticamente todas as nossas ações. Em algumas, ela terá um peso maior que em outras e o importante é buscar agir de acordo com princípios morais e valores alinhados ao que consideramos mais justo para nós e para os outros. Isto é, pensar no que faz mais sentido para o contexto e a melhoria de todos e não apenas em nosso próprio ganho pessoal.\nCom base na reflexão, avalie se as afirmativas a seguir são falsas (F) ou verdadeiras (V):\n( ) No ambiente de trabalho, a ética é fundamental para garantir um ambiente saudável e produtivo entre as pessoas.\n( ) Agir de forma ética pode ser ter uma postura respeitosa em relação aos colegas, clientes e fornecedores; manter a confidencialidade das informações e evitar conflitos de interesse.\n( ) A ética envolve tomar decisões justas, cumprindo as leis e normas regulatórias e considerando o impacto de nossas ações em relação aos outros.\nAs afirmativas são, respectivamente,",
+    "options": {
+      "A": "V – V – V.",
+      "B": "V – F – F.",
+      "C": "F – V – V.",
+      "D": "F – F – F."
+    },
+    "discipline": "Legislação e Ética Profissional",
+    "correctAnswer": "A",
+    "explanation": "As três afirmativas estão de acordo com o texto: a ética favorece um ambiente de trabalho saudável, se manifesta no respeito, na confidencialidade e na prevenção de conflitos de interesse, e envolve decisões justas que consideram as leis e o impacto sobre os outros."
+  },
+  {
+    "question": "Desreconhecimento é a retirada de parte ou da totalidade de ativo ou passivo reconhecido do balanço patrimonial da entidade. O desreconhecimento normalmente ocorre quando esse item não atende mais à definição de ativo ou passivo, que expirou, foi consumido, recebido, executado ou transferido. A máquina utilizada para a produção do principal produto de uma determinada entidade deve ser desreconhecida quando",
+    "options": {
+      "A": "perder todo o potencial de produzir benefícios econômicos para a entidade.",
+      "B": "estiver parcialmente depreciado.",
+      "C": "sofrer perda de valor recuperável.",
+      "D": "estiver sob controle da entidade."
+    },
+    "discipline": "Teoria da Contabilidade",
+    "correctAnswer": "A",
+    "explanation": "Ativo é um recurso econômico com potencial de produzir benefícios econômicos. Quando a máquina perde todo esse potencial, deixa de atender à definição de ativo e deve ser desreconhecida. Depreciação parcial e perda por valor recuperável apenas reduzem o valor contábil; estar sob controle é condição para o reconhecimento."
+  },
+  {
+    "question": "Conforme a NBC TG – ESTRUTURA CONCEITUAL, uma Receita reflete aumento nos ativos, ou redução nos passivos, que resultam em aumentos no patrimônio líquido, exceto aqueles referentes a contribuições de detentores de direitos sobre o patrimônio. Avalie se são reconhecidos como Receita, nesse contexto, os seguintes itens:\nI. Ganho de aplicação financeira.\nII. Transferência de estoques a clientes.\nIII. Ganho na venda de imobilizado.\nIV. Entrada de recursos pela emissão/venda de debêntures.\nV. Entrada de recursos pela integralização do capital social.\nVI. Ganho na venda de ações em tesouraria.\nSão considerados receitas os itens",
+    "options": {
+      "A": "IV, V e VI.",
+      "B": "II, III e VI.",
+      "C": "I, III e IV.",
+      "D": "I, II e III."
+    },
+    "discipline": "Princípios de Contabilidade e Normas Brasileiras de Contabilidade",
+    "correctAnswer": "D",
+    "explanation": "I, II e III aumentam o patrimônio líquido sem contribuição dos sócios, portanto são receitas (no sentido amplo, incluindo ganhos). IV gera passivo (debêntures), não receita. V e VI são transações com detentores de direitos sobre o patrimônio: a integralização de capital e o ganho com ações em tesouraria são registrados diretamente no PL."
+  },
+  {
+    "question": "O conceito de Capital é adotado pela maioria das entidades na elaboração das Demonstrações Contábeis. A seleção do conceito apropriado de Capital pela entidade deve ser baseada nas necessidades dos seus usuários, principalmente, os preocupados com a manutenção de capital nominal investido ou com o poder de compra do capital investido. A manutenção do Capital em que o lucro é auferido somente se o montante dos ativos líquidos no final do período exceder o montante dos ativos líquidos no início do período, após excluir quaisquer distribuições para, e contribuições de, sócios durante o período, é a Manutenção do",
+    "options": {
+      "A": "Capital Físico.",
+      "B": "Capital Financeiro.",
+      "C": "Capital Social.",
+      "D": "Capital Integralizado."
+    },
+    "discipline": "Princípios de Contabilidade e Normas Brasileiras de Contabilidade",
+    "correctAnswer": "B",
+    "explanation": "A definição descrita (lucro somente quando os ativos líquidos finais excedem os iniciais, excluídas transações com sócios) é a da manutenção do capital financeiro, conforme a Estrutura Conceitual. Na manutenção do capital físico, compara-se a capacidade produtiva física da entidade."
+  },
+  {
+    "question": "As demonstrações contábeis são normalmente elaboradas com base na suposição de que a entidade que reporta está em continuidade operacional. Desse modo, presume-se que a entidade não tem a intenção e nem a necessidade de",
+    "options": {
+      "A": "tornar-se internacional.",
+      "B": "modificar a sua atividade-fim.",
+      "C": "entrar em liquidação ou deixar de negociar.",
+      "D": "expandir os seus negócios para outras localidades."
+    },
+    "discipline": "Princípios de Contabilidade e Normas Brasileiras de Contabilidade",
+    "correctAnswer": "C",
+    "explanation": "Pela Estrutura Conceitual, a premissa de continuidade operacional presume que a entidade continuará em operação no futuro previsível, sem a intenção nem a necessidade de entrar em liquidação ou deixar de negociar."
+  },
+  {
+    "question": "Conforme a NBC TG 04 (R4) – ATIVO INTANGÍVEL, não são exemplos de gastos a serem reconhecidos como despesa aqueles incorridos com",
+    "options": {
+      "A": "atividades pré-operacionais destinadas a constituir a empresa.",
+      "B": "treinamento do pessoal próprio.",
+      "C": "publicidade e atividades promocionais.",
+      "D": "o desenvolvimento de ativos intangíveis gerados internamente."
+    },
+    "discipline": "Princípios de Contabilidade e Normas Brasileiras de Contabilidade",
+    "correctAnswer": "D",
+    "explanation": "A NBC TG 04 lista como despesas, entre outros, os gastos com atividades pré-operacionais, treinamento e publicidade. Já os gastos na fase de desenvolvimento de intangíveis gerados internamente podem ser capitalizados quando atendidos os critérios da norma (viabilidade técnica, intenção e capacidade de concluir, benefícios futuros etc.)."
+  },
+  {
+    "question": "A Sociedade A possui 65% de ações com direito a voto sobre a Sociedade B, cujo Patrimônio Líquido equivale a R$2.000.000. Com essa participação a Sociedade A exerce o controle da sociedade B. Durante o exercício de 2023, a Sociedade “B” apresentou um lucro de R$200.000.\nDiante dos dados apresentados, e de acordo com a NBC TG 18 (R3) – INVESTIMENTO EM COLIGADA, em Controlada e em Empreendimento Controlado em Conjunto, a Sociedade A efetuará, em suas demonstrações contábeis individuais, um registro de",
+    "options": {
+      "A": "débito em Caixa e crédito em Investimentos na Sociedade B no valor de R$130.000.",
+      "B": "débito em Investimentos na Sociedade B e crédito em Receita de equivalência patrimonial no valor de R$200.000.",
+      "C": "débito em Receita de equivalência patrimonial e crédito em Investimentos na Sociedade B no valor de R$200.000.",
+      "D": "débito em Investimentos na Sociedade B e crédito em Receita de equivalência patrimonial no valor de R$130.000."
+    },
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "D",
+    "explanation": "Pelo método da equivalência patrimonial, a controladora reconhece sua parte no lucro da controlada: 65% × 200.000 = R$ 130.000, debitando Investimentos e creditando Receita de equivalência patrimonial. O débito em Caixa ocorreria apenas no recebimento de dividendos."
+  },
+  {
+    "question": "Sem observar as exceções previstas no item 4.1.5 da NBC TG 48 – INSTRUMENTOS FINANCEIROS, um ativo financeiro que, para a entidade que reporta a informação, é mantido dentro de modelo de negócios, cujo objetivo seja atingido tanto pelo recebimento de fluxos de caixa contratuais quanto pela venda de ativos financeiros, e se os termos contratuais do ativo financeiro derem origem, em datas especificadas, a fluxos de caixa que constituam exclusivamente pagamentos de principal e juros sobre o valor do principal em aberto, deve ser mensurado no momento subsequente ao",
+    "options": {
+      "A": "Custo Amortizado.",
+      "B": "Valor Justo Por Meio de Outros Resultados Abrangentes.",
+      "C": "Valor Justo Por Meio de Resultado.",
+      "D": "Valor Realizável Líquido."
+    },
+    "discipline": "Princípios de Contabilidade e Normas Brasileiras de Contabilidade",
+    "correctAnswer": "B",
+    "explanation": "Pela NBC TG 48 (item 4.1.2A), o ativo mantido em modelo de negócios cujo objetivo é tanto receber fluxos contratuais quanto vender, com fluxos que são apenas principal e juros, é mensurado ao valor justo por meio de outros resultados abrangentes. Se o objetivo fosse só receber os fluxos, seria custo amortizado."
+  },
+  {
+    "question": "No ano de 2023, a Sociedade Empresária XXX foi autuada por um órgão fiscal que alegava o não recolhimento de determinado imposto no valor de R$7.000.000. Com base na análise de seu departamento jurídico, a Sociedade Empresária constituiu uma provisão no valor de R$5.000.000 nas demonstrações de 2023 e impetrou recurso administrativo ao referido órgão. Em 15/03/2024, o recurso da Sociedade Empresária foi julgado e o órgão fiscal determinou que a Sociedade Empresária recolhesse a quantia de R$6.000.000. A Sociedade Empresária optou por não recorrer da decisão.\nA elaboração das demonstrações contábeis foi finalizada pelo Departamento Contábil em 28/02/2024 e o Conselho de Administração autorizou a emissão de tais demonstrações em 25/03/2024. Instado a decidir se a Sociedade Empresária XXX deve ajustar as Demonstrações Contábeis de 2023 e por qual valor, você declara, corretamente, que a Sociedade Empresária XXX",
+    "options": {
+      "A": "deve ajustar as Demonstrações Contábeis de 2023, reduzindo o lucro do período e aumentando o passivo em R$1.000.000.",
+      "B": "deve ajustar as Demonstrações Contábeis de 2023, reduzindo o lucro do período e aumentando o passivo em R$2.000.000.",
+      "C": "não deve ajustar as Demonstrações Contábeis de 2023, sendo a determinação do órgão fiscal ocorrida depois de 31/12/2023.",
+      "D": "não deve ajustar as Demonstrações Contábeis de 2023, sendo a determinação do órgão fiscal ocorrida depois da data de finalização das Demonstrações Contábeis por parte do Departamento Contábil."
+    },
+    "discipline": "Princípios de Contabilidade e Normas Brasileiras de Contabilidade",
+    "correctAnswer": "A",
+    "explanation": "Pela NBC TG 24, a decisão de 15/03/2024 ocorreu antes da autorização para emissão (25/03/2024) e confirma uma obrigação que já existia no fim de 2023: é evento subsequente que gera ajuste. A provisão passa de R$ 5.000.000 para R$ 6.000.000, aumentando o passivo e reduzindo o lucro em R$ 1.000.000."
+  },
+  {
+    "question": "Em 31/12/2022, uma companhia tinha seu capital social dividido em 40.000 ações ordinárias (ON). Naquela data, todas estavam em poder dos acionistas. As seguintes operações com ações foram registradas durante o exercício de 2023:",
+    "options": {
+      "A": "5,05275 e 5,02137.",
+      "B": "5,02137 e 5,02137.",
+      "C": "5,05275 e 4,92951.",
+      "D": "5,05275 e 5,0275."
+    },
+    "discipline": "Princípios de Contabilidade e Normas Brasileiras de Contabilidade",
+    "correctAnswer": "B",
+    "explanation": "Média ponderada de ações em circulação: 40.000 + 1.000 × 8/12 − 2.000 × 3/12 + 1.000 × 1/12 = 40.000 + 666,67 − 500 + 83,33 = 40.250. Resultado básico = 202.110 ÷ 40.250 = 5,02137. Como não há instrumentos potencialmente dilutivos, o resultado diluído é igual ao básico.",
+    "table": {
+      "headers": [
+        [
+          "Data",
+          "Operação"
+        ]
+      ],
+      "rows": [
+        [
+          "30/04/2023",
+          "Emissão de 1.000 novas ações ON, imediatamente subscritas e integralizadas pelos acionistas."
+        ],
+        [
+          "30/09/2023",
+          "Recompra de 2.000 ações, mantidas em tesouraria."
+        ],
+        [
+          "30/11/2023",
+          "Venda de 1.000 ações que estavam em tesouraria."
+        ]
+      ]
+    },
+    "afterTableText": "Ao final do exercício de 2023, a companhia apurou Lucro Líquido de R$202.110. Os valores do Resultado Básico por ação e do Resultado Diluído por ação, a serem divulgados pela companhia, são, respectivamente,"
+  },
+  {
+    "question": "A Sociedade Empresária A possui estoque de um mix de mercadorias para revenda e deseja mensurar as mercadorias da categoria b de acordo com a NORMA BRASILEIRA DE CONTABILIDADE NBC TG 16 (R2) – ESTOQUES. Em termos unitários, o valor de custo das mercadorias dessa categoria é de R$20; o valor realizável líquido é de R$15 e o preço de venda é de R$30. Considerando a quantidade de mil unidades, o seguinte valor dessas mercadorias deve ser apresentado no balanço patrimonial:",
+    "options": {
+      "A": "R$15.",
+      "B": "R$15.000.",
+      "C": "R$20.000.",
+      "D": "R$30.000."
+    },
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "B",
+    "explanation": "Pela NBC TG 16, os estoques são mensurados pelo menor valor entre o custo (R$ 20) e o valor realizável líquido (R$ 15). Valor no balanço = 1.000 × R$ 15 = R$ 15.000."
+  },
+  {
+    "question": "Em janeiro de 2024, uma companhia aérea anunciou uma promoção especial de Dia das Mães e vendeu, em fevereiro, 200 passagens aéreas do Rio de Janeiro para Porto Alegre, por R$300 cada, recebidos à vista. Em maio de 2024, os aeroportos de Porto Alegre foram fechados, de modo que a companhia aérea comunicou aos clientes que as passagens poderiam ser utilizadas em junho, sem pagamento de taxas e penalidades. Suponha que todos os clientes viajem em junho de 2024. Nesse caso, de acordo com a NBC TG 47 – Receita de Contratos com Clientes, a receita da companhia aérea relativa à venda das 200 passagens deve ser reconhecida no mês de",
+    "options": {
+      "A": "janeiro.",
+      "B": "fevereiro.",
+      "C": "maio.",
+      "D": "junho."
+    },
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "D",
+    "explanation": "Pela NBC TG 47, a receita é reconhecida quando a obrigação de desempenho é satisfeita, isto é, quando o serviço de transporte é prestado (junho). O valor recebido em fevereiro fica no passivo como receita antecipada até a viagem."
+  },
+  {
+    "question": "Em 01/07/2021, uma loja de roupas adquiriu uma máquina de costura por R$840. Na data, estimou que iria usar a máquina durante 4 anos e vendê-la pelo equivalente à vista de R$200 após esse período. Em 01/01/2023, a loja constatou que poderia utilizar a máquina por mais 3 anos, a partir dessa data, mas seu valor residual seria zero. Assinale a opção que indica o valor contábil da máquina de costura em 31/12/2023, conforme a NBC TG 27 – Ativo Imobilizado.",
+    "options": {
+      "A": "R$400.",
+      "B": "R$440.",
+      "C": "R$320.",
+      "D": "R$210."
+    },
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "A",
+    "explanation": "Depreciação anual inicial = (840 − 200) ÷ 4 = R$ 160. De 01/07/2021 a 31/12/2022 (1,5 ano): 240; valor contábil = R$ 600. A mudança de estimativa é prospectiva: (600 − 0) ÷ 3 anos = R$ 200 por ano. Em 31/12/2023: 600 − 200 = R$ 400."
+  },
+  {
+    "question": "Em 01/01/2022, uma fábrica de cosméticos adquiriu, por R$180.000, um terreno para a construção de um estacionamento para seus empregados. Em 31/12/2022, a fábrica realizou o teste de recuperabilidade desse terreno e constatou que seu valor em uso era de R$170.000, enquanto o seu valor justo era de R$190.000. Para vender o terreno, a fábrica deveria incorrer em despesas legais de alienação no valor de R$15.000. Assinale o valor do terreno no balanço patrimonial da fábrica após o teste de recuperabilidade, conforme a NBC TG 01 – REDUÇÃO AO VALOR RECUPERÁVEL DE ATIVOS.",
+    "options": {
+      "A": "R$170.000.",
+      "B": "R$175.000.",
+      "C": "R$180.000.",
+      "D": "R$190.000."
+    },
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "B",
+    "explanation": "Valor recuperável = maior entre o valor em uso (R$ 170.000) e o valor justo líquido de despesas de venda (190.000 − 15.000 = R$ 175.000) = R$ 175.000. Como é menor que o valor contábil (R$ 180.000), reconhece-se perda de R$ 5.000 e o terreno fica em R$ 175.000."
+  },
+  {
+    "question": "De acordo com a Lei nº 6.404/76, em uma sociedade empresária, as Reservas de Capital poderão ser utilizadas para absorver prejuízos quando",
+    "options": {
+      "A": "não houver ações em tesouraria.",
+      "B": "estes estiverem acumulados há no mínimo três exercícios sociais.",
+      "C": "estes ultrapassarem os lucros acumulados e as reservas de lucros.",
+      "D": "houver garantia de que os dividendos mínimos obrigatórios serão pagos em conformidade."
+    },
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "C",
+    "explanation": "Pelo art. 200, I, da Lei nº 6.404/76, as reservas de capital podem ser usadas na absorção de prejuízos que ultrapassarem os lucros acumulados e as reservas de lucros."
+  },
+  {
+    "question": "Em dezembro de 2023, uma empresa de consultoria comprou, à vista, aparelhos de ar condicionado, para o seu escritório, por R$6.000. Na data, pagou o frete no valor de R$200 e a instalação no valor de R$2.000. Os caixas consumidos, reconhecidos na Demonstração dos Fluxos de Caixa da empresa, elaborada pelo método direto, pelas atividades operacional e de investimento, de acordo com a NBC TG 03 (R3) – DEMONSTRAÇÕES DOS FLUXOS DE CAIXA, são, respectivamente:",
+    "options": {
+      "A": "zero e R$8.200.",
+      "B": "R$200 e R$8.000.",
+      "C": "R$2.000 e R$6.200.",
+      "D": "R$2.200 e R$6.000."
+    },
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "A",
+    "explanation": "Frete e instalação são gastos necessários para colocar o ativo em condições de uso e integram o custo do imobilizado (6.000 + 200 + 2.000 = R$ 8.200). Todo o desembolso é atividade de investimento; nada afeta a atividade operacional."
+  },
+  {
+    "question": "Uma joalheria reconheceu as seguintes receitas em 2023 com:\n• vendas de mercadorias: R$800.000;\n• financeira: R$400.000;\n• equivalência patrimonial: R$200.000;\n• venda de ativo imobilizado: R$170.000;\n• aluguel de imóvel a terceiros: R$120.000.\nDe acordo com a NBC TG 09 (R1) – DEMONSTRAÇÃO DO VALOR ADICIONADO, na Demonstração do Valor Adicionado da joalheria, em 31/12/2023, o valor adicionado recebido em transferência apresenta o seguinte montante:",
+    "options": {
+      "A": "R$490.000.",
+      "B": "R$600.000.",
+      "C": "R$720.000.",
+      "D": "R$890.000."
+    },
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "C",
+    "explanation": "O valor adicionado recebido em transferência inclui riqueza gerada por terceiros: resultado de equivalência patrimonial (200.000), receitas financeiras (400.000) e outras receitas como aluguéis (120.000) = R$ 720.000. Vendas de mercadorias e de imobilizado compõem as receitas da própria entidade."
+  },
+  {
+    "question": "Uma sociedade empresária apresenta a seus usuários externos as informações sobre a base de preparação das demonstrações financeiras e das práticas contábeis específicas selecionadas e aplicadas para negócios e eventos significativos. Conforme a Lei nº 6.404/76, essa informação deve ser incluída",
+    "options": {
+      "A": "nas Notas Explicativas.",
+      "B": "no Relatório do Auditor.",
+      "C": "no Relatório da Administração.",
+      "D": "na Carta de Responsabilidade da Administração."
+    },
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "A",
+    "explanation": "Pelo art. 176, § 5º, I, da Lei nº 6.404/76, as notas explicativas devem apresentar informações sobre a base de preparação das demonstrações e as práticas contábeis específicas selecionadas e aplicadas para negócios e eventos significativos."
+  },
+  {
+    "question": "De acordo com a NBC TG 02 (R3) – EFEITOS DAS MUDANÇAS NAS TAXAS DE CÂMBIO E CONVERSÃO DE DEMONSTRAÇÕES CONTÁBEIS, os elementos do balanço patrimonial podem ser classificados como monetários e não monetários. Assinale a opção que indica um ativo classificado como ativo não monetário em uma papelaria.",
+    "options": {
+      "A": "Estoques.",
+      "B": "Contas a receber.",
+      "C": "Aplicações financeiras.",
+      "D": "Adiantamento de clientes."
+    },
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "A",
+    "explanation": "Itens monetários são direitos de receber (ou obrigações de pagar) um número fixo ou determinável de unidades de moeda, como contas a receber e aplicações financeiras. Estoques não conferem esse direito, logo são não monetários. Adiantamento de clientes é passivo, não ativo."
+  },
+  {
+    "question": "Conforme a Lei nº 6.404/76, no Balanço Patrimonial, as contas do ativo são apresentadas de acordo com a ordem decrescente de grau de",
+    "options": {
+      "A": "liquidez.",
+      "B": "relevância.",
+      "C": "objetividade.",
+      "D": "valor monetário."
+    },
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "A",
+    "explanation": "Pelo art. 178, § 1º, da Lei nº 6.404/76, as contas do ativo são dispostas em ordem decrescente de grau de liquidez dos elementos nelas registrados."
+  },
+  {
+    "question": "Em 2023, a Demonstração do Resultado do Exercício de uma entidade apresentou Receita Líquida de R$200.000 e Lucro Bruto de R$150.000. Pode-se constatar que, na demonstração, a seguinte conta apresenta saldo de R$50.000:",
+    "options": {
+      "A": "despesas de vendas.",
+      "B": "despesas operacionais.",
+      "C": "deduções da receita.",
+      "D": "custo das mercadorias vendidas."
+    },
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "D",
+    "explanation": "Lucro bruto = receita líquida − custo das mercadorias vendidas. Logo, CMV = 200.000 − 150.000 = R$ 50.000. Deduções da receita vêm antes da receita líquida, e as despesas operacionais vêm depois do lucro bruto."
+  },
+  {
+    "question": "Uma livraria utiliza o critério PEPS (Primeiro a Entrar, Primeiro a Sair) para mensurar os seus estoques. Em 01/01/2024, havia 20 livros de Contabilidade Avançada em estoque, que foram comprados por R$100 cada. Em 05/01/2024, a livraria adquiriu mais 30 unidades desse mesmo título, por R$120 cada. Já em 10/01/2024, a livraria vendeu 35 exemplares desse livro a um grupo de estudantes, por R$200 cada. De acordo com a NBC TG 16 (R2) – ESTOQUES, o custo das mercadorias vendidas reconhecido em janeiro foi de",
+    "options": {
+      "A": "R$3.500.",
+      "B": "R$3.800.",
+      "C": "R$4.100.",
+      "D": "R$4.200."
+    },
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "B",
+    "explanation": "Pelo PEPS, saem primeiro os 20 livros mais antigos (20 × 100 = R$ 2.000) e depois 15 do segundo lote (15 × 120 = R$ 1.800). CMV = 2.000 + 1.800 = R$ 3.800."
+  },
+  {
+    "question": "Uma sociedade empresária apresenta saldo de R$80.000 na conta “Despesas antecipadas”. Nas Demonstrações contábeis, essa conta é apresentada como",
+    "options": {
+      "A": "ativo, no balanço patrimonial.",
+      "B": "passivo, no balanço patrimonial.",
+      "C": "outras despesas, na demonstração do resultado do exercício.",
+      "D": "despesas operacionais, na demonstração do resultado do exercício."
+    },
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "A",
+    "explanation": "Despesas pagas antecipadamente (como seguros e aluguéis a apropriar) representam o direito de usufruir de um serviço futuro, por isso são ativo no balanço patrimonial. Só vão para o resultado à medida que o período de competência transcorre."
+  },
+  {
+    "question": "Em abril de 2024, uma empresa de consultoria adquiriu 10 cadeiras para seus funcionários por R$400 cada. Metade do valor foi pago à vista e o restante tem pagamento previsto para junho do mesmo ano. No momento da compra, observam-se as seguintes modificações nos saldos de seus elementos patrimoniais:",
+    "options": {
+      "A": "aumento de R$2.000 no ativo e no passivo.",
+      "B": "aumento de R$4.000 no ativo e no passivo.",
+      "C": "aumento de R$4.000 no ativo e no patrimônio líquido.",
+      "D": "diminuição de R$2.000 no ativo, aumento de R$2.000 no passivo e diminuição de R$4.000 no patrimônio líquido."
+    },
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "A",
+    "explanation": "O imobilizado aumenta R$ 4.000 (10 × 400) e o caixa diminui R$ 2.000: o ativo total aumenta R$ 2.000. A parcela a pagar em junho gera aumento de R$ 2.000 no passivo. O patrimônio líquido não se altera."
+  },
+  {
+    "question": "Uma sociedade empresária oferece serviços de entrega de documentos. Para realizar as entregas, possui cinco motos, sendo que cada uma apresentava, em 31/12/2023, valor contábil de R$30.000. Além disso, a sociedade empresária possui duas motos que são utilizadas exclusivamente para a locomoção de seus diretores. Cada uma dessas motos apresentava, em 31/12/2023, valor contábil de R$50.000. Assinale a opção que indica a apresentação das motos no balanço patrimonial da sociedade empresária em 31/12/2023.",
+    "options": {
+      "A": "Investimentos: R$250.000.",
+      "B": "Ativo Imobilizado: R$250.000.",
+      "C": "Investimentos: R$100.000 e Ativo Imobilizado: R$150.000.",
+      "D": "Investimentos: R$150.000 e Ativo Imobilizado: R$100.000."
+    },
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "B",
+    "explanation": "Todas as motos são bens corpóreos usados na manutenção das atividades da empresa (entregas e locomoção dos diretores), portanto são ativo imobilizado: 5 × 30.000 + 2 × 50.000 = R$ 250.000. Investimentos seriam bens não usados na atividade, mantidos para renda ou valorização."
+  },
+  {
+    "question": "Considere os seguintes elementos das demonstrações contábeis:\nI. Ativo.\nII. Despesa.\nIII. Receita.\nIV. Passivo.\nV. Patrimônio Líquido.\nDesses elementos os que apresentam natureza devedora são:",
+    "options": {
+      "A": "I e II, apenas.",
+      "B": "I e III, apenas.",
+      "C": "II e IV, apenas.",
+      "D": "I, III e V, apenas."
+    },
+    "discipline": "Princípios de Contabilidade e Normas Brasileiras de Contabilidade",
+    "correctAnswer": "A",
+    "explanation": "Ativo e despesa têm natureza devedora (aumentam por débito). Passivo, patrimônio líquido e receita têm natureza credora."
+  },
+  {
+    "question": "Uma farmácia apresentava os seguintes saldos em seu ativo, em 31/12/2023:\n• Aplicação financeira com vencimento em 380 dias: R$200.000;\n• Clientes com recebimento previsto para 180 dias: R$140.000;\n• Disponibilidades: R$50.000;\n• Estoque com venda prevista para até 60 dias: R$120.000;\n• Imóvel onde funciona a farmácia: R$600.000;\n• Móveis e utensílios utilizados em suas lojas: R$300.000.\nO ativo circulante da farmácia em 31/12/2023 foi de",
+    "options": {
+      "A": "R$170.000.",
+      "B": "R$190.000.",
+      "C": "R$310.000.",
+      "D": "R$510.000."
+    },
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "C",
+    "explanation": "Ativo circulante = disponibilidades (50.000) + clientes em 180 dias (140.000) + estoque (120.000) = R$ 310.000. A aplicação com vencimento em 380 dias passa do exercício seguinte e vai para o realizável a longo prazo; imóvel e móveis são imobilizado."
+  },
+  {
+    "question": "A Euza Batista Modas é uma indústria têxtil que confecciona apenas calças. No mês de maio de 2024, apresentou os seguintes dados a respeito da sua produção:",
+    "options": {
+      "A": "Todas as variações foram desfavoráveis.",
+      "B": "Todas as variações de quantidade foram desfavoráveis.",
+      "C": "As variações de custo unitário dos itens botão e linha foram desfavoráveis.",
+      "D": "O tecido jeans foi o único insumo da produção que teve variações favoráveis."
+    },
+    "discipline": "Contabilidade de Custos",
+    "correctAnswer": "B",
+    "explanation": "Em todos os insumos a quantidade real superou a padrão (tecido 2,00 > 1,50; botão 6,00 > 3,00; linha 290 > 220), portanto todas as variações de quantidade foram desfavoráveis. Já os custos unitários do botão (5,47 < 6,55) e da linha (0,11 < 0,15) ficaram abaixo do padrão, com variações de preço favoráveis, o que invalida A e C. O tecido teve preço e quantidade acima do padrão, o que invalida D.",
+    "table": {
+      "headers": [
+        [
+          "Descrição",
+          "Qtd. padrão",
+          "Custo unit. padrão",
+          "Custo total padrão",
+          "Qtd. real",
+          "Custo unit. real",
+          "Custo total real"
+        ]
+      ],
+      "rows": [
+        [
+          "Tecido Jeans",
+          "1,50",
+          "45,00",
+          "67,50",
+          "2,00",
+          "55,00",
+          "110,00"
+        ],
+        [
+          "Botão",
+          "3,00",
+          "6,55",
+          "19,65",
+          "6,00",
+          "5,47",
+          "32,82"
+        ],
+        [
+          "Linha",
+          "220,00",
+          "0,15",
+          "33,00",
+          "290,00",
+          "0,11",
+          "31,90"
+        ]
+      ]
+    },
+    "afterTableText": "A gestora da companhia tem por costume utilizar o método de custo padrão para tomar suas decisões. A partir dos dados apresentados, assinale a principal conclusão a respeito da variação dos insumos de produção."
+  },
+  {
+    "question": "Observe a seguinte definição: “Conceito fundamental de finanças e economia que diz respeito aos benefícios que podem ser perdidos quando uma opção é escolhida em detrimento de outra; em outras palavras, ele representa o valor da melhor opção a ser considerada após a tomada de decisão.”\nA definição é referente a",
+    "options": {
+      "A": "Custo Controlável.",
+      "B": "Custo de Oportunidade.",
+      "C": "Custo Perdido.",
+      "D": "Custos Imputados."
+    },
+    "discipline": "Contabilidade de Custos",
+    "correctAnswer": "B",
+    "explanation": "Custo de oportunidade é o benefício que se deixa de obter com a melhor alternativa abandonada ao escolher outra. Custo perdido (afundado) já ocorreu e não se recupera; custo controlável depende das decisões do gestor; custos imputados não envolvem desembolso."
+  },
+  {
+    "question": "A Sociedade Empresária Alegria Alegria Ltda. apresentou o seguinte Balanço Patrimonial em 31/12/20X1:",
+    "options": {
+      "A": "o percentual dos ativos financiados por capital de terceiros corresponde a 8,19% em 20X1.",
+      "B": "a liquidez corrente em 20X1 é 111.000,00 e em 20X0 é -68.000,00.",
+      "C": "a empresa não tem capacidade de pagamento a curto prazo em 20X0 e em 20X1, sem considerar os seus estoques.",
+      "D": "a empresa possui mais que 50% dos seus recursos aplicados no ativo não circulante em 20X0."
+    },
+    "discipline": "Contabilidade Gerencial",
+    "correctAnswer": "D",
+    "explanation": "Em 20X0, ativo não circulante ÷ ativo total = 540.000 ÷ 830.000 ≈ 65%, mais que 50%. As demais estão erradas: capital de terceiros ÷ ativo em 20X1 = (34.000 + 145.000) ÷ 415.000 ≈ 43%; liquidez corrente é um índice (145.000 ÷ 34.000 ≈ 4,26), não um valor em reais; e a liquidez seca é alta nos dois anos ((145.000 − 80.000) ÷ 34.000 ≈ 1,91), havendo capacidade de pagamento.",
+    "table": {
+      "headers": [
+        [
+          "Conta",
+          "31/12/20X1",
+          "31/12/20X0"
+        ]
+      ],
+      "rows": [
+        [
+          "ATIVO CIRCULANTE",
+          "145.000,00",
+          "290.000,00"
+        ],
+        [
+          "Banco",
+          "25.000,00",
+          "50.000,00"
+        ],
+        [
+          "Caixa",
+          "40.000,00",
+          "80.000,00"
+        ],
+        [
+          "Estoque",
+          "80.000,00",
+          "160.000,00"
+        ],
+        [
+          "ATIVO NÃO CIRCULANTE",
+          "270.000,00",
+          "540.000,00"
+        ],
+        [
+          "Realizável a Longo Prazo",
+          "35.000,00",
+          "70.000,00"
+        ],
+        [
+          "Imobilizado",
+          "145.000,00",
+          "290.000,00"
+        ],
+        [
+          "Investimentos",
+          "55.000,00",
+          "110.000,00"
+        ],
+        [
+          "Intangível",
+          "35.000,00",
+          "70.000,00"
+        ],
+        [
+          "TOTAL DO ATIVO",
+          "415.000,00",
+          "830.000,00"
+        ],
+        [
+          "PASSIVO CIRCULANTE",
+          "34.000,00",
+          "68.000,00"
+        ],
+        [
+          "Fornecedores",
+          "12.000,00",
+          "24.000,00"
+        ],
+        [
+          "Duplicatas a pagar",
+          "22.000,00",
+          "44.000,00"
+        ],
+        [
+          "PASSIVO NÃO CIRCULANTE",
+          "145.000,00",
+          "290.000,00"
+        ],
+        [
+          "PATRIMÔNIO LÍQUIDO",
+          "236.000,00",
+          "472.000,00"
+        ],
+        [
+          "Capital Social",
+          "236.000,00",
+          "472.000,00"
+        ],
+        [
+          "TOTAL DO PASSIVO",
+          "415.000,00",
+          "830.000,00"
+        ]
+      ]
+    },
+    "afterTableText": "A partir dos dados apresentados é correto afirmar que"
+  },
+  {
+    "question": "Uma fábrica de brinquedos produz dois tipos de carrinhos: com quatro portas e com duas portas. A demanda mensal de cada tipo de carrinho é de 200 e de 250 unidades, respectivamente. Além disso, o preço de venda e o custo variável unitário de cada tipo de carrinho são os seguintes:",
+    "options": {
+      "A": "100 e 250.",
+      "B": "200 e 250.",
+      "C": "225 e zero.",
+      "D": "800 e 50."
+    },
+    "discipline": "Contabilidade Gerencial",
+    "correctAnswer": "A",
+    "explanation": "O fator limitante são as portas. Margem de contribuição por porta: quatro portas = (100 − 40) ÷ 4 = R$ 15; duas portas = (70 − 30) ÷ 2 = R$ 20. Prioriza-se o carrinho de duas portas até a demanda: 250 × 2 = 500 portas. Restam 400 portas, suficientes para 100 carrinhos de quatro portas.",
+    "table": {
+      "headers": [
+        [
+          "Tipo de carrinho",
+          "Preço de venda",
+          "Custo variável"
+        ]
+      ],
+      "rows": [
+        [
+          "Quatro portas",
+          "100",
+          "40"
+        ],
+        [
+          "Duas portas",
+          "70",
+          "30"
+        ]
+      ]
+    },
+    "afterTableText": "Em janeiro de 2024, a fábrica tinha 900 portas para a produção dos carrinhos que seriam vendidos em fevereiro e não era possível realizar compras adicionais.\nCom o objetivo de maximização do resultado, assinale a opção que indica, respectivamente, o número de carrinhos de quatro e de duas portas que devem ser produzidos."
+  },
+  {
+    "question": "Um contador realizou uma análise completa das demonstrações contábeis de uma empresa, efetuando as análises horizontal, vertical e por indicadores. O contador constatou que as seguintes metodologias de análise traziam o mesmo resultado:",
+    "options": {
+      "A": "análise vertical do Balanço Patrimonial e indicadores de prazos médios.",
+      "B": "análise horizontal do Balanço Patrimonial e indicadores de liquidez.",
+      "C": "análise vertical da Demonstração do Resultado do Exercício e indicadores de lucratividade.",
+      "D": "análise horizontal da Demonstração do Resultado do Exercício e indicadores de rentabilidade."
+    },
+    "discipline": "Contabilidade Gerencial",
+    "correctAnswer": "C",
+    "explanation": "A análise vertical da DRE expressa cada linha como percentual da receita líquida. Os indicadores de lucratividade (margem bruta, operacional e líquida) também são lucros divididos pela receita, por isso os resultados coincidem."
+  },
+  {
+    "question": "Uma sociedade empresária apresentou os seguintes saldos em seu Balanço Patrimonial em 31/12/2023:\n• Capital Social: 180.000;\n• Disponibilidades: 80.000;\n• Empréstimos a pagar a Longo Prazo: 150.000;\n• Estoques: 20.000;\n• Fornecedores a pagar: 70.000;\n• Imobilizado: 130.000;\n• Realizável a Longo Prazo: 170.000.\nConsiderando apenas os saldos dessas contas, a liquidez corrente aproximada da sociedade empresária em 31/12/2023 foi",
+    "options": {
+      "A": "1,14.",
+      "B": "1,23.",
+      "C": "1,43.",
+      "D": "1,82."
+    },
+    "discipline": "Contabilidade Gerencial",
+    "correctAnswer": "C",
+    "explanation": "Liquidez corrente = ativo circulante ÷ passivo circulante = (80.000 + 20.000) ÷ 70.000 ≈ 1,43. Realizável a longo prazo e empréstimos de longo prazo não entram no índice."
+  },
+  {
+    "question": "O setor de contabilidade de um determinado ente público estadual identificou que, em janeiro de 2024, parte dos benefícios a serem pagos aos servidores ativos não foram processados em época própria, quando foi observado o direito ao recebimento, em outubro de 2023. Ao proceder com a emissão de empenho, considerando que o orçamento do referido ano consignava crédito próprio, com saldo suficiente para atendê-los, os benefícios foram classificados contabilmente como",
+    "options": {
+      "A": "despesa corrente.",
+      "B": "despesa de capital.",
+      "C": "despesa de exercícios anteriores.",
+      "D": "despesa extraordinária."
+    },
+    "discipline": "Contabilidade Aplicada ao Setor Público",
+    "correctAnswer": "C",
+    "explanation": "Pelo art. 37 da Lei nº 4.320/64, as despesas de exercícios encerrados, para as quais o orçamento respectivo consignava crédito próprio com saldo suficiente, mas que não foram processadas na época própria, são pagas à conta de “despesas de exercícios anteriores”."
+  },
+  {
+    "question": "Nas eleições realizadas em outubro de 2022, uma escola do setor público funcionou como seção eleitoral para a realização da votação. A escola geralmente recebe R$5.000 ao ceder o seu espaço para a realização de outras atividades, no entanto, como se tratava de eleições, a escola cobrou R$4.500. Em outubro de 2022, a escola reconheceu uma receita",
+    "options": {
+      "A": "com contraprestação de R$4.500.",
+      "B": "com contraprestação de R$5.000.",
+      "C": "sem contraprestação de R$4.500.",
+      "D": "sem contraprestação de R$5.000."
+    },
+    "discipline": "Contabilidade Aplicada ao Setor Público",
+    "correctAnswer": "A",
+    "explanation": "A escola recebeu R$ 4.500 em troca da cessão do espaço, ou seja, houve contraprestação (troca de serviço por valor). Pelas NBC TSP, a receita é reconhecida pelo valor efetivamente pactuado, R$ 4.500, e não pelo preço habitual."
+  },
+  {
+    "question": "Em relação às despesas orçamentárias, avalie se as despesas a seguir são classificadas como despesas correntes:\nI. Despesas de custeio.\nII. Investimentos.\nIII. Inversões Financeiras.\nEstá correto o que se apresenta em",
+    "options": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas."
+    },
+    "discipline": "Contabilidade Aplicada ao Setor Público",
+    "correctAnswer": "A",
+    "explanation": "Pela Lei nº 4.320/64 (art. 12), despesas correntes compreendem despesas de custeio e transferências correntes. Investimentos e inversões financeiras são despesas de capital."
+  },
+  {
+    "question": "No ambiente empresarial, é cada vez mais relevante a criação de regras claras e de consciência sobre a importância do combate às irregularidades e aos desvios de conduta. Uma cultura de integridade é pautada por ética e transparência nos negócios e nas relações de trabalho e se baseia em um conjunto de regras, normas, políticas, processos e ferramentas voltado a prevenir, detectar e corrigir eventuais desvios. Além disso, deve-se incentivar a implantação de boas práticas de governança, programas de compliance, mecanismos de gerenciamento de riscos e controles internos. Em relação ao tema, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n( ) A governança corporativa se resume em mitigar prejuízos causados pelos conflitos de interesses entre acionistas e gestores.\n( ) O compliance é o instrumento de comprovação de aderência a normas e requerimentos estabelecidos, tanto o alinhamento a regras internas como o atendimento a normas externas decorrentes de leis e regulamentos.\n( ) Risco de compliance é o risco de sanções legais ou regulatórias, perdas financeiras ou danos reputacionais, medidas administrativas ou criminais aplicadas à empresa, decorrentes da falta de cumprimento de disposições legais, regulamentares, normas, autorregulações, padrões técnicos ou códigos de conduta.\n( ) Assédios, bullying, discriminação, conduta trabalhista ilícita e outros tipos de comportamentos abusivos não causam danos à reputação da empresa, ao clima organizacional e aos colaboradores, nem geram impacto nos resultados.\nAs afirmativas são, respectivamente,",
+    "options": {
+      "A": "V – F – F – F.",
+      "B": "F – V – V – V.",
+      "C": "F – F – V – V.",
+      "D": "F – V – V – F."
+    },
+    "discipline": "Controladoria",
+    "correctAnswer": "D",
+    "explanation": "F: a governança corporativa é mais ampla que mitigar conflitos entre acionistas e gestores; envolve direção, monitoramento, transparência e prestação de contas. V: compliance é estar em conformidade com regras internas e externas. V: a definição de risco de compliance está correta. F: comportamentos abusivos prejudicam a reputação, o clima organizacional, os colaboradores e os resultados."
+  },
+  {
+    "question": "Joaquim, auditor renomado, foi consultado pela firma de auditoria Novos Auditores ABC, com a seguinte problemática: ao realizarem a análise do Balanço Patrimonial de um de seus clientes, foi constatado um valor substancial de Fornecedores em seu Passivo em todos os meses, caracterizando um acordo firmado de maneira recorrente; apesar disso, não foi encontrado na documentação de seu cliente o contrato que assegurasse essa relação contratual. De acordo com a NBC TA 500 - EVIDÊNCIA DE AUDITORIA, nessa situação hipotética, assinale o procedimento mais adequado que Joaquim deveria indicar à firma Novos Auditores ABC, para que eles confirmassem tal relação.",
+    "options": {
+      "A": "Observação.",
+      "B": "Recálculo.",
+      "C": "Análise Recombinante.",
+      "D": "Confirmação Externa."
+    },
+    "discipline": "Auditoria Contábil",
+    "correctAnswer": "D",
+    "explanation": "Confirmação externa é a evidência obtida por resposta escrita direta de um terceiro (no caso, o fornecedor) ao auditor. É o procedimento adequado para confirmar saldos e termos de acordos com terceiros quando falta a documentação interna. Observação e recálculo não confirmam a existência da relação contratual."
+  },
+  {
+    "question": "Com base na NBC TA 705 – MODIFICAÇÕES NA OPINIÃO DO AUDITOR INDEPENDENTE, o tipo de parecer que o Auditor deve emitir quando, tendo obtido evidência de auditoria apropriada e suficiente, conclui que as distorções, individualmente ou em conjunto, são relevantes e generalizadas para as demonstrações contábeis é",
+    "options": {
+      "A": "a opinião com ressalva.",
+      "B": "a opinião adversa.",
+      "C": "a abstenção de opinião.",
+      "D": "o parágrafo de ênfase."
+    },
+    "discipline": "Auditoria Contábil",
+    "correctAnswer": "B",
+    "explanation": "Pela NBC TA 705, com evidência suficiente e distorções relevantes e generalizadas, emite-se opinião adversa. Se as distorções forem relevantes mas não generalizadas, opinião com ressalva; a abstenção ocorre quando não se obtém evidência suficiente. Parágrafo de ênfase não modifica a opinião."
+  },
+  {
+    "question": "Acerca dos procedimentos periciais, julgue as afirmativas a seguir, considerando as disposições da NBC TP 01 (R1) – PERÍCIA CONTÁBIL:\nI. Indagação é a busca de informações mediante entrevista com conhecedores do objeto ou de fato relacionado à perícia.\nII. Arbitramento é a determinação de valores e quantidades ou a solução de controvérsia por critério técnico-científico.\nIII. Vistoria é a análise de livros, registros de transações e documentos.\nEstá correto apenas o que se afirma em",
+    "options": {
+      "A": "II.",
+      "B": "I e III.",
+      "C": "III.",
+      "D": "I e II."
+    },
+    "discipline": "Perícia Contábil",
+    "correctAnswer": "D",
+    "explanation": "I e II reproduzem as definições da NBC TP 01 (R1). III está errada: a análise de livros, registros e documentos é o “exame”; vistoria é a diligência para verificar e constatar situação, coisa ou fato de forma circunstancial."
+  },
+  {
+    "question": "No que tange ao conceito de honorários da perícia contábil, é correto afirmar, com base na NBC PP 01 (R1) – PERITO CONTÁBIL, que",
+    "options": {
+      "A": "os honorários periciais fixados ou arbitrados e não quitados podem ser executados, judicialmente, pelo perito em conformidade com os dispositivos do Código de Processo Civil.",
+      "B": "ainda que a perícia seja considerada inconclusiva ou ineficiente, não há hipótese prevista em lei que determine a devolução parcial ou total dos valores recebidos.",
+      "C": "o perito nomeado pode requerer a liberação de até 30% dos honorários depositados, quando julgar necessário para o custeio antes do início dos trabalhos.",
+      "D": "na elaboração da proposta de honorários, o perito deve considerar, entre outros fatores: quem será o magistrado da causa; quem são as partes da causa; a complexidade da matéria e o prazo estabelecido para o recebimento dos honorários."
+    },
+    "discipline": "Perícia Contábil",
+    "correctAnswer": "A",
+    "explanation": "A NBC PP 01 (R1) prevê que os honorários fixados ou arbitrados e não pagos podem ser executados judicialmente pelo perito, conforme o CPC. B está errada: o CPC (art. 465, § 5º) permite reduzir a remuneração de perícia inconclusiva ou deficiente. C está errada: o CPC permite liberar até 50% no início dos trabalhos. D está errada: o magistrado e as partes da causa não são critérios para fixar honorários."
+  }
+]

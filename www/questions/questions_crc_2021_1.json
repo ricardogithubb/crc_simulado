@@ -1,7 +1,6 @@
 [
   {
-    "number": 1,
-    "question": "Após destinação do resultado em 31/12/2020, determinada Sociedade S.A. apresentou os seguintes saldos em suas contas contábeis: [dados da tabela]. Considerando o disposto na Lei nº 6.404/76, NBC TG 08 – Custos de Transação e Prêmios na Emissão de Títulos e Valores Mobiliários e na ITG 08 – Contabilização da Proposta de Pagamento de Dividendos, o total do Patrimônio Líquido no período corresponde a:",
+    "question": "Após destinação do resultado em 31/12/2020, determinada Sociedade S.A. apresentou os seguintes saldos em suas contas contábeis:",
     "options": {
       "A": "R$ 399.950,00",
       "B": "R$ 425.350,00",
@@ -10,11 +9,125 @@
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "B",
-    "explanation": "O valor correto do Patrimônio Líquido preserva os dividendos propostos como parte do PL, pois a ITG 08 determina que, quando a distribuição depende de deliberação da assembleia e supera o mínimo obrigatório previsto no estatuto, o valor adicional não deve ser reclassificado como passivo antes da aprovação formal. Além disso, conforme a NBC TG 08, os custos de transação na emissão de ações devem ser deduzidos diretamente do Patrimônio Líquido (conta de capital), e não lançados como despesa do período, o que reduz o total do PL líquido. A combinação desses dois efeitos, aplicados aos saldos apresentados, resulta em R$ 425.350,00."
+    "explanation": "PL = capital subscrito 410.000 − capital a integralizar 110.000 − ações em tesouraria 35.000 − gastos com emissão de ações 11.000 (NBC TG 08: redutores do PL) + reservas: expansão 32.000 + legal 44.350 + contingências 32.000 + estatutária 37.600 + reserva especial de dividendos não distribuídos 25.400 = R$ 425.350,00.\nDividendos a pagar são passivo (ITG 08), e empréstimos aos sócios são ativo.",
+    "table": {
+      "headers": [
+        [
+          "Conta",
+          "Saldo (R$)"
+        ]
+      ],
+      "rows": [
+        [
+          "Disponíveis",
+          "17.000,00"
+        ],
+        [
+          "Galpões",
+          "201.000,00"
+        ],
+        [
+          "Ações de emissão própria em Tesouraria",
+          "35.000,00"
+        ],
+        [
+          "Terrenos Disponíveis para Venda",
+          "195.000,00"
+        ],
+        [
+          "Estoque em Produção",
+          "37.000,00"
+        ],
+        [
+          "Fornecedores",
+          "43.200,00"
+        ],
+        [
+          "Máquina Arrendada",
+          "17.400,00"
+        ],
+        [
+          "Direito de Uso de Software",
+          "11.900,00"
+        ],
+        [
+          "Capital Subscrito",
+          "410.000,00"
+        ],
+        [
+          "Estoque de Matérias-primas",
+          "15.000,00"
+        ],
+        [
+          "Reservas para Expansão",
+          "32.000,00"
+        ],
+        [
+          "Veículos",
+          "65.000,00"
+        ],
+        [
+          "Adiantamento de Clientes",
+          "90.000,00"
+        ],
+        [
+          "Reserva Legal",
+          "44.350,00"
+        ],
+        [
+          "Reservas para Contingências",
+          "32.000,00"
+        ],
+        [
+          "Depreciação Acumulada",
+          "20.350,00"
+        ],
+        [
+          "ICMS a Recolher",
+          "33.820,00"
+        ],
+        [
+          "Capital a Integralizar",
+          "110.000,00"
+        ],
+        [
+          "Salários a Pagar",
+          "17.850,00"
+        ],
+        [
+          "Propriedades para Investimentos",
+          "48.800,00"
+        ],
+        [
+          "Reserva Estatutária",
+          "37.600,00"
+        ],
+        [
+          "Reserva Especial para Dividendos obrigatórios não distribuídos",
+          "25.400,00"
+        ],
+        [
+          "Empréstimos aos Sócios",
+          "18.000,00"
+        ],
+        [
+          "Gastos com Emissão de Ações",
+          "11.000,00"
+        ],
+        [
+          "Clientes",
+          "71.100,00"
+        ],
+        [
+          "Dividendos a Pagar",
+          "96.800,00"
+        ]
+      ]
+    },
+    "afterTableText": "Considerando o disposto na Lei nº 6.404/76, na NBC TG 08 – Custos de Transação e Prêmios na Emissão de Títulos e Valores Mobiliários e na ITG 08 – Contabilização da Proposta de Pagamento de Dividendos, o total do Patrimônio Líquido no período corresponde a:"
   },
   {
-    "number": 2,
-    "question": "Uma Sociedade Comercial Ltda. detinha 10 unidades de estoque ao valor de R$ 18,00 cada. No mês seguinte, realizou a seguinte movimentação nos estoques: [movimentações]. Considerando que essa empresa é tributada na compra e venda de mercadorias, com ICMS a 10%, informe, respectivamente, o Custo das Mercadorias Vendidas (CMV) e o saldo do estoque final nesse referido mês.",
+    "question": "Uma Sociedade Comercial Ltda. detinha 10 unidades de estoque ao valor de R$ 18,00 cada. No mês seguinte, realizou a seguinte movimentação nos estoques:\n1 – Compra de 8 unidades por R$ 22,00 cada.\n2 – Compra de 10 unidades por R$ 21,00 cada.\n3 – Venda de 15 unidades por R$ 48,00 cada.\n4 – Venda de 5 unidades por R$ 49,00 cada.\n5 – Compra de 12 unidades por R$ 20,00 cada.\n6 – Venda de 10 unidades por R$ 49,00 cada.\n7 – Compra de 4 unidades por R$ 18,00 cada.\nEssa Sociedade utiliza o método PEPS (Primeiro que Entra, Primeiro que Sai) para o controle de estoque. Considerando que essa empresa é tributada na compra e venda de mercadorias, com ICMS a 10%, informe, respectivamente, o Custo das Mercadorias Vendidas (CMV) e o saldo do estoque final nesse referido mês.",
     "options": {
       "A": "R$ 563,40 e R$ 244,80",
       "B": "R$ 606,00 e R$ 272,00",
@@ -23,24 +136,22 @@
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "A",
-    "explanation": "Pelo critério do custo médio ponderado, o custo unitário de cada saída de estoque é recalculado a cada nova compra, e o ICMS recuperável de 10% deve ser excluído do custo de aquisição das mercadorias, pois se trata de imposto recuperável e não integra o custo do estoque. Aplicando esse tratamento às movimentações de compra e venda informadas, o Custo das Mercadorias Vendidas apurado é de R$ 563,40 e o estoque final remanescente soma R$ 244,80, valor correspondente à alternativa A."
+    "explanation": "O ICMS de 10% é recuperável, então as compras entram líquidas: 22 → 19,80; 21 → 18,90; 20 → 18,00; 18 → 16,20.\nVenda de 15: 10 × 18,00 + 5 × 19,80 = 279,00. Venda de 5: 3 × 19,80 + 2 × 18,90 = 97,20. Venda de 10: 8 × 18,90 + 2 × 18,00 = 187,20. CMV = R$ 563,40.\nEstoque final: 10 × 18,00 + 4 × 16,20 = R$ 244,80."
   },
   {
-    "number": 3,
-    "question": "A Cia. Industrial Tuoyal Ltda. adquiriu determinadas matérias-primas no ano de 2017. Recebeu em espécie do cliente, pela encomenda do produto acabado, no ano de 2018. As matérias-primas foram utilizadas na composição de unidades em estoque no ano de 2019. Os produtos acabados foram entregues para o cliente no ano de 2020. E, no ano de 2021, a Cia. Industrial Tuoyal Ltda. pagou pelas matérias-primas. Baseando-se apenas nas informações dadas e considerando-se o Regime de Competência, o valor recebido do cliente e o valor dispendido com as matérias-primas serão apropriados na Demonstração do Resultado do Exercício, respectivamente, nos anos de:",
+    "question": "A Cia. Industrial Tuoyal Ltda. adquiriu determinadas matérias-primas no ano de 2017. Recebeu em espécie do cliente, pela encomenda do produto acabado, no ano de 2018. As matérias-primas foram utilizadas na composição de unidades em estoque no ano de 2019. Os produtos acabados foram entregues para o cliente no ano de 2020. E, no ano de 2021, a Cia. pagou pelas matérias-primas. Baseando-se apenas nas informações dadas e considerando-se o Regime de Competência, o valor recebido do cliente e o valor dispendido com as matérias-primas serão apropriados na Demonstração do Resultado do Exercício, respectivamente, nos anos de:",
     "options": {
       "A": "2018 e 2019",
       "B": "2018 e 2021",
       "C": "2020 e 2020",
       "D": "2017 e 2021"
     },
-    "discipline": "Contabilidade Geral",
+    "discipline": "Teoria da Contabilidade",
     "correctAnswer": "C",
-    "explanation": "Pelo regime de competência, a receita é reconhecida no momento em que a entrega do produto ao cliente transfere os riscos, benefícios e o controle do bem, o que ocorreu em 2020, independentemente de o adiantamento em espécie ter sido recebido em 2018. Da mesma forma, pelo princípio da confrontação (matching), o custo das matérias-primas consumidas na fabricação deve ser reconhecido no resultado no mesmo período em que a respectiva receita é reconhecida, ou seja, também em 2020, e não no ano de uso do insumo (2019) ou de seu pagamento (2021). Por isso, tanto a receita quanto a despesa correspondente são apropriadas em 2020."
+    "explanation": "Pela competência, a receita é reconhecida na entrega do produto ao cliente (2020), e o custo da matéria-prima vai ao resultado junto com a receita que ajudou a gerar, como custo do produto vendido (2020). As datas de recebimento, compra, produção e pagamento não definem a apropriação ao resultado."
   },
   {
-    "number": 4,
-    "question": "Uma Sociedade S.A. apresentou os seguintes saldos no encerramento do exercício na data 31/12/2020: [dados da tabela]. Informações adicionais: [informações]. De acordo com a NBC TG 09 – Demonstração do Valor Adicionado e considerando exclusivamente essas informações, indique, respectivamente: o Valor Adicionado Bruto; o Valor Adicionado Líquido produzido pela entidade; e, o Valor Adicionado total a distribuir.",
+    "question": "Uma Sociedade S.A. apresentou os seguintes saldos no encerramento do exercício em 31/12/2020:\n• Receita Bruta de Vendas: R$ 453.800,00\n• Custo das Mercadorias Vendidas: R$ 165.500,00\n• Despesas com pessoal: R$ 16.400,00\n• Depreciação e Amortização: R$ 12.000,00\n• Aluguel de Imóveis e Móveis, IRPJ e CSLL correntes sobre o Lucro e Juros sobre Capital Próprio: R$ 22.000,00, R$ 9.300,00 e R$ 6.300,00 (valores apresentados no quadro original)\n• Receitas Financeiras Gerais: R$ 9.000,00\n• Despesas Financeiras Gerais: R$ 14.700,00\n• Perdas estimadas em contas a receber: R$ 8.700,00\n• Resultado positivo da Equivalência Patrimonial: R$ 19.750,00\n• Energia Elétrica: R$ 3.800,00\nInformações adicionais: i) impostos recuperáveis incluídos no valor de aquisição das mercadorias vendidas = R$ 20.000,00; ii) não havia estoques iniciais nem finais; iii) as despesas com pessoal se compõem de R$ 14.000,00 de salários e ordenados e R$ 2.400,00 de INSS patronal.\nDe acordo com a NBC TG 09 – Demonstração do Valor Adicionado, indique, respectivamente: o Valor Adicionado Bruto; o Valor Adicionado Líquido produzido pela entidade; e o Valor Adicionado total a distribuir.",
     "options": {
       "A": "R$ 258.200,00; R$ 246.200,00; e, R$ 260.900,00",
       "B": "R$ 258.200,00; R$ 246.200,00; e, R$ 282.900,00",
@@ -49,24 +160,22 @@
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "B",
-    "explanation": "O Valor Adicionado Bruto de R$ 258.200,00 corresponde à diferença entre as receitas e os insumos adquiridos de terceiros; ao subtrair a depreciação/amortização do período chega-se ao Valor Adicionado Líquido produzido pela entidade, de R$ 246.200,00, conforme determina a NBC TG 09. O Valor Adicionado total a distribuir (R$ 282.900,00) soma a esse líquido produzido o valor adicionado recebido em transferência, como receitas financeiras e resultado de equivalência patrimonial, que não decorrem da atividade operacional própria da entidade, mas também compõem a riqueza a ser distribuída a empregados, governo, financiadores e acionistas."
+    "explanation": "Na DVA, o Valor Adicionado Líquido é o Bruto menos a depreciação e amortização (258.200 − 12.000 = 246.200), e o Valor Adicionado a Distribuir soma ao Líquido o valor adicionado recebido em transferência (equivalência patrimonial e receitas financeiras). Só as alternativas A e B têm o par bruto/líquido coerente, e o gabarito preliminar indicou B.\nObservação: aplicando a NBC TG 09 estritamente aos dados (receitas 453.800 − 8.700; insumos: CMV com impostos 185.500 e energia 3.800), os valores não coincidem exatamente com os das alternativas. Observação: este exame só tem gabarito preliminar publicado."
   },
   {
-    "number": 5,
-    "question": "Uma Sociedade Industrial S.A. contratou um arrendamento financeiro de uma máquina para a utilização em sua linha produtiva. O pagamento será realizado em 18 parcelas mensais de R$ 12.550,00. [detalhes do contrato]. Considerando exclusivamente as informações apresentadas, o total de despesas decorrentes desse contrato de arrendamento a serem apropriadas no encerramento do exercício de 2020 será de, aproximadamente:",
+    "question": "Uma Sociedade Industrial S.A. contratou um arrendamento financeiro de uma máquina para a utilização em sua linha produtiva. O pagamento será realizado em 18 parcelas mensais de R$ 12.550,00. O contrato se iniciou em 01/12/2020, com taxa implícita de juros de 0,8% a.m. Valor presente das parcelas em 01/12/2020: R$ 209.610,10. Vida útil do equipamento na linha produtiva: 5 anos. Valor residual esperado da máquina: R$ 22.000,00. Considerando exclusivamente as informações apresentadas, o total de despesas decorrentes desse contrato de arrendamento a serem apropriadas no encerramento do exercício de 2020 será de, aproximadamente:",
     "options": {
-      "A": "R$ 1.676.88",
+      "A": "R$ 1.676,88",
       "B": "R$ 3.126,84",
       "C": "R$ 4.803,72",
       "D": "R$ 5.170,38"
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "C",
-    "explanation": "No arrendamento financeiro, o valor das parcelas pagas mistura amortização do passivo (principal) e encargos financeiros (juros), sendo apenas a parcela de juros incorridos no período que representa despesa a ser reconhecida no resultado, conforme o regime de competência aplicável aos contratos de leasing. Descontando o fluxo de 18 parcelas de R$ 12.550,00 ao custo efetivo implícito no contrato e apropriando os juros até 31/12/2020, o montante de despesas financeiras do exercício totaliza aproximadamente R$ 4.803,72."
+    "explanation": "Em dezembro/2020 há um mês de contrato:\n• juros: 0,8% × 209.610,10 = R$ 1.676,88;\n• depreciação do direito de uso: (209.610,10 − 22.000) ÷ 60 meses = R$ 3.126,84.\nTotal = R$ 4.803,72."
   },
   {
-    "number": 6,
-    "question": "Uma Sociedade S.A. apresentou os seguintes saldos e movimentações no encerramento do exercício na data 31/12/2020: [dados da tabela]. Considerando exclusivamente essas informações e o disposto na NBC TG 03 (R3) – Demonstração dos Fluxos de Caixa, indique, respectivamente, os fluxos de caixa gerados ou consumidos nas atividades: Operacionais; de Investimento; e, de Financiamento.",
+    "question": "Uma Sociedade S.A. apresentou os seguintes saldos e movimentações no encerramento do exercício em 31/12/2020:\n• Depreciação Acumulada: R$ 43.700,00\n• Compra de Edificações: R$ 38.900,00\n• Diminuição de Estoques de Mercadorias para Revenda: R$ 60.200,00\n• Resultado Líquido do Exercício: (R$ 37.500,00)\n• Venda de Veículos: R$ 54.600,00\n• Diminuição de Fornecedores Nacionais: R$ 48.000,00\n• Pagamento de Empréstimos a Pagar: R$ 49.000,00\n• Depreciação e Amortização: R$ 23.500,00\n• Aumento de Salários a Pagar: R$ 28.600,00\n• Diminuição de Clientes: R$ 33.100,00\n• Integralização de Capital a Integralizar em Espécie: R$ 30.200,00\nDe acordo com a NBC TG 03 (R3), indique, respectivamente, os fluxos de caixa gerados ou consumidos nas atividades operacionais, de investimento e de financiamento.",
     "options": {
       "A": "R$ 31.300,00; (R$ 18.800,00); e, R$ 15.700,00",
       "B": "R$ 59.900,00; R$ 15.700,00; e, (R$ 18.800,00)",
@@ -75,11 +184,10 @@
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "B",
-    "explanation": "Conforme a NBC TG 03 (R3), o fluxo de caixa das atividades operacionais (R$ 59.900,00) reúne os recebimentos e pagamentos ligados à operação principal da entidade, como vendas e despesas correntes; o fluxo de investimento (R$ 15.700,00) positivo indica que houve mais alienações do que aquisições de ativos não circulantes no período; e o fluxo de financiamento negativo (R$ 18.800,00) reflete pagamentos líquidos a acionistas ou credores de empréstimos superiores às captações realizadas."
+    "explanation": "Operacional: −37.500 + depreciação 23.500 + redução de estoques 60.200 − redução de fornecedores 48.000 + aumento de salários a pagar 28.600 + redução de clientes 33.100 = R$ 59.900,00.\nInvestimento: −38.900 + 54.600 = R$ 15.700,00. Financiamento: −49.000 + 30.200 = (R$ 18.800,00). O saldo de depreciação acumulada não é fluxo."
   },
   {
-    "number": 7,
-    "question": "Uma Sociedade Ltda. apresentou os seguintes saldos em 30/11/2020: [dados da tabela]. Durante o mês de dezembro de 2020 ocorreram os seguintes fatos contábeis: [eventos]. Após os lançamentos do mês de dezembro e do encerramento do exercício de 2020, desconsiderando a presença de impostos e depreciações, informe, respectivamente: o total do Ativo; o total do Patrimônio Líquido; o total do Passivo Circulante; e, o total do Ativo Circulante.",
+    "question": "Uma Sociedade Ltda. apresentou os seguintes saldos em 30/11/2020:",
     "options": {
       "A": "R$ 1.206,00; R$ 860,00; R$ 226,00; e, R$ 706,00",
       "B": "R$ 1.206,00; R$ 860,00; R$ 286,00; e, R$ 706,00",
@@ -88,11 +196,82 @@
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "C",
-    "explanation": "Após lançar os fatos contábeis de dezembro e apurar o resultado do exercício de 2020, desconsiderando impostos e depreciações, o total do Ativo soma R$ 1.266,00, valor que deve ser igual à soma do Passivo Circulante (R$ 286,00) com o Patrimônio Líquido (R$ 920,00), mantendo a igualdade fundamental do Balanço Patrimonial. O Ativo Circulante de R$ 766,00 corresponde à soma dos saldos de caixa, bancos, clientes e estoques após as movimentações do período, sendo a alternativa que preserva essa consistência contábil a de letra C."
+    "explanation": "Após os fatos: caixa 350 + 120 + 60 − 10 − 24 = 496; estoque 100 − 80 + 80 − 20 = 80; clientes 120 + 70 = 190 → Ativo Circulante 766. Ativo total = 766 + veículo 200 + imóvel 300 = R$ 1.266,00.\nResultado = receitas (316 + 120 + 70) − CMV (60 + 80 + 20) − salários 50 − aluguel 20 = 276. PL = 480 + 164 + 276 = R$ 920,00.\nPassivo Circulante = contas a pagar 10 + fornecedores 256 + aluguel a pagar 20 = R$ 286,00. O empréstimo do sócio (60, para 2023) é não circulante.",
+    "table": {
+      "headers": [
+        [
+          "Conta",
+          "Débito",
+          "Crédito"
+        ]
+      ],
+      "rows": [
+        [
+          "Caixa",
+          "R$ 350,00",
+          ""
+        ],
+        [
+          "Estoque de Mercadorias",
+          "R$ 100,00",
+          ""
+        ],
+        [
+          "Clientes",
+          "R$ 120,00",
+          ""
+        ],
+        [
+          "Veículo",
+          "R$ 200,00",
+          ""
+        ],
+        [
+          "Imóvel",
+          "R$ 300,00",
+          ""
+        ],
+        [
+          "Contas a Pagar",
+          "",
+          "R$ 20,00"
+        ],
+        [
+          "Fornecedores",
+          "",
+          "R$ 200,00"
+        ],
+        [
+          "Capital Social",
+          "",
+          "R$ 480,00"
+        ],
+        [
+          "Reservas de Lucro",
+          "",
+          "R$ 164,00"
+        ],
+        [
+          "Custo das Mercadorias Vendidas – CMV",
+          "R$ 60,00",
+          ""
+        ],
+        [
+          "Despesas de Salários",
+          "R$ 50,00",
+          ""
+        ],
+        [
+          "Receitas de Vendas",
+          "",
+          "R$ 316,00"
+        ]
+      ]
+    },
+    "afterTableText": "Durante o mês de dezembro de 2020 ocorreram os seguintes fatos contábeis:\n1 – Venda de mercadorias à vista no valor de R$ 120,00. O CMV foi de R$ 80,00.\n2 – Recebimento de um empréstimo de um dos sócios no valor de R$ 60,00, sem juros, a ser pago em 2023.\n3 – Pagamento da metade das contas a pagar.\n4 – Compra de R$ 80,00 em mercadorias, sendo 30% à vista e o restante com vencimento em 02/02/2021.\n5 – Venda de mercadorias a prazo pelo valor de R$ 70,00, a ser recebido em 19/01/2021. O CMV foi de R$ 20,00.\n6 – Apropriação de despesa de aluguel no valor de R$ 20,00, a ser paga em 04/04/2021.\nApós os lançamentos de dezembro e do encerramento do exercício de 2020, desconsiderando impostos e depreciações, informe, respectivamente: o total do Ativo; o total do Patrimônio Líquido; o total do Passivo Circulante; e o total do Ativo Circulante."
   },
   {
-    "number": 8,
-    "question": "Uma Sociedade Industrial Ltda. vendeu 180 unidades a R$ 80,00 cada unidade. [detalhes da venda e tributação]. As despesas de vendas administrativas, financeiras e demais despesas operacionais totalizaram R$ 5.200,00. Não havendo outras receitas, assinale, a seguir, o Resultado Antes dos Tributos sobre o Lucro nessa situação.",
+    "question": "Uma Sociedade Industrial Ltda. vendeu 180 unidades a R$ 80,00 cada unidade. Nesta venda houve a incidência do ICMS à alíquota de 12%. Houve também a incidência de 8% de IPI, destacado na nota. O Custo da Mercadoria Vendida – CMV desta venda foi de R$ 48,00 por unidade. As despesas de vendas, administrativas, financeiras e demais despesas operacionais totalizaram R$ 5.200,00. Não havendo outras receitas, assinale o Resultado Antes dos Tributos sobre o Lucro nessa situação.",
     "options": {
       "A": "R$ 560,00",
       "B": "(R$ 154,24)",
@@ -100,12 +279,11 @@
       "D": "(R$ 1.168,00)"
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "C",
-    "explanation": "A receita bruta da venda de 180 unidades a R$ 80,00 totaliza R$ 14.400,00; deduzindo os tributos incidentes sobre a venda e o custo das mercadorias vendidas, chega-se ao lucro bruto da operação, do qual se subtraem as despesas de vendas, administrativas, financeiras e demais despesas operacionais de R$ 5.200,00. O resultado remanescente, antes da incidência dos tributos sobre o lucro (IRPJ/CSLL), é de R$ 4.032,00, valor da alternativa C."
+    "correctAnswer": "D",
+    "explanation": "Vendas 180 × 80 = 14.400 (o IPI destacado é cobrado à parte e não fica na receita líquida). ICMS 12% = 1.728 → receita líquida 12.672. CMV 180 × 48 = 8.640 → lucro bruto 4.032. Menos despesas de 5.200 = (R$ 1.168,00)."
   },
   {
-    "number": 9,
-    "question": "As Notas Explicativas de uma entidade evidenciaram as seguintes informações ocorridas dentro do ano de 2020: [informações]. Outras informações: [informações adicionais]. Considerando somente as informações apresentadas, assinale o valor da Receita Líquida de Vendas evidenciada na Demonstração de Resultado de 2020.",
+    "question": "As Notas Explicativas de uma entidade evidenciaram as seguintes informações ocorridas no ano de 2020:\n• Compra de Ativos Imobilizados: R$ 3.270.000,00\n• Reconhecimento de Despesas com Pessoal: R$ 180.000,00\n• Aquisição de Propriedade para Investimentos: R$ 1.250.000,00\n• Compras de Mercadorias para Venda: R$ 200.000,00\n• Reconhecimento de Despesas com Aluguel de Imóveis, Energia Elétrica, Água e Esgoto: R$ 280.000,00\n• Reconhecimento de Receitas Financeiras: R$ 145.000,00\n• Recebimento de Clientes referente a vendas realizadas em 2019: R$ 250.000,00\n• Pagamento de Fornecedores Nacionais de Mercadorias para Venda: R$ 200.000,00\n• Reconhecimento de Despesas de Depreciação e Amortização: R$ 400.000,00\n• Resultado da Equivalência Patrimonial – Investimento na Companhia A: R$ 1.300.000,00\n• Resultado da Equivalência Patrimonial – Investimento na Companhia B: (R$ 1.400.000,00)\nOutras informações:\n• Em 2020, o estoque inicial de mercadorias foi de R$ 600.000,00 e o estoque final, de R$ 110.000,00.\n• A DRE de 2020 evidenciou R$ 25.330,00 (a pagar) de IR e CSLL, valor que representa 34% do Resultado Antes dos Tributos sobre o Lucro.\n• Em 2020, a entidade captou um empréstimo de R$ 200.000,00 para pagamento em uma única prestação (com juros embutidos) após 2 meses, à taxa de juros compostos de 5% a.m. (mês comercial de 30 dias). O empréstimo foi quitado ainda em 2020.\nAssinale o valor da Receita Líquida de Vendas evidenciada na Demonstração do Resultado de 2020. Admita que as informações apresentadas foram as únicas relevantes para o encerramento do exercício.",
     "options": {
       "A": "R$ 1.400.000,00",
       "B": "R$ 1.579.500,00",
@@ -113,12 +291,11 @@
       "D": "R$ 1.850.000,00"
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "B",
-    "explanation": "A Receita Líquida de Vendas é obtida subtraindo da receita bruta de vendas as deduções previstas, como devoluções, abatimentos, descontos incondicionais e tributos incidentes sobre vendas (ICMS, PIS, COFINS), conforme evidenciado nas Notas Explicativas da entidade. Aplicando essas deduções aos valores informados para o exercício de 2020, a Receita Líquida apurada totaliza R$ 1.579.500,00."
+    "correctAnswer": "C",
+    "explanation": "Resultado antes dos tributos = 25.330 ÷ 0,34 = 74.500. CMV = 600.000 + 200.000 − 110.000 = 690.000. Juros do empréstimo = 200.000 × (1,05² − 1) = 20.500.\nRL − 690.000 − 180.000 − 280.000 + 145.000 − 400.000 + 1.300.000 − 1.400.000 − 20.500 = 74.500 → RL = R$ 1.600.000,00."
   },
   {
-    "number": 10,
-    "question": "A Rodoviária S.A. é uma companhia de capital aberto que detém 55% de participação na Empresa A e 25% de participação na Empresa B. [dados dos balanços individuais]. Outras informações: [informações adicionais]. Considerando as informações apresentadas, a NBC TG 36 (R3) Demonstrações consolidadas e a NBC TG 18 (R3) Investimentos em coligada, em controlada e em empreendimento controlado em conjunto, assinale a alternativa que indica, respectivamente, o valor do Ativo e o valor do Patrimônio Líquido a serem apresentados no Balanço Patrimonial Consolidado da Rodoviária S.A.",
+    "question": "A Rodoviária S.A. é uma companhia de capital aberto que detém 55% de participação na Empresa A e 25% de participação na Empresa B. Os balanços individuais de 31/12/2020 apresentaram os seguintes totais (em R$):",
     "options": {
       "A": "R$ 3.994.344,00 e R$ 1.681.100,00",
       "B": "R$ 4.630.196,00 e R$ 2.236.952,00",
@@ -127,50 +304,125 @@
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "A",
-    "explanation": "Como a Rodoviária S.A. detém 55% da Empresa A, caracteriza-se controle, de modo que, pela NBC TG 36 (R3), os ativos, passivos, receitas e despesas dessa controlada devem ser integralmente consolidados linha a linha nas demonstrações consolidadas. Já a participação de 25% na Empresa B configura apenas influência significativa (coligada), sendo avaliada pelo método de equivalência patrimonial conforme a NBC TG 18 (R3), sem consolidação de seus ativos e passivos individuais, apenas o valor do investimento e a participação nos resultados são refletidos. Essa combinação resulta em Ativo Consolidado de R$ 3.994.344,00 e Patrimônio Líquido Consolidado de R$ 1.681.100,00."
+    "explanation": "Só a controlada A é consolidada; B (coligada) continua pela equivalência patrimonial.\nAtivo consolidado = 2.445.356 + 2.184.840 − investimento em A (55% × 1.010.640 = 555.852) − contas a receber/pagar entre A e Rodoviária (80.000) = R$ 3.994.344,00.\nPL consolidado = PL da controladora 1.226.312 + participação dos não controladores (45% × 1.010.640 = 454.788) = R$ 1.681.100,00. Como todos os estoques foram revendidos a terceiros, não há lucro não realizado.",
+    "table": {
+      "headers": [
+        [
+          "Item",
+          "Rodoviária S.A.",
+          "Empresa A",
+          "Empresa B"
+        ]
+      ],
+      "rows": [
+        [
+          "Ativo Circulante",
+          "444.245",
+          "1.376.505",
+          "2.788.882"
+        ],
+        [
+          "Ativo Realizável a Longo Prazo",
+          "72.975",
+          "48.481",
+          "1.493.249"
+        ],
+        [
+          "Investimentos – Participação na Empresa A",
+          "555.852",
+          "–",
+          "–"
+        ],
+        [
+          "Investimentos – Participação na Empresa B",
+          "1.296.713",
+          "–",
+          "–"
+        ],
+        [
+          "Imobilizado",
+          "62.583",
+          "714.487",
+          "4.769.329"
+        ],
+        [
+          "Intangível",
+          "12.988",
+          "45.367",
+          "231.418"
+        ],
+        [
+          "Total do Ativo",
+          "2.445.356",
+          "2.184.840",
+          "9.282.878"
+        ],
+        [
+          "Passivo Circulante",
+          "288.210",
+          "668.536",
+          "1.918.806"
+        ],
+        [
+          "Passivo Não Circulante (empréstimos e financiamentos)",
+          "930.834",
+          "505.664",
+          "2.177.220"
+        ],
+        [
+          "Patrimônio Líquido",
+          "1.226.312",
+          "1.010.640",
+          "5.186.852"
+        ],
+        [
+          "Total do Passivo + PL",
+          "2.445.356",
+          "2.184.840",
+          "9.282.878"
+        ]
+      ]
+    },
+    "afterTableText": "Outras informações:\n• Em dezembro de 2020, a Empresa A vendeu estoques de mercadorias à Rodoviária S.A., a prazo (recebimento no exercício seguinte), por R$ 80.000,00.\n• Em 2020, a Empresa B também vendeu estoques à Rodoviária S.A., à vista, por R$ 90.000,00.\n• Em 31/12/2020, todos os estoques adquiridos de A e B já haviam sido vendidos a terceiros.\n• A Rodoviária S.A. detém o controle individual de A e possui influência significativa sobre B, sem controle individual ou conjunto.\n• Não há ágio envolvido nas operações. A participação dos não controladores no PL de A é de 45%.\nConsiderando a NBC TG 36 (R3) e a NBC TG 18 (R3), assinale, respectivamente, o valor do Ativo e o valor do Patrimônio Líquido do Balanço Patrimonial Consolidado da Rodoviária S.A."
   },
   {
-    "number": 11,
-    "question": "No dia 22/03/2020, a empresa Investidora S.A. adquiriu 65% do Patrimônio Líquido da empresa Investida S.A., pelo montante total de R$ 2.600.000,00. [dados do PL da Investida]. No final do exercício de 2020, a firma Investida S.A. apresentou como Patrimônio Líquido o montante de R$ 4.320.000,00. Considerando exclusivamente as informações dadas, informe o lançamento contábil a ser efetuado pela firma Investidora S.A. para reconhecer a equivalência patrimonial no final do exercício de 2020.",
+    "question": "No dia 22/03/2020, a empresa Investidora S.A. adquiriu 65% do Patrimônio Líquido da empresa Investida S.A., pelo montante total de R$ 2.600.000,00. Na data dessa negociação, o Patrimônio Líquido da Investida S.A. era assim composto:\n• Capital Subscrito: R$ 4.500.000,00\n• Capital a Integralizar: R$ 800.000,00\n• Reserva de Capital: R$ 80.000,00\n• Reserva Legal: R$ 150.000,00\n• Ações em Tesouraria: R$ 70.000,00\n• Reserva de Dividendos não distribuídos: R$ 140.000,00\nNo final do exercício de 2020, a Investida S.A. apresentou Patrimônio Líquido de R$ 4.320.000,00. Informe o lançamento contábil a ser efetuado pela Investidora S.A. para reconhecer a equivalência patrimonial no final do exercício de 2020.",
     "options": {
-      "A": "D – Investimento na firma Investida S.A. / C – Receita de Equivalência Patrimonial R$ 208.000,00",
-      "B": "D – Receita de Equivalência Patrimonial / C – Investimento na firma Investida S.A. R$ 208.000,00",
-      "C": "D – Investimento na firma Investida S.A. R$ 117.000,00 / D – Deságio no investimento na firma Investida S.A. R$ 91.000,00 / C – Receita de Equivalência Patrimonial R$ 208.000,00",
-      "D": "D – Investimento na firma Investida S.A. R$ 208.000,00 / C – Ágio no investimento na firma Investida S.A. R$ 91.000,00 / C – Receita de Equivalência Patrimonial R$ 117.000,00"
+      "A": "D – Investimento na firma Investida S.A.: R$ 208.000,00\nC – Receita de Equivalência Patrimonial: R$ 208.000,00",
+      "B": "D – Receita de Equivalência Patrimonial: R$ 208.000,00\nC – Investimento na firma Investida S.A.: R$ 208.000,00",
+      "C": "D – Investimento na firma Investida S.A.: R$ 117.000,00\nD – Deságio no investimento na firma Investida S.A.: R$ 91.000,00\nC – Receita de Equivalência Patrimonial: R$ 208.000,00",
+      "D": "D – Investimento na firma Investida S.A.: R$ 208.000,00\nC – Ágio no investimento na firma Investida S.A.: R$ 91.000,00\nC – Receita de Equivalência Patrimonial: R$ 117.000,00"
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "A",
-    "explanation": "Na equivalência patrimonial, o reconhecimento subsequente à aquisição é feito por meio do lançamento a débito de Investimento e a crédito de Receita de Equivalência Patrimonial, no montante correspondente ao percentual de participação (65%) aplicado à variação do Patrimônio Líquido da investida entre a data da aquisição e o encerramento do exercício, resultando em R$ 208.000,00. O ágio ou deságio apurado na aquisição inicial é registrado uma única vez, na data da compra, e não deve ser desdobrado ou recalculado no lançamento de equivalência patrimonial de encerramento do exercício, o que descarta as alternativas C e D."
+    "explanation": "PL na aquisição = 4.500.000 − 800.000 + 80.000 + 150.000 − 70.000 + 140.000 = 4.000.000. 65% = 2.600.000, igual ao preço pago: não há ágio nem deságio.\nAumento do PL até o fim do ano = 4.320.000 − 4.000.000 = 320.000 × 65% = R$ 208.000,00, registrados a débito do investimento e a crédito da receita de equivalência patrimonial."
   },
   {
-    "number": 12,
-    "question": "No dia 11/03/2021, a Companhia A: [operações realizadas]. Considerando somente as informações apresentadas, assinale a opção que indica, conforme a NBC TG 28 (R4) Propriedade para investimento, NBC TG 27 (R4) Ativo imobilizado e NBC TG 31 (R4) Ativo não circulante mantido para venda e operação descontinuada, os lançamentos contábeis no momento do reconhecimento inicial das informações apresentadas.",
+    "question": "No dia 11/03/2021, a Companhia A:\n• Adquiriu uma edificação (paga à vista, em dinheiro) para instalação de salas de seu novo escritório administrativo, por R$ 4.000.000,00; a companhia ainda não havia estimado quando faria a mudança para este novo escritório.\n• Adquiriu um terreno (pago à vista, em dinheiro) por R$ 600.000,00, sem ter determinado o seu uso futuro (por exemplo, se o usaria como propriedade ocupada pelo proprietário ou para venda).\n• Colocou à venda veículos antigos utilizados no atendimento a clientes. Os veículos estavam disponíveis para venda imediata nas condições atuais, a venda era altamente provável ainda em 2021 e havia um programa firme para localizar comprador. Os veículos estavam registrados pelo valor contábil de R$ 100.000,00, menor que o valor justo menos as despesas de venda.\nConforme a NBC TG 28 (R4), a NBC TG 27 (R4) e a NBC TG 31 (R4), assinale os lançamentos contábeis no reconhecimento inicial.",
     "options": {
-      "A": "Débito – Edificações (Ativo Não Circulante) R$ 4.000.000,00 / Débito – Propriedades Mantidas para Valorização ou Definição Futura (Ativo Não Circulante) R$ 600.000,00 / Débito – Ativo Não Circulante Mantido para Venda (Ativo Circulante) R$ 100.000,00 / Crédito – Veículos (Ativo Não Circulante) R$ 100.000,00 / Crédito – Caixa (Ativo Circulante) R$ 4.600.000,00",
-      "B": "Débito – Edificações (Ativo Não Circulante) R$ 4.600.000,00 / Débito – Ativo Não Circulante Mantido para Venda (Ativo Circulante) R$ 100.000,00 / Crédito – Veículos (Ativo Não Circulante) R$ 100.000,00 / Crédito – Caixa (Ativo Circulante) R$ 4.600.000,00",
-      "C": "Débito – Edificações (Ativo Não Circulante) R$ 4.000.000,00 / Débito – Propriedades Mantidas para Valorização ou Definição Futura (Ativo Não Circulante) R$ 600.000,00 / Crédito – Caixa (Ativo Circulante) R$ 4.600.000,00",
-      "D": "Débito – Edificações (Ativo Não Circulante) R$ 4.000.000,00 / Débito – Propriedades Mantidas para Valorização ou Definição Futura (Ativo Não Circulante) R$ 600.000,00 / Débito – Estoques (Ativo Circulante) R$ 100.000,00 / Crédito – Veículos (Ativo Não Circulante) R$ 100.000,00 / Crédito – Caixa (Ativo Circulante) R$ 4.600.000,00"
+      "A": "Débito – Edificações (Ativo Não Circulante): 4.000.000,00\nDébito – Propriedades Mantidas para Valorização ou Definição Futura (Ativo Não Circulante): 600.000,00\nDébito – Ativo Não Circulante Mantido para Venda (Ativo Circulante): 100.000,00\nCrédito – Veículos (Ativo Não Circulante): 100.000,00\nCrédito – Caixa (Ativo Circulante): 4.600.000,00",
+      "B": "Débito – Edificações (Ativo Não Circulante): 4.600.000,00\nDébito – Ativo Não Circulante Mantido para Venda (Ativo Circulante): 100.000,00\nCrédito – Veículos (Ativo Não Circulante): 100.000,00\nCrédito – Caixa (Ativo Circulante): 4.600.000,00",
+      "C": "Débito – Edificações (Ativo Não Circulante): 4.000.000,00\nDébito – Propriedades Mantidas para Valorização ou Definição Futura (Ativo Não Circulante): 600.000,00\nCrédito – Caixa (Ativo Circulante): 4.600.000,00",
+      "D": "Débito – Edificações (Ativo Não Circulante): 4.000.000,00\nDébito – Propriedades Mantidas para Valorização ou Definição Futura (Ativo Não Circulante): 600.000,00\nDébito – Estoques (Ativo Circulante): 100.000,00\nCrédito – Veículos (Ativo Não Circulante): 100.000,00\nCrédito – Caixa (Ativo Circulante): 4.600.000,00"
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "A",
-    "explanation": "Cada bem adquirido deve ser classificado de acordo com sua destinação e a norma contábil aplicável: os imóveis destinados ao uso próprio na atividade da empresa (R$ 4.000.000,00) enquadram-se como Ativo Imobilizado, segundo a NBC TG 27 (R4); os imóveis mantidos apenas para valorização futura ou sem destinação definida (R$ 600.000,00) enquadram-se como Propriedade para Investimento, conforme a NBC TG 28 (R4); e os veículos já colocados à venda, com condições de venda imediata e alta probabilidade de conclusão em até um ano, devem ser reclassificados para o Ativo Circulante como Ativo Não Circulante Mantido para Venda (R$ 100.000,00), nos termos da NBC TG 31 (R4). A soma desses valores corresponde ao desembolso total de caixa de R$ 4.600.000,00."
+    "explanation": "A edificação para uso administrativo próprio é imobilizado (NBC TG 27). O terreno com uso futuro indeterminado é propriedade para investimento (NBC TG 28). Os veículos atendem aos critérios da NBC TG 31 e são reclassificados para ativo não circulante mantido para venda, apresentado no circulante, pelo valor contábil (menor que o valor justo líquido). Todos os três registros aparecem apenas na alternativa A."
   },
   {
-    "number": 13,
-    "question": "No encerramento do exercício de 2020, a Companhia B S.A. constatou que seu Lucro Líquido Ajustado do exercício foi de R$ 12.300.000,00 e, com base neste valor, declarou a distribuição de 25% em dividendos mínimos obrigatórios, conforme estabelecido no Estatuto Social. [detalhes da situação]. Considerando somente as informações apresentadas, assinale a alternativa que indica os lançamentos contábeis que a Companhia A S.A. deveria realizar no momento em que a Companhia B S.A. efetuasse o reconhecimento inicial da distribuição dos dividendos e no momento em que a Companhia B S.A. efetuasse o pagamento destes.",
+    "question": "No encerramento do exercício de 2020, a Companhia B S.A. constatou que seu Lucro Líquido Ajustado foi de R$ 12.300.000,00 e declarou a distribuição de 25% em dividendos mínimos obrigatórios, conforme o Estatuto Social, a serem pagos em 2021. Sem exercer controle nem influência significativa, a Companhia A S.A. tem 7% de participação em B e terá direito à sua fração nesses dividendos. Assinale os lançamentos que a Companhia A S.A. deveria realizar no reconhecimento inicial da distribuição dos dividendos por B e no pagamento destes.",
     "options": {
-      "A": "Dividendos a receber pela Companhia A S.A.: Débito – Dividendos Propostos a Receber (Ativo Circulante) R$ 215.250,00 / Crédito – Ajustes de Avaliação Patrimonial (Patrimônio Líquido) R$ 215.250,00. Recebimento dos dividendos pela Companhia A S.A.: Débito – Caixa e Equivalentes de Caixa (Ativo Circulante) R$ 215.250,00 / Crédito – Dividendos Propostos a Receber (Ativo Circulante) R$ 215.250,00",
-      "B": "Dividendos a receber pela Companhia A S.A.: Débito – Dividendos Propostos a Receber (Ativo Circulante) R$ 861.000,00 / Crédito – Receita com Dividendos (Resultado) R$ 861.000,00. Recebimento dos dividendos pela Companhia A S.A.: Débito – Caixa e Equivalentes de Caixa (Ativo Circulante) R$ 861.000,00 / Crédito – Dividendos Propostos a Receber (Ativo Circulante) R$ 861.000,00",
-      "C": "Dividendos a receber pela Companhia A S.A.: Débito – Dividendos Propostos a Receber (Ativo Circulante) R$ 215.250,00 / Crédito – Receita com Dividendos (Resultado) R$ 215.250,00. Recebimento dos dividendos pela Companhia A S.A.: Débito – Caixa e Equivalentes de Caixa (Ativo Circulante) R$ 215.250,00 / Crédito – Dividendos Propostos a Receber (Ativo Circulante) R$ 215.250,00",
-      "D": "Dividendos a receber pela Companhia A S.A.: Débito – Dividendos Propostos a Receber (Ativo Circulante) R$ 215.250,00 / Crédito – Investimentos: Participação na Companhia B S.A. (Ativo Não Circulante) R$ 215.250,00. Recebimento dos dividendos pela Companhia A S.A.: Débito – Caixa e Equivalentes de Caixa (Ativo Circulante) R$ 215.250,00 / Crédito – Dividendos Propostos a Receber (Ativo Circulante) R$ 215.250,00"
+      "A": "Dividendos a receber: D – Dividendos Propostos a Receber (AC) / C – Ajustes de Avaliação Patrimonial (PL): 215.250,00\nRecebimento: D – Caixa e Equivalentes de Caixa (AC) / C – Dividendos Propostos a Receber (AC): 215.250,00",
+      "B": "Dividendos a receber: D – Dividendos Propostos a Receber (AC) / C – Receita com Dividendos (Resultado): 861.000,00\nRecebimento: D – Caixa e Equivalentes de Caixa (AC) / C – Dividendos Propostos a Receber (AC): 861.000,00",
+      "C": "Dividendos a receber: D – Dividendos Propostos a Receber (AC) / C – Receita com Dividendos (Resultado): 215.250,00\nRecebimento: D – Caixa e Equivalentes de Caixa (AC) / C – Dividendos Propostos a Receber (AC): 215.250,00",
+      "D": "Dividendos a receber: D – Dividendos Propostos a Receber (AC) / C – Investimentos: Participação na Companhia B S.A. (ANC): 215.250,00\nRecebimento: D – Caixa e Equivalentes de Caixa (AC) / C – Dividendos Propostos a Receber (AC): 215.250,00"
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "C",
-    "explanation": "Como a participação da Companhia A S.A. na Companhia B S.A. não é avaliada pelo método de equivalência patrimonial (não caracteriza controle nem influência significativa), o direito aos dividendos propostos deve ser reconhecido como receita no resultado do período, e não como redução do investimento nem como ajuste de avaliação patrimonial. Assim, no reconhecimento inicial da proposta de distribuição, debita-se Dividendos Propostos a Receber e credita-se Receita com Dividendos pelo valor de R$ 215.250,00 (parcela do Lucro Líquido Ajustado distribuído aplicada à participação da Companhia A); e, no efetivo pagamento, debita-se Caixa e credita-se Dividendos Propostos a Receber pelo mesmo montante."
+    "explanation": "Dividendos declarados = 12.300.000 × 25% = 3.075.000; parcela de A = 7% = R$ 215.250,00. Sem controle nem influência significativa, o investimento não segue a equivalência patrimonial, então os dividendos são receita no resultado (e não redução do investimento, como seria na equivalência). No pagamento, baixa-se o direito a receber contra caixa."
   },
   {
-    "number": 14,
-    "question": "Em 04/01/2021, a Companhia A S.A. adquiriu 100% de participação na Companhia B S.A. [dados do balanço patrimonial da B]. Outras informações: [informações adicionais]. Considerando somente as informações apresentadas e a NBC TG 15 (R4) Combinação de negócios, na data da aquisição, a Companhia A S.A. deveria reconhecer:",
+    "question": "Em 04/01/2021, a Companhia A S.A. adquiriu 100% de participação na Companhia B S.A. Os ativos identificáveis adquiridos e os passivos assumidos constam no Balanço Patrimonial de B, considerado para o fechamento do negócio:",
     "options": {
       "A": "R$ 2.000.000,00 de Goodwill e R$ 5.000.000,00 de mais-valia.",
       "B": "R$ 3.000.000,00 de Goodwill e R$ 2.000.000,00 de mais-valia.",
@@ -179,50 +431,131 @@
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "B",
-    "explanation": "Pela NBC TG 15 (R4), a mais-valia corresponde à diferença entre o valor justo dos ativos líquidos identificáveis da adquirida e seu valor contábil, sendo aqui de R$ 2.000.000,00, enquanto o goodwill (ágio por expectativa de rentabilidade futura) é a diferença entre o valor total pago pela combinação de negócios e o valor justo do patrimônio líquido identificável adquirido, resultando em R$ 3.000.000,00. Como o valor pago foi superior ao valor justo líquido dos ativos identificáveis, trata-se de ágio (goodwill), e não de compra vantajosa, o que afasta as alternativas C e D."
+    "explanation": "PL contábil de B = 27.387.108. Mais-valia do imobilizado = 10.637.104 − 8.637.104 = R$ 2.000.000,00. Ativos líquidos a valor justo = 29.387.108.\nGoodwill = contraprestação 32.387.108 − 29.387.108 = R$ 3.000.000,00.",
+    "table": {
+      "headers": [
+        [
+          "Ativo",
+          "R$",
+          "Passivo e PL",
+          "R$"
+        ]
+      ],
+      "rows": [
+        [
+          "Ativo Circulante",
+          "19.651.948",
+          "Passivo Circulante",
+          "16.159.586"
+        ],
+        [
+          "Caixa",
+          "6.758.927",
+          "Fornecedores",
+          "7.774.205"
+        ],
+        [
+          "Aplicações Financeiras",
+          "2.520.648",
+          "Salários e Encargos Sociais",
+          "3.294.356"
+        ],
+        [
+          "Duplicatas a Receber",
+          "4.514.663",
+          "Obrigações Fiscais",
+          "2.226.620"
+        ],
+        [
+          "Estoques de Mercadorias para Revenda",
+          "5.857.710",
+          "Empréstimos a Pagar",
+          "2.864.405"
+        ],
+        [
+          "Ativo Não Circulante",
+          "41.265.649",
+          "Passivo Não Circulante – Empréstimos a Pagar",
+          "17.370.903"
+        ],
+        [
+          "Ativo Realizável a Longo Prazo",
+          "6.628.545",
+          "Patrimônio Líquido",
+          "27.387.108"
+        ],
+        [
+          "Imobilizado",
+          "8.637.104",
+          "Capital Subscrito",
+          "16.877.999"
+        ],
+        [
+          "Intangível",
+          "26.000.000",
+          "Reservas de Capital",
+          "2.803.312"
+        ],
+        [
+          "",
+          "",
+          "Reservas de Lucros",
+          "2.120.166"
+        ],
+        [
+          "",
+          "",
+          "Ajustes de Avaliação Patrimonial",
+          "5.585.631"
+        ],
+        [
+          "Total do Ativo",
+          "60.917.597",
+          "Total do Passivo + PL",
+          "60.917.597"
+        ]
+      ]
+    },
+    "afterTableText": "Outras informações:\n• Antes da aquisição as companhias não tinham qualquer participação ou relação uma com a outra.\n• A contraprestação transferida em troca do controle de B foi de R$ 32.387.108,00 em dinheiro.\n• A Companhia A S.A. mensurou os ativos identificáveis e os passivos assumidos de B pelos valores justos da data da aquisição. A única divergência em relação ao valor contábil foi no Ativo Imobilizado, avaliado ao valor justo de R$ 10.637.104,00.\nConsiderando a NBC TG 15 (R4) – Combinação de negócios, na data da aquisição, a Companhia A S.A. deveria reconhecer:"
   },
   {
-    "number": 15,
-    "question": "A empresa brasileira MITNARO S/A, em abril de 2020, importou maquinário da empresa americana Strong Products-Inc, no valor de US$ 100.000,00. [detalhes da operação cambial]. Considerando as informações disponibilizadas anteriormente, assinale o lançamento a ser efetuado em virtude do efetivo pagamento ao fornecedor estrangeiro.",
+    "question": "A empresa brasileira MITNARO S/A, em abril de 2020, importou maquinário da empresa americana Strong Products-Inc, no valor de US$ 100.000,00. O maquinário foi instalado e ficou pronto para operar no mesmo mês, quando a taxa de câmbio era US$ 1,00 = R$ 3,3098. O pagamento seria a prazo, em 02 de maio de 2020. No dia do pagamento, a taxa de câmbio era US$ 1,00 = R$ 3,5418, e a empresa estava isenta de IOF. Assinale o lançamento a ser efetuado no efetivo pagamento ao fornecedor estrangeiro.",
     "options": {
-      "A": "D – Fornecedores estrangeiros – Strong Products-Inc (Passivo Circulante) R$ 330.980,00 / D – Variações cambiais (Conta de resultado) R$ 23.200,00 / C – Bancos – Conta Movimento (Ativo Circulante) R$ 354.180,00",
-      "B": "D – Fornecedores estrangeiros – Strong Products-Inc (Passivo Circulante) R$ 354.180,00 / C – Bancos – Conta Movimento (Ativo Circulante) R$ 354.180,00",
-      "C": "D – Fornecedores estrangeiros – Strong Products-Inc (Passivo Circulante) R$ 307.780,00 / D – Variações cambiais (Conta de resultado) R$ 23.200,00 / C – Bancos – Conta Movimento (Ativo Circulante) R$ 330.980,00",
-      "D": "D – Fornecedores estrangeiros – Strong Products-Inc (Passivo Circulante) R$ 354.180,00 / C – Variações cambiais (Conta de resultado) R$ 23.200,00 / C – Bancos – Conta Movimento (Ativo Circulante) R$ 330.980,00"
+      "A": "D – Fornecedores estrangeiros – Strong Products-Inc (PC): R$ 330.980,00\nD – Variações cambiais (resultado): R$ 23.200,00\nC – Bancos – Conta Movimento (AC): R$ 354.180,00",
+      "B": "D – Fornecedores estrangeiros – Strong Products-Inc (PC): R$ 354.180,00\nC – Bancos – Conta Movimento (AC): R$ 354.180,00",
+      "C": "D – Fornecedores estrangeiros – Strong Products-Inc (PC): R$ 307.780,00\nD – Variações cambiais (resultado): R$ 23.200,00\nC – Bancos – Conta Movimento (AC): R$ 330.980,00",
+      "D": "D – Fornecedores estrangeiros – Strong Products-Inc (PC): R$ 354.180,00\nC – Variações cambiais (resultado): R$ 23.200,00\nC – Bancos – Conta Movimento (AC): R$ 330.980,00"
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "A",
-    "explanation": "No efetivo pagamento ao fornecedor estrangeiro, a obrigação registrada anteriormente (Fornecedores Estrangeiros) deve ser baixada pelo valor histórico de R$ 330.980,00, e a diferença entre esse valor e o montante efetivamente desembolsado em reais (R$ 354.180,00), decorrente da variação da taxa de câmbio entre o reconhecimento inicial e o pagamento, deve ser reconhecida como Variação Cambial Passiva no resultado, no valor de R$ 23.200,00. A soma desses dois débitos corresponde exatamente ao crédito integral na conta Bancos, de R$ 354.180,00."
+    "explanation": "A dívida foi registrada a 100.000 × 3,3098 = R$ 330.980,00. O pagamento custou 100.000 × 3,5418 = R$ 354.180,00. A diferença de R$ 23.200,00 é variação cambial passiva (despesa)."
   },
   {
-    "number": 16,
-    "question": "Considere as seguintes operações realizadas por empresa brasileira de capital aberto, altamente dependente de importação de maquinários para o seu processo produtivo: [operações]. As taxas de câmbio, no ano em questão, foram as seguintes: [tabela de câmbio]. Com base apenas nas informações anteriores e, portanto, desconsiderando os lançamentos referentes à tributação ou quaisquer outros gastos incorridos em virtude da referida importação, para fins de simplificação, os seguintes lançamentos contábeis deverão ser efetuados pela empresa:",
+    "question": "Considere as seguintes operações de uma empresa brasileira de capital aberto, altamente dependente da importação de maquinários:\na) Aquisição, com pagamento à vista, em fevereiro de 2020, de uma máquina de um fornecedor dos Estados Unidos, no valor de US$ 100.000,00. A entrega e instalação, marcadas para maio do mesmo ano, foram honradas pelo fornecedor.\nb) Contratação e pagamento de seguro com custo de 2,5% do valor da máquina.\nc) Contratação e pagamento de frete internacional com custo de 6% do valor da máquina.\nTaxas de câmbio (US$ 1,00 =): janeiro R$ 3,1624; fevereiro R$ 3,2449; março R$ 3,3238; abril R$ 3,4811; maio R$ 3,7370; junho R$ 3,8558; julho R$ 3,7549; agosto R$ 4,1353; setembro R$ 4,0039; outubro R$ 1,7177; novembro R$ 3,8633; dezembro R$ 3,8748.\nDesconsiderando a tributação e quaisquer outros gastos da importação, os lançamentos contábeis deverão ser:",
     "options": {
-      "A": "Importação em Andamento de Bens do Ativo imobilizado a Bancos – Conta Movimento R$ 324.490,00; Importação em Andamento de Bens do Ativo imobilizado a Bancos – Conta Movimento R$ 19.469,40; Importação em Andamento de Bens do Ativo imobilizado a Bancos – Conta Movimento R$ 8.112,25; Máquinas e Equipamentos a Importação em Andamento de Bens do Ativo imobilizado R$ 352.071,65",
-      "B": "Importação em Andamento de Bens do Ativo imobilizado a Fornecedores Estrangeiros – To Drill Products-Inc R$ 100.000,00; Importação em Andamento de Bens do Ativo imobilizado a Bancos – Conta Movimento R$ 6.000,00; Importação em Andamento de Bens do Ativo imobilizado a Bancos – Conta Movimento R$ 2.500,00; Máquinas e Equipamentos a Importação em Andamento de Bens do Ativo imobilizado R$ 108.500,00",
-      "C": "Importação em Andamento de Bens do Ativo imobilizado a Fornecedores Estrangeiros – To Drill Products-Inc R$ 387.480,00; Máquinas e Equipamentos a Importação em Andamento de Bens do Ativo imobilizado R$ 387.480,00",
-      "D": "Importação em Andamento de Bens do Ativo imobilizado a Fornecedores Estrangeiros – To Drill Products-Inc R$ 319.000,00; Importação em Andamento de Bens do Ativo imobilizado a Bancos – Conta Movimento R$ 19.140,00; Importação em Andamento de Bens do Ativo imobilizado a Bancos – Conta Movimento R$ 7.975,00; Máquinas e Equipamentos a Importação em Andamento de Bens do Ativo imobilizado R$ 346.115,00"
+      "A": "Importação da máquina: D – Importação em Andamento de Bens do Ativo Imobilizado / C – Bancos – Conta Movimento: R$ 324.490,00\nFrete internacional: D – Importação em Andamento / C – Bancos: R$ 19.469,40\nSeguro internacional: D – Importação em Andamento / C – Bancos: R$ 8.112,25\nTransferência: D – Máquinas e Equipamentos / C – Importação em Andamento: R$ 352.071,65",
+      "B": "Importação da máquina: D – Importação em Andamento / C – Fornecedores Estrangeiros – To Drill Products-Inc: R$ 100.000,00\nFrete internacional: D – Importação em Andamento / C – Bancos: R$ 6.000,00\nSeguro internacional: D – Importação em Andamento / C – Bancos: R$ 2.500,00\nTransferência: D – Máquinas e Equipamentos / C – Importação em Andamento: R$ 108.500,00",
+      "C": "Importação da máquina: D – Importação em Andamento / C – Fornecedores Estrangeiros – To Drill Products-Inc: R$ 387.480,00\nTransferência: D – Máquinas e Equipamentos / C – Importação em Andamento: R$ 387.480,00",
+      "D": "Importação da máquina: D – Importação em Andamento / C – Fornecedores Estrangeiros – To Drill Products-Inc: R$ 319.000,00\nFrete internacional: D – Importação em Andamento / C – Bancos: R$ 19.140,00\nSeguro internacional: D – Importação em Andamento / C – Bancos: R$ 7.975,00\nTransferência: D – Máquinas e Equipamentos / C – Importação em Andamento: R$ 346.115,00"
     },
     "discipline": "Contabilidade Geral",
     "correctAnswer": "A",
-    "explanation": "Cada desembolso relacionado à importação (adiantamentos e pagamentos parciais em datas distintas) deve ser convertido para reais pela taxa de câmbio vigente na data de cada evento, e não por uma taxa única, sendo debitado à conta transitória Importação em Andamento de Bens do Ativo Imobilizado à medida que ocorre. Somando-se os valores convertidos de cada desembolso (R$ 324.490,00 + R$ 19.469,40 + R$ 8.112,25), obtém-se o custo total do bem importado, transferido para Máquinas e Equipamentos no valor de R$ 352.071,65, quando concluído o processo de importação."
+    "explanation": "Com pagamento à vista em fevereiro, usa-se a taxa da data da transação (R$ 3,2449): máquina 100.000 × 3,2449 = 324.490,00; frete 6% = 19.469,40; seguro 2,5% = 8.112,25. Os gastos ficam em importação em andamento e, na instalação, são transferidos para Máquinas e Equipamentos: R$ 352.071,65. A variação posterior do câmbio não afeta o custo do ativo, que é não monetário."
   },
   {
-    "number": 17,
-    "question": "Observe as seguintes operações realizadas pela empresa EGENTART em 2020. I. Aquisição de moeda estrangeira (dólar norte-americano), em fevereiro, no montante de US$ 800.000,00; II. Aquisição de imóvel no exterior, em julho, no valor de US$ 500.000,00. Para efeito de simplificação, considere as taxas de câmbio a seguir: [tabela de câmbio]. Com base nas informações anteriores, assinale as contabilizações necessárias para o reconhecimento inicial das transações à época do fechamento do Balanço Patrimonial.",
+    "question": "Observe as seguintes operações realizadas pela empresa EGENTART em 2020:\nI. Aquisição de moeda estrangeira (dólar norte-americano), em fevereiro, no montante de US$ 800.000,00;\nII. Aquisição de imóvel no exterior, em julho, no valor de US$ 500.000,00.\nTaxas de câmbio (US$ 1,00 =): janeiro R$ 3,8589; fevereiro R$ 3,6688; março R$ 3,7826; abril R$ 3,8676; maio R$ 3,9644; junho R$ 3,8997; julho R$ 3,8187; agosto R$ 3,8290; setembro R$ 4,1575; outubro R$ 4,1734; novembro R$ 4,0037; dezembro R$ 4,0301.\nAssinale as contabilizações necessárias para o reconhecimento inicial das transações e na época do fechamento do Balanço Patrimonial.",
     "options": {
-      "A": "CONTABILIZAÇÃO INICIAL: Disponibilidade em moeda estrangeira a Bancos R$ 2.935.040,00; Imóvel a Bancos R$ 1.909.350,00. LANÇAMENTO SUBSEQUENTE – BALANÇO PATRIMONIAL: Disponibilidade em moeda estrangeira a Ajuste de Avaliação Patrimonial (PL) R$ 289.040,00",
-      "B": "CONTABILIZAÇÃO INICIAL: Disponibilidade em moeda estrangeira a Bancos R$ 2.935.040,00; Imóvel a Bancos R$ 1.909.350,00. LANÇAMENTO SUBSEQUENTE – BALANÇO PATRIMONIAL: Disponibilidade em moeda estrangeira a Ajuste de Avaliação Patrimonial (PL) R$ 201.920,00",
-      "C": "CONTABILIZAÇÃO INICIAL: Disponibilidade em moeda estrangeira a Bancos R$ 3.136.960,00; Imóvel a Bancos R$ 1.960.600,00. LANÇAMENTO SUBSEQUENTE – BALANÇO PATRIMONIAL: Disponibilidade em moeda estrangeira a Ajuste de Avaliação Patrimonial (PL) R$ 289.040,00; Imóvel a Ajuste de Avaliação Patrimonial (PL) R$ 105.700,00",
-      "D": "CONTABILIZAÇÃO INICIAL: Disponibilidade em moeda estrangeira a Bancos R$ 2.935.040,00; Imóvel a Bancos R$ 1.909.350,00. LANÇAMENTO SUBSEQUENTE – BALANÇO PATRIMONIAL: Disponibilidade em moeda estrangeira a Ajuste de Avaliação Patrimonial (PL) R$ 201.920,00; Imóvel a Ajuste de Avaliação Patrimonial (PL) R$ 51.250,00"
+      "A": "Inicial: D – Disponibilidade em moeda estrangeira / C – Bancos: R$ 2.935.040,00\nInicial: D – Imóvel / C – Bancos: R$ 1.909.350,00\nNo balanço: D – Disponibilidade em moeda estrangeira / C – Ajuste de Avaliação Patrimonial (PL): R$ 289.040,00",
+      "B": "Inicial: D – Disponibilidade em moeda estrangeira / C – Bancos: R$ 2.935.040,00\nInicial: D – Imóvel / C – Bancos: R$ 1.909.350,00\nNo balanço: D – Disponibilidade em moeda estrangeira / C – Ajuste de Avaliação Patrimonial (PL): R$ 201.920,00",
+      "C": "Inicial: D – Disponibilidade em moeda estrangeira / C – Bancos: R$ 3.136.960,00\nInicial: D – Imóvel / C – Bancos: R$ 1.960.600,00\nNo balanço: D – Disponibilidade em moeda estrangeira / C – Ajuste de Avaliação Patrimonial (PL): R$ 289.040,00\nNo balanço: D – Imóvel / C – Ajuste de Avaliação Patrimonial (PL): R$ 105.700,00",
+      "D": "Inicial: D – Disponibilidade em moeda estrangeira / C – Bancos: R$ 2.935.040,00\nInicial: D – Imóvel / C – Bancos: R$ 1.909.350,00\nNo balanço: D – Disponibilidade em moeda estrangeira / C – Ajuste de Avaliação Patrimonial (PL): R$ 201.920,00\nNo balanço: D – Imóvel / C – Ajuste de Avaliação Patrimonial (PL): R$ 51.250,00"
     },
     "discipline": "Contabilidade Geral",
-    "correctAnswer": "D",
-    "explanation": "No reconhecimento inicial, tanto a disponibilidade em moeda estrangeira quanto o imóvel adquirido no exterior são convertidos para reais pela taxa de câmbio da data de cada transação, resultando em R$ 2.935.040,00 e R$ 1.909.350,00, respectivamente. Na data do Balanço Patrimonial, a disponibilidade em moeda estrangeira, por ser um item monetário, deve ser reavaliada pela taxa de câmbio de fechamento, gerando um ajuste de R$ 201.920,00; já o imóvel, tratado como item cuja reavaliação subsequente transita por Ajuste de Avaliação Patrimonial, sofre um ajuste adicional de R$ 51.250,00, distinto do efeito puramente cambial sobre item monetário."
+    "correctAnswer": "A",
+    "explanation": "Registro inicial pelas taxas das transações: 800.000 × 3,6688 = 2.935.040,00 e 500.000 × 3,8187 = 1.909.350,00. No balanço, só a disponibilidade em moeda estrangeira (item monetário) é atualizada pela taxa de dezembro: 800.000 × 4,0301 = 3.224.080,00, diferença de R$ 289.040,00. O imóvel (não monetário, ao custo) não é atualizado.\nObservação: pela NBC TG 02, essa variação cambial iria para o resultado. A alternativa A é a única com os valores corretos e foi a indicada pelo gabarito preliminar."
   },
   {
-    "number": 18,
-    "question": "A confecção de roupas J Macedo produz três modelos diferentes de calças jeans e utiliza três linhas de produção. A empresa levantou as seguintes informações: [custos listados]. Considerando as informações apresentadas, qual é o valor total de custos diretos e indiretos?",
+    "question": "A confecção de roupas J Macedo produz três modelos diferentes de calças jeans e utiliza três linhas de produção. A empresa levantou as seguintes informações:\n• Energia elétrica (não há medidor separado por linha de produção) = R$ 10.000,00;\n• Mão de obra das costureiras = R$ 26.000,00;\n• Mão de obra do Supervisor da fábrica = R$ 12.000,00;\n• Tecidos = R$ 43.000,00;\n• Aluguel da fábrica = R$ 18.000,00;\n• Material secundário – aviamentos (linha, zíperes etc.) = R$ 17.000,00.\nQual é o valor total de custos diretos e indiretos?",
     "options": {
       "A": "Custos diretos = R$ 96.000,00 e custos indiretos = R$ 30.000,00",
       "B": "Custos diretos = R$ 86.000,00 e custos indiretos = R$ 40.000,00",
@@ -231,11 +564,10 @@
     },
     "discipline": "Contabilidade de Custos",
     "correctAnswer": "B",
-    "explanation": "Os custos diretos são aqueles diretamente identificáveis e apropriáveis a cada um dos três modelos de calças jeans, como matéria-prima (tecido, aviamentos) e mão de obra direta de cada linha de produção, totalizando R$ 86.000,00. Já os custos indiretos são os gastos fabris comuns às três linhas, que não podem ser atribuídos diretamente a um produto específico (como energia elétrica da fábrica, supervisão e manutenção), exigindo rateio, e somam R$ 40.000,00."
+    "explanation": "Diretos (identificáveis em cada produto): costureiras 26.000 + tecidos 43.000 + aviamentos 17.000 = R$ 86.000,00.\nIndiretos (dependem de rateio): energia sem medidor 10.000 + supervisor 12.000 + aluguel 18.000 = R$ 40.000,00."
   },
   {
-    "number": 19,
-    "question": "O objetivo dos sistemas de acumulação de custos é identificar e acumular os custos fabris aos produtos no decorrer da produção, ou seja, é determinar o valor destes, levando-se em conta a forma de organização produtiva das empresas. Assim, os dois sistemas básicos de acumulação de custos que se destinam a custear produtos e serviços são os seguintes: o sistema de custeamento por ordem de produção e o sistema de custeamento por processo. São características para adoção do sistema de acumulação por ordem, quanto ao: [características listadas]. Está correto o que se afirma apenas em",
+    "question": "O objetivo dos sistemas de acumulação de custos é identificar e acumular os custos fabris aos produtos no decorrer da produção, levando-se em conta a forma de organização produtiva das empresas. Os dois sistemas básicos são o custeamento por ordem de produção e o custeamento por processo. São características para adoção do sistema de acumulação por ordem, quanto ao:\nI. Volume de produção: ocorre em pequenos volumes ou volume unitário e não com grandes volumes em série.\nII. Modo de controlar a produção: se dá por meio do processo (centro de custo, departamento).\nIII. Processo de fabricação: ocorre de forma contínua.\nIV. Cálculo do custo unitário: é obtido através da razão entre o custo total da ordem e as quantidades produzidas.\nV. Produto fabricado: se dá com produtos homogêneos.\nEstá correto o que se afirma apenas em",
     "options": {
       "A": "I e IV.",
       "B": "II e III.",
@@ -244,11 +576,10 @@
     },
     "discipline": "Contabilidade de Custos",
     "correctAnswer": "A",
-    "explanation": "O sistema de custeamento por ordem de produção é adequado a processos produtivos sob encomenda, com produtos heterogêneos e personalizados, nos quais os custos são acumulados e apurados especificamente para cada ordem ou lote de produção (item I), sendo o custo unitário obtido pela divisão do custo total da ordem pela quantidade produzida naquela ordem específica (item IV). As demais características descrevem elementos próprios do custeio por processo, aplicável a produções contínuas e homogêneas, motivo pelo qual apenas I e IV estão corretas."
+    "explanation": "Na produção por ordem, os volumes são pequenos ou unitários (I) e o custo unitário é o custo da ordem dividido pela quantidade produzida nela (IV). Controle por processo/departamento, fabricação contínua e produtos homogêneos (II, III e V) caracterizam o custeio por processo."
   },
   {
-    "number": 20,
-    "question": "A empresa MC Parker produz calculadoras matemáticas e financeiras. Os dados relacionados aos dois produtos são apresentados a seguir: [dados da tabela]. Ambos os produtos passam pelo departamento 1 e pelo departamento 2. Com base no custeio ABC, os custos indiretos de fabricação dos departamentos são de: [custos indiretos]. O custo unitário indireto de fabricação para cada produto será, respectivamente (utilize quatro casas decimais para a resolução do problema):",
+    "question": "A empresa MC Parker produz calculadoras matemáticas e financeiras. Os dados relacionados aos dois produtos são:",
     "options": {
       "A": "R$ 5,50 e R$ 3,83",
       "B": "R$ 8,80 e R$ 4,64",
@@ -256,12 +587,43 @@
       "D": "R$ 527,00 para os dois produtos"
     },
     "discipline": "Contabilidade de Custos",
-    "correctAnswer": "B",
-    "explanation": "No custeio ABC, os custos indiretos de fabricação de cada departamento são alocados aos produtos com base nos direcionadores de custo (atividades/horas consumidas por cada produto), e não em um rateio único e arbitrário. Dividindo os custos indiretos totais de cada departamento pelas respectivas quantidades de direcionador consumidas pelas calculadoras matemáticas e financeiras, e somando as parcelas de cada departamento para cada produto, chega-se aos custos indiretos unitários de R$ 8,80 e R$ 4,64, respectivamente, considerando-se quatro casas decimais nos cálculos intermediários."
+    "correctAnswer": "A",
+    "explanation": "Taxas das atividades: maquinaria 400.000 ÷ 100.000 h = R$ 4,00/h; lotes 300.000 ÷ 300 = R$ 1.000,00/lote; inspeção 200.000 ÷ 4.000 h = R$ 50,00/h.\nMatemáticas: 40.000 × 4 + 155 × 1.000 + 2.500 × 50 = 440.000 ÷ 80.000 = R$ 5,50.\nFinanceiras: 60.000 × 4 + 145 × 1.000 + 1.500 × 50 = 460.000 ÷ 120.000 = R$ 3,8333 ≈ R$ 3,83.",
+    "table": {
+      "headers": [
+        [
+          "Item",
+          "Matemáticas",
+          "Financeiras"
+        ]
+      ],
+      "rows": [
+        [
+          "Produção anual em unidades",
+          "80.000",
+          "120.000"
+        ],
+        [
+          "Horas-máquina",
+          "40.000",
+          "60.000"
+        ],
+        [
+          "Número de lotes de produção",
+          "155",
+          "145"
+        ],
+        [
+          "Horas de inspeção",
+          "2.500",
+          "1.500"
+        ]
+      ]
+    },
+    "afterTableText": "Ambos os produtos passam pelos departamentos 1 e 2. Com base no custeio ABC, os custos indiretos de fabricação são:\n• Custos de maquinaria = R$ 400.000,00;\n• Custos de preparação dos lotes de produção = R$ 300.000,00;\n• Custos de inspeção = R$ 200.000,00.\nO custo unitário indireto de fabricação para cada produto será, respectivamente (utilize quatro casas decimais):"
   },
   {
-    "number": 21,
-    "question": "A indústria Peças Veículos Automotores (PVA) realiza projetos, produção e venda de peças automobilísticas. O sistema de custeio da empresa aloca os Custos Indiretos de Fabricação (CIF) variáveis em cada contrato com base no rateio por horas-máquina. A empresa teve três contratos em 2020 e as horas-máquina foram atribuídas da seguinte maneira: [distribuição de horas]. Sabendo-se que os Custos Indiretos de Fabricação (CIF) variáveis em 2020 foram de R$ 200.000,00, serão alocados para cada contrato, respectivamente:",
+    "question": "A indústria Peças Veículos Automotores (PVA) realiza projetos, produção e venda de peças automobilísticas. O sistema de custeio aloca os Custos Indiretos de Fabricação (CIF) variáveis a cada contrato com base em horas-máquina. Em 2020 houve três contratos, com as seguintes horas-máquina:\n• MMC Motores = 500 h;\n• RCR Motores = 3.000 h;\n• FIRD Veículos = 1.500 h.\nSabendo-se que os CIF variáveis em 2020 foram de R$ 200.000,00, serão alocados para cada contrato, respectivamente:",
     "options": {
       "A": "R$ 50.400,00; R$ 80.000,00; e, R$ 69.600,00",
       "B": "R$ 66.670,00; R$ 66.670,00; e, R$ 66.670,00",
@@ -270,11 +632,10 @@
     },
     "discipline": "Contabilidade de Custos",
     "correctAnswer": "D",
-    "explanation": "Como os custos indiretos de fabricação variáveis são alocados com base no rateio por horas-máquina, o valor de R$ 200.000,00 deve ser distribuído proporcionalmente à participação de cada contrato no total de horas-máquina consumidas no período. Aplicando essa proporção às horas atribuídas a cada um dos três contratos, os valores alocados resultam em R$ 20.000,00, R$ 120.000,00 e R$ 60.000,00, respectivamente, o que representa 10%, 60% e 30% do total de horas-máquina."
+    "explanation": "Taxa = 200.000 ÷ 5.000 h = R$ 40,00/h. MMC 500 × 40 = 20.000; RCR 3.000 × 40 = 120.000; FIRD 1.500 × 40 = 60.000."
   },
   {
-    "number": 22,
-    "question": "Uma entidade do setor público apresentou as seguintes informações em sua Demonstração dos Fluxos de Caixa: [dados da tabela]. Com base nessas informações, o fluxo de caixa líquido das atividades operacionais gerado pela entidade é:",
+    "question": "Uma entidade do setor público apresentou as seguintes informações em sua Demonstração dos Fluxos de Caixa:\n• Juros e encargos da dívida: R$ 50,00\n• Alienação de bens: R$ 180,00\n• Remuneração das disponibilidades: R$ 50,00\n• Impostos, taxas e contribuições de melhoria: R$ 200,00\n• Pessoal e demais despesas: R$ 260,00\n• Operações de crédito: R$ 190,00\n• Transferências correntes recebidas: R$ 250,00\n• Concessão de empréstimos e financiamentos: R$ 80,00\n• Amortização/refinanciamento da dívida: R$ 30,00\nCom base nessas informações, o fluxo de caixa líquido das atividades operacionais gerado pela entidade é:",
     "options": {
       "A": "R$ 100,00",
       "B": "R$ 160,00",
@@ -283,370 +644,521 @@
     },
     "discipline": "Contabilidade Aplicada ao Setor Público",
     "correctAnswer": "C",
-    "explanation": "O fluxo de caixa líquido das atividades operacionais é apurado pela soma algébrica de todos os ingressos e desembolsos de caixa relacionados à atividade fim da entidade do setor público (arrecadação de receitas correntes, pagamento de pessoal, fornecedores e demais custeios), conforme evidenciado na Demonstração dos Fluxos de Caixa apresentada. Com base nos valores informados na tabela, esse fluxo líquido operacional totaliza R$ 190,00, correspondente à alternativa C."
+    "explanation": "Ingressos operacionais: tributos 200 + transferências correntes 250 + remuneração das disponibilidades 50 = 500. Desembolsos operacionais: pessoal e demais despesas 260 + juros e encargos da dívida 50 = 310. Fluxo operacional = R$ 190,00.\nAlienação de bens e concessão de empréstimos são investimento; operações de crédito e amortização da dívida são financiamento."
   },
   {
-    "number": 23,
-    "question": "Um edifício pertencente a uma entidade do setor público foi danificado por um incêndio. Após esse acontecimento, a entidade apresentou as seguintes informações: [valores]. Com base nessas informações e considerando o disposto na NBC TSP 09 – Redução ao valor recuperável de ativo não gerador de caixa, assinale a alternativa que descreve o registro contábil, pela informação de natureza patrimonial, do ajuste ao valor recuperável do edifício.",
+    "question": "Um edifício pertencente a uma entidade do setor público foi danificado por um incêndio. Após esse acontecimento, a entidade apresentou as seguintes informações:\n• Valor contábil do edifício: R$ 1.000,00\n• Valor justo líquido de despesas de venda do edifício: R$ 800,00\n• Valor em uso do edifício: R$ 900,00\nCom base na NBC TSP 09 – Redução ao valor recuperável de ativo não gerador de caixa, assinale o registro contábil, pela informação de natureza patrimonial, do ajuste ao valor recuperável do edifício.",
     "options": {
-      "A": "Débito 1.2.3.2.x.xx.xx Bens Imóveis 100,00 / Crédito 3.6.1.2.x.xx.xx Variação Patrimonial Diminutiva com Redução ao Valor Recuperável de Ativo Imobilizado",
-      "B": "Débito 1.2.3.9.x.xx.xx Redução a Valor Recuperável de Ativo Imobilizado 100,00 / Crédito 4.6.5.2.x.xx.xx Variação Patrimonial Aumentativa de Reversão de Redução ao Valor Recuperável de Ativo Imobilizado",
-      "C": "Débito 3.6.1.2.x.xx.xx Variação Patrimonial Diminutiva com Redução ao Valor Recuperável de Ativo Imobilizado 100,00 / Crédito 1.2.3.9.x.xx.xx Redução a Valor Recuperável de Ativo Imobilizado",
-      "D": "Débito 3.6.1.2.x.xx.xx Variação Patrimonial Diminutiva com Redução ao Valor Recuperável de Ativo Imobilizado 200,00 / Crédito 1.2.3.9.x.xx.xx Redução a Valor Recuperável de Ativo Imobilizado"
+      "A": "Débito 1.2.3.2.x.xx.xx Bens Imóveis\nCrédito 3.6.1.2.x.xx.xx Variação Patrimonial Diminutiva com Redução ao Valor Recuperável de Ativo Imobilizado\nValor: 100,00",
+      "B": "Débito 1.2.3.9.x.xx.xx Redução a Valor Recuperável de Ativo Imobilizado\nCrédito 4.6.5.2.x.xx.xx Variação Patrimonial Aumentativa de Reversão de Redução ao Valor Recuperável de Ativo Imobilizado\nValor: 100,00",
+      "C": "Débito 3.6.1.2.x.xx.xx Variação Patrimonial Diminutiva com Redução ao Valor Recuperável de Ativo Imobilizado\nCrédito 1.2.3.9.x.xx.xx Redução a Valor Recuperável de Ativo Imobilizado\nValor: 100,00",
+      "D": "Débito 3.6.1.2.x.xx.xx Variação Patrimonial Diminutiva com Redução ao Valor Recuperável de Ativo Imobilizado\nCrédito 1.2.3.9.x.xx.xx Redução a Valor Recuperável de Ativo Imobilizado\nValor: 200,00"
     },
     "discipline": "Contabilidade Aplicada ao Setor Público",
     "correctAnswer": "C",
-    "explanation": "Pela NBC TSP 09, quando um ativo não gerador de caixa (como um edifício de uso administrativo) sofre redução do seu valor recuperável, o registro contábil patrimonial correspondente é uma Variação Patrimonial Diminutiva (débito) em contrapartida de uma conta redutora do ativo imobilizado (crédito), refletindo a perda de capacidade de geração de benefícios futuros. No caso apresentado, a diferença entre o valor contábil do edifício antes e depois do incêndio é de 100,00, valor que deve ser debitado em VPD e creditado na conta de Redução a Valor Recuperável de Ativo Imobilizado, conforme a alternativa C."
+    "explanation": "O valor recuperável de serviço é o maior entre o valor justo líquido de despesas de venda (800) e o valor em uso (900), ou seja, 900. A perda é 1.000 − 900 = R$ 100,00, registrada a débito de VPD e a crédito da conta redutora do imobilizado."
   },
   {
-    "number": 24,
-    "question": "O governo de determinado município detectou que, devido a um erro, houve a indevida cobrança de determinado tributo, sendo, portanto, necessária a restituição aos contribuintes. [detalhes da estimativa]. Com base nessas informações e na NBC TSP 03 – Provisões, passivos contingentes e ativos contingentes, assinale a alternativa que descreve o valor esperado para a provisão a ser constituída.",
+    "question": "O governo de determinado município detectou que, devido a um erro, houve a indevida cobrança de determinado tributo, sendo necessária a restituição aos contribuintes. O contador do município constatou que, se todo o valor cobrado fosse restituído, o desembolso seria de R$ 10.000,00, mas, se o erro resultou apenas numa cobrança a maior do tributo, o desembolso esperado seria de R$ 5.000,00. Estimou também os contribuintes afetados: 20% foram indevidamente tributados; 40% foram tributados a maior; e 40% não foram afetados. Com base na NBC TSP 03 – Provisões, passivos contingentes e ativos contingentes, assinale o valor esperado para a provisão com as restituições.",
     "options": {
-      "A": "R$ 1.500.000,00",
-      "B": "R$ 1.800.000,00",
-      "C": "R$ 2.000.000,00",
-      "D": "R$ 2.300.000,00"
+      "A": "R$ 1.000,00",
+      "B": "R$ 2.000,00",
+      "C": "R$ 3.000,00",
+      "D": "R$ 4.000,00"
     },
     "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "B",
-    "explanation": "Conforme a NBC TSP 03, a provisão deve ser reconhecida pela melhor estimativa do valor necessário para liquidar a obrigação presente na data do balanço, considerando as probabilidades associadas a cada cenário possível de desembolso com a restituição do tributo cobrado indevidamente. Ponderando as estimativas apresentadas pelo governo municipal conforme suas respectivas probabilidades, o valor esperado da provisão a ser constituída totaliza R$ 1.800.000,00."
+    "correctAnswer": "D",
+    "explanation": "Valor esperado = 20% × 10.000 + 40% × 5.000 + 40% × 0 = 2.000 + 2.000 = R$ 4.000,00 (alternativa D).\nObservação: o gabarito preliminar da banca indicou a alternativa C (R$ 3.000,00), que não corresponde ao cálculo do valor esperado com os percentuais informados."
   },
   {
-    "number": 25,
-    "question": "Uma entidade do setor público recebeu, em 01/01/2020, uma doação de R$ 1.000.000,00. [condições da doação]. Considerando as informações apresentadas e o disposto na NBC TSP 11 – Instrumentos financeiros básicos, assinale a alternativa que apresenta o valor a ser reconhecido como receita no exercício de 2020.",
+    "question": "Uma sociedade empresária apresentou as seguintes informações (mensais):\n• Receita de Vendas: R$ 800.000,00\n• (−) Custos e Despesas Variáveis: (R$ 400.000,00)\n• (=) Margem de Contribuição: R$ 400.000,00\n• (−) Custos e Despesas Fixos: (R$ 150.000,00)\n• (=) Resultado Operacional: R$ 250.000,00\nA empresa quer aumentar sua produção e vendas em 25%, passando para 5.000 unidades mensais, mantendo o custo fixo em R$ 150.000,00 e o preço de venda unitário em R$ 200,00. Sabendo-se que o custo total (fixo + variável) aumentará de R$ 550.000,00 para R$ 650.000,00, qual será o Grau de Alavancagem Operacional?",
     "options": {
-      "A": "R$ 0,00",
-      "B": "R$ 100.000,00",
-      "C": "R$ 200.000,00",
-      "D": "R$ 300.000,00"
+      "A": "1,25",
+      "B": "1,40",
+      "C": "1,60",
+      "D": "2,00"
     },
-    "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "B",
-    "explanation": "Como a doação recebida está condicionada ao cumprimento de exigências que se estendem por vários exercícios, a receita não deve ser reconhecida integralmente no ano do recebimento, mas sim proporcionalmente ao período em que as condições contratuais são satisfeitas. Considerando que a doação de R$ 1.000.000,00 deve ser apropriada ao longo de 10 exercícios, o valor de receita a ser reconhecido em 2020 é de R$ 100.000,00."
+    "discipline": "Contabilidade Gerencial",
+    "correctAnswer": "C",
+    "explanation": "Novas vendas = 5.000 × 200 = 1.000.000 (+25%). Novo resultado = 1.000.000 − 650.000 = 350.000, aumento de 40% sobre 250.000.\nGAO = 40% ÷ 25% = 1,60 (igual a MC ÷ resultado = 400.000 ÷ 250.000)."
   },
   {
-    "number": 26,
-    "question": "Uma entidade do setor público realizou, em 31/12/2020, a avaliação de um ativo gerador de caixa. [dados da avaliação]. Com base nessas informações e no disposto na NBC TSP 09 – Redução ao valor recuperável de ativo não gerador de caixa, assinale a alternativa que apresenta o valor da perda por redução ao valor recuperável a ser reconhecida.",
+    "question": "Uma sociedade empresária apresentou as seguintes informações: Ativo Não Circulante – Realizável a Longo Prazo R$ 2.000,00 e Imobilizado R$ 10.000,00 (total R$ 12.000,00); Passivo Não Circulante – Exigível a Longo Prazo: ?; Patrimônio Líquido: ?. Sabendo-se que o Patrimônio Líquido corresponde a 60% do Ativo Imobilizado e o Passivo Exigível a Longo Prazo corresponde à metade do Patrimônio Líquido, qual é o Capital Circulante Líquido da sociedade?",
     "options": {
-      "A": "R$ 0,00",
-      "B": "R$ 50.000,00",
-      "C": "R$ 100.000,00",
-      "D": "R$ 150.000,00"
+      "A": "R$ 3.000,00",
+      "B": "(R$ 3.000,00)",
+      "C": "R$ 9.000,00",
+      "D": "R$ 12.000,00"
     },
-    "discipline": "Contabilidade Aplicada ao Setor Público",
+    "discipline": "Contabilidade Gerencial",
     "correctAnswer": "B",
-    "explanation": "Pela NBC TSP 09, um ativo gerador de caixa deve ser testado quanto à recuperabilidade comparando seu valor contábil com o valor recuperável, definido como o maior valor entre o valor justo líquido de despesas de venda e o valor em uso (fluxo de caixa futuro descontado). Quando o valor contábil do ativo supera o valor recuperável apurado na avaliação de 31/12/2020, a diferença deve ser reconhecida como perda por redução ao valor recuperável (impairment), que, com base nos dados apresentados, totaliza R$ 50.000,00."
+    "explanation": "PL = 60% × 10.000 = 6.000; Exigível a Longo Prazo = 3.000. Recursos de longo prazo = 9.000, aplicados em um ativo não circulante de 12.000. A diferença de 3.000 é financiada por recursos de curto prazo: CCL = 9.000 − 12.000 = (R$ 3.000,00)."
   },
   {
-    "number": 27,
-    "question": "Uma entidade do setor público, em 01/01/2020, adquiriu um ativo biológico vivo não produtivo por R$ 100.000,00. [detalhes sobre o ativo]. Considerando as informações apresentadas e o disposto na NBC TSP 27 – Ativo biológico e produtos agrícolas, assinale a alternativa que apresenta o valor contábil do ativo biológico em 31/12/2020.",
+    "question": "Na administração por Centros de Responsabilidade, a empresa é dividida em unidades cujos gestores têm seus próprios objetivos e poder de decisão sobre os recursos. Suponha que uma sociedade empresária produz e comercializa empadas e está dividida em dois centros de lucros: fábrica e comercial. A fábrica adquire os insumos do mercado, produz as empadas e as repassa ao comercial, que faz a venda aos clientes finais. As informações são:",
     "options": {
-      "A": "R$ 90.000,00",
-      "B": "R$ 95.000,00",
-      "C": "R$ 100.000,00",
-      "D": "R$ 105.000,00"
+      "A": "R$ 300,00",
+      "B": "R$ 400,00",
+      "C": "R$ 600,00",
+      "D": "R$ 700,00"
     },
-    "discipline": "Contabilidade Aplicada ao Setor Público",
+    "discipline": "Contabilidade Gerencial",
     "correctAnswer": "B",
-    "explanation": "Conforme a NBC TSP 27, os ativos biológicos devem ser mensurados, sempre que possível, pelo valor justo menos as despesas estimadas no ponto de venda, e não simplesmente pelo custo histórico de aquisição. Mesmo sem transformação biológica relevante no período (ativo não produtivo), o valor contábil em 31/12/2020 corresponde ao valor justo do ativo deduzido das despesas de venda informadas no enunciado, o que reduz o montante de R$ 100.000,00 de custo para R$ 95.000,00 de valor contábil."
+    "explanation": "Pelo preço corrente de mercado, a fábrica transfere cada empada a R$ 10,00 (seu preço de venda no mercado). Lucro unitário do comercial = 18 − 10 − 4 = R$ 4,00 × 100 empadas = R$ 400,00.",
+    "table": {
+      "headers": [
+        [
+          "Item (por unidade de empada)",
+          "Fábrica (R$)",
+          "Comercial (R$)"
+        ]
+      ],
+      "rows": [
+        [
+          "Custos variáveis",
+          "5,00",
+          "2,00"
+        ],
+        [
+          "Custos fixos",
+          "2,00",
+          "3,00"
+        ],
+        [
+          "Total",
+          "7,00",
+          "4,00"
+        ],
+        [
+          "Preço de aquisição do produto no mercado",
+          "–",
+          "15,00"
+        ],
+        [
+          "Preço de venda do produto no mercado",
+          "10,00",
+          "18,00"
+        ],
+        [
+          "Preço de transferência administrado",
+          "13,00",
+          ""
+        ]
+      ]
+    },
+    "afterTableText": "Utilizando a metodologia do preço de transferência baseado no preço corrente de mercado, assinale o lucro operacional do centro de lucro comercial quando a empresa comercializa 100 empadas."
   },
   {
-    "number": 28,
-    "question": "Uma entidade do setor público realizou, em 31/12/2020, a avaliação de um ativo gerador de caixa. [dados da avaliação]. Com base nessas informações e no disposto na NBC TSP 09 – Redução ao valor recuperável de ativo não gerador de caixa, assinale a alternativa que apresenta o valor da perda por redução ao valor recuperável a ser reconhecida.",
+    "question": "Dois amigos que se formaram juntos na universidade decidiram criar uma sociedade limitada, cujo objeto é vender roupas para a prática de esportes de aventura. Considerando o disposto na Lei nº 10.406/2002 – Código Civil, o termo “limitada” se refere aos tipos de sociedade nas quais:",
     "options": {
-      "A": "R$ 0,00",
-      "B": "R$ 50.000,00",
-      "C": "R$ 100.000,00",
-      "D": "R$ 150.000,00"
+      "A": "O montante de crédito que poderá obter das instituições financeiras é de, no máximo, R$ 4.800.000,00.",
+      "B": "A responsabilidade de cada sócio é restrita ao valor de suas quotas, mas todos respondem solidariamente pelo capital social.",
+      "C": "O número de empregados que poderão ser contratados não poderá ser superior a 500, o que implica em alteração de sua natureza jurídica.",
+      "D": "Há proibição de que a empresa tenha um administrador que não pertence ao quadro de sócios, independentemente da aceitação dos sócios."
     },
-    "discipline": "Contabilidade Aplicada ao Setor Público",
+    "discipline": "Noções de Direito e Legislação Aplicada",
     "correctAnswer": "B",
-    "explanation": "Pela NBC TSP 09, um ativo gerador de caixa deve ser testado quanto à recuperabilidade comparando seu valor contábil com o valor recuperável, definido como o maior valor entre o valor justo líquido de despesas de venda e o valor em uso (fluxo de caixa futuro descontado). Quando o valor contábil do ativo supera o valor recuperável apurado na avaliação de 31/12/2020, a diferença deve ser reconhecida como perda por redução ao valor recuperável (impairment), que, com base nos dados apresentados, totaliza R$ 50.000,00."
+    "explanation": "Art. 1.052 do Código Civil: na sociedade limitada, a responsabilidade de cada sócio é restrita ao valor de suas quotas, mas todos respondem solidariamente pela integralização do capital social. A lei não limita crédito nem número de empregados, e admite administrador não sócio (art. 1.061)."
   },
   {
-    "number": 29,
-    "question": "Uma entidade do setor público realizou, em 31/12/2020, a avaliação de um ativo gerador de caixa. [dados da avaliação]. Com base nessas informações e no disposto na NBC TSP 09 – Redução ao valor recuperável de ativo não gerador de caixa, assinale a alternativa que apresenta o valor da perda por redução ao valor recuperável a ser reconhecida.",
+    "question": "Fazem parte das fases da cobrança do crédito tributário de correta constituição e dos meios, por via judicial, que podem ser utilizados pelo contribuinte antes mesmo da constituição definitiva do crédito tributário:\nI. Publicação da lei que institui ou exige o tributo, fazendo nascer a hipótese de incidência tributária.\nII. Ocorrência do fato gerador que é praticado pelo legislador.\nIII. Propositura da execução fiscal.\nIV. Lançamento fiscal.\nV. Notificação do lançamento fiscal, lavratura do auto de infração, exceto imposição de multa e inscrição em dívida ativa.\nEstá correto o que se afirma apenas em",
     "options": {
-      "A": "R$ 0,00",
-      "B": "R$ 50.000,00",
-      "C": "R$ 100.000,00",
-      "D": "R$ 150.000,00"
+      "A": "II e V.",
+      "B": "I, II e IV.",
+      "C": "I, III e IV.",
+      "D": "III, IV e V."
     },
-    "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "B",
-    "explanation": "Pela NBC TSP 09, um ativo gerador de caixa deve ser testado quanto à recuperabilidade comparando seu valor contábil com o valor recuperável, definido como o maior valor entre o valor justo líquido de despesas de venda e o valor em uso (fluxo de caixa futuro descontado). Quando o valor contábil do ativo supera o valor recuperável apurado na avaliação de 31/12/2020, a diferença deve ser reconhecida como perda por redução ao valor recuperável (impairment), que, com base nos dados apresentados, totaliza R$ 50.000,00."
+    "discipline": "Noções de Direito e Legislação Aplicada",
+    "correctAnswer": "C",
+    "explanation": "A sequência envolve a lei que institui o tributo (I), o fato gerador, o lançamento (IV), a inscrição em dívida ativa e a execução fiscal (III). II está errada: o fato gerador é praticado pelo sujeito passivo, e não pelo legislador. V está errada ao excluir a imposição de multa e a inscrição em dívida ativa, que também integram o procedimento."
   },
   {
-    "number": 30,
-    "question": "Uma entidade do setor público realizou, em 31/12/2020, a avaliação de um ativo gerador de caixa. [dados da avaliação]. Com base nessas informações e no disposto na NBC TSP 09 – Redução ao valor recuperável de ativo não gerador de caixa, assinale a alternativa que apresenta o valor da perda por redução ao valor recuperável a ser reconhecida.",
+    "question": "No dia 01/03/2021, uma companhia aberta realizou uma oferta pública de 100.000 ações, sendo este o total de ações em circulação da companhia no mercado. De acordo com a Lei nº 6.404/1976, a quantidade mínima de ações em circulação que os investidores deverão possuir para ter o direito de solicitar aos administradores a convocação de assembleia especial para deliberar sobre nova avaliação da companhia (revisão do valor da oferta) será de:",
     "options": {
-      "A": "R$ 0,00",
-      "B": "R$ 50.000,00",
-      "C": "R$ 100.000,00",
-      "D": "R$ 150.000,00"
+      "A": "2.000 ações",
+      "B": "5.000 ações",
+      "C": "10.000 ações",
+      "D": "20.000 ações"
     },
-    "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "B",
-    "explanation": "Pela NBC TSP 09, um ativo gerador de caixa deve ser testado quanto à recuperabilidade comparando seu valor contábil com o valor recuperável, definido como o maior valor entre o valor justo líquido de despesas de venda e o valor em uso (fluxo de caixa futuro descontado). Quando o valor contábil do ativo supera o valor recuperável apurado na avaliação de 31/12/2020, a diferença deve ser reconhecida como perda por redução ao valor recuperável (impairment), que, com base nos dados apresentados, totaliza R$ 50.000,00."
+    "discipline": "Noções de Direito e Legislação Aplicada",
+    "correctAnswer": "C",
+    "explanation": "Pelo art. 4º-A da Lei nº 6.404/1976, acionistas que representem no mínimo 10% das ações em circulação podem requerer a convocação de assembleia especial para deliberar sobre nova avaliação da companhia. 10% de 100.000 = 10.000 ações."
   },
   {
-    "number": 31,
-    "question": "Uma entidade do setor público realizou, em 31/12/2020, a avaliação de um ativo gerador de caixa. [dados da avaliação]. Com base nessas informações e no disposto na NBC TSP 09 – Redução ao valor recuperável de ativo não gerador de caixa, assinale a alternativa que apresenta o valor da perda por redução ao valor recuperável a ser reconhecida.",
+    "question": "Na linha produtiva da indústria Ribixe Ltda. há 3 máquinas utilizadas para cortes de chapas de aço. O controle de qualidade tem encontrado diferenças de tamanhos nas chapas que são inaceitáveis. Visando substituir uma delas, foram levantadas as seguintes informações:\n• Máquina A: corte médio = 20 cm; desvio-padrão = 1,8 cm\n• Máquina B: corte médio = 30 cm; desvio-padrão = 2,4 cm\n• Máquina C: corte médio = 40 cm; desvio-padrão = 3,5 cm\nInforme o Coeficiente de Variação (CV) das máquinas e, com base nesse indicador, qual delas deverá ser substituída.",
     "options": {
-      "A": "R$ 0,00",
-      "B": "R$ 50.000,00",
-      "C": "R$ 100.000,00",
-      "D": "R$ 150.000,00"
+      "A": "CV da máquina A = 9%; CV da máquina B = 8%; CV da máquina C = 8,75%. A máquina A deverá ser substituída.",
+      "B": "CV da máquina A = 36%; CV da máquina B = 72%; CV da máquina C = 140%. A máquina A deverá ser substituída.",
+      "C": "CV da máquina A = 21,8%; CV da máquina B = 32,4%; CV da máquina C = 43,5%. A máquina C deverá ser substituída.",
+      "D": "CV da máquina A = 16,2%; CV da máquina B = 19,2%; CV da máquina C = 30,63%. A máquina C deverá ser substituída."
     },
-    "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "B",
-    "explanation": "Pela NBC TSP 09, um ativo gerador de caixa deve ser testado quanto à recuperabilidade comparando seu valor contábil com o valor recuperável, definido como o maior valor entre o valor justo líquido de despesas de venda e o valor em uso (fluxo de caixa futuro descontado). Quando o valor contábil do ativo supera o valor recuperável apurado na avaliação de 31/12/2020, a diferença deve ser reconhecida como perda por redução ao valor recuperável (impairment), que, com base nos dados apresentados, totaliza R$ 50.000,00."
+    "discipline": "Matemática Financeira e Estatística",
+    "correctAnswer": "A",
+    "explanation": "CV = desvio-padrão ÷ média: A = 1,8 ÷ 20 = 9%; B = 2,4 ÷ 30 = 8%; C = 3,5 ÷ 40 = 8,75%. A máquina A tem a maior dispersão relativa e deve ser substituída."
   },
   {
-    "number": 32,
-    "question": "Uma entidade do setor público realizou, em 31/12/2020, a avaliação de um ativo gerador de caixa. [dados da avaliação]. Com base nessas informações e no disposto na NBC TSP 09 – Redução ao valor recuperável de ativo não gerador de caixa, assinale a alternativa que apresenta o valor da perda por redução ao valor recuperável a ser reconhecida.",
+    "question": "Uma aplicação financeira remunera em 6% a.s. o capital investido, de forma composta. Na data da aplicação, é cobrada e efetivamente debitada uma taxa de serviço de 1% sobre o capital investido. Assinale o montante final de uma aplicação de R$ 1.500,00 investida por 5 meses.",
     "options": {
-      "A": "R$ 0,00",
-      "B": "R$ 50.000,00",
-      "C": "R$ 100.000,00",
-      "D": "R$ 150.000,00"
+      "A": "R$ 1.558,89",
+      "B": "R$ 1.559,25",
+      "C": "R$ 1.574,63",
+      "D": "R$ 1.575,00"
     },
-    "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "B",
-    "explanation": "Pela NBC TSP 09, um ativo gerador de caixa deve ser testado quanto à recuperabilidade comparando seu valor contábil com o valor recuperável, definido como o maior valor entre o valor justo líquido de despesas de venda e o valor em uso (fluxo de caixa futuro descontado). Quando o valor contábil do ativo supera o valor recuperável apurado na avaliação de 31/12/2020, a diferença deve ser reconhecida como perda por redução ao valor recuperável (impairment), que, com base nos dados apresentados, totaliza R$ 50.000,00."
+    "discipline": "Matemática Financeira e Estatística",
+    "correctAnswer": "A",
+    "explanation": "Capital efetivamente aplicado = 1.500 × 0,99 = 1.485,00. Prazo de 5 meses = 5/6 de semestre. Montante = 1.485 × 1,06^(5/6) ≈ 1.485 × 1,049755 ≈ R$ 1.558,89."
   },
   {
-    "number": 33,
-    "question": "Uma entidade do setor público realizou, em 31/12/2020, a avaliação de um ativo gerador de caixa. [dados da avaliação]. Com base nessas informações e no disposto na NBC TSP 09 – Redução ao valor recuperável de ativo não gerador de caixa, assinale a alternativa que apresenta o valor da perda por redução ao valor recuperável a ser reconhecida.",
+    "question": "Diógenes, jovem empreendedor, abriu uma pequena empresa para a comercialização de máquinas perfuratrizes. No primeiro ano, a empresa realizou as seguintes operações:\na) Aquisição de 10 máquinas, de mesmo modelo, pelo valor unitário de R$ 8.500,00;\nb) Venda das 10 máquinas pelo valor de R$ 15.000,00 cada;\nc) À época da venda, para reposição do estoque, seriam necessários R$ 100.000,00;\nd) Entre a aquisição e a venda das máquinas, a inflação registrada foi de 10%.\nCom base nos conceitos de Capital e Manutenção de Capital, marque V para as afirmativas verdadeiras e F para as falsas.\n( ) Considerando o conceito de Capital Físico operacional, o custo das máquinas negociadas, a ser considerado para mensuração do lucro, seria de R$ 100.000,00.\n( ) Se Diógenes estiver preocupado em manter o capital nominal, deve focar sua atenção no conceito de Capital Financeiro, que diz respeito à Receita com Vendas, R$ 150.000,00, e ao Custo de Mercadorias Vendidas original de R$ 85.000,00. De acordo com esse conceito, o poder aquisitivo geral da empresa, resultante da negociação das máquinas, será de R$ 65.000,00.\n( ) Sob a ótica do conceito de Manutenção de Capital Físico, a empresa não auferiu lucro, haja vista que a sua capacidade operacional no final do período é inferior à do início, quando considerados o CMV ao preço corrente e o ajuste inflacionário do capital de origem.\nA sequência está correta em",
     "options": {
-      "A": "R$ 0,00",
-      "B": "R$ 50.000,00",
-      "C": "R$ 100.000,00",
-      "D": "R$ 150.000,00"
+      "A": "F, F, V.",
+      "B": "V, V, F.",
+      "C": "V, F, F.",
+      "D": "F, V, V."
     },
-    "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "B",
-    "explanation": "Pela NBC TSP 09, um ativo gerador de caixa deve ser testado quanto à recuperabilidade comparando seu valor contábil com o valor recuperável, definido como o maior valor entre o valor justo líquido de despesas de venda e o valor em uso (fluxo de caixa futuro descontado). Quando o valor contábil do ativo supera o valor recuperável apurado na avaliação de 31/12/2020, a diferença deve ser reconhecida como perda por redução ao valor recuperável (impairment), que, com base nos dados apresentados, totaliza R$ 50.000,00."
+    "discipline": "Teoria da Contabilidade",
+    "correctAnswer": "C",
+    "explanation": "1ª verdadeira: na manutenção do capital físico, o custo considerado é o de reposição (R$ 100.000,00).\n2ª falsa: o capital financeiro nominal dá lucro de 65.000 (150.000 − 85.000), mas “poder aquisitivo geral” é conceito do capital financeiro em moeda de poder aquisitivo constante, que descontaria a inflação (85.000 × 1,10 = 93.500).\n3ª falsa: pelo capital físico houve lucro de 150.000 − 100.000 = 50.000."
   },
   {
-    "number": 34,
-    "question": "Uma entidade do setor público realizou, em 31/12/2020, a avaliação de um ativo gerador de caixa. [dados da avaliação]. Com base nessas informações e no disposto na NBC TSP 09 – Redução ao valor recuperável de ativo não gerador de caixa, assinale a alternativa que apresenta o valor da perda por redução ao valor recuperável a ser reconhecida.",
+    "question": "Considere as seguintes informações extraídas dos registros contábeis da Cia. Avitar em 31/12/2020:",
     "options": {
-      "A": "R$ 0,00",
-      "B": "R$ 50.000,00",
-      "C": "R$ 100.000,00",
-      "D": "R$ 150.000,00"
+      "A": "R$ 33.000,00; R$ 7.500,00; e, R$ 45.000,00",
+      "B": "R$ 25.500,00; R$ 21.000,00; e, R$ 18.000,00",
+      "C": "R$ 45.000,00; R$ 6.000,00; e, R$ 21.000,00",
+      "D": "R$ 43.500,00; R$ 25.500,00; e, R$ 21.000,00"
     },
-    "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "B",
-    "explanation": "Pela NBC TSP 09, um ativo gerador de caixa deve ser testado quanto à recuperabilidade comparando seu valor contábil com o valor recuperável, definido como o maior valor entre o valor justo líquido de despesas de venda e o valor em uso (fluxo de caixa futuro descontado). Quando o valor contábil do ativo supera o valor recuperável apurado na avaliação de 31/12/2020, a diferença deve ser reconhecida como perda por redução ao valor recuperável (impairment), que, com base nos dados apresentados, totaliza R$ 50.000,00."
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "C",
+    "explanation": "Ativo Circulante = caixa 6.000 + banco 3.000 + duplicatas 12.000 + estoque de mercadorias 3.000 + matérias-primas 15.000 + produtos em elaboração 6.000 = R$ 45.000,00.\nPassivo Não Circulante = financiamento de longo prazo R$ 6.000,00. Patrimônio Líquido = capital 12.000 + lucros acumulados 9.000 = R$ 21.000,00.",
+    "table": {
+      "headers": [
+        [
+          "Conta",
+          "Saldo (R$)"
+        ]
+      ],
+      "rows": [
+        [
+          "Ações de outras Companhias",
+          "3.000,00"
+        ],
+        [
+          "Banco Conta Movimento",
+          "3.000,00"
+        ],
+        [
+          "Caixa",
+          "6.000,00"
+        ],
+        [
+          "Capital",
+          "12.000,00"
+        ],
+        [
+          "Despesas pré-operacionais",
+          "3.000,00"
+        ],
+        [
+          "Duplicatas a Receber",
+          "12.000,00"
+        ],
+        [
+          "Empréstimos bancários curto prazo",
+          "7.500,00"
+        ],
+        [
+          "Estoque de mercadorias para revenda",
+          "3.000,00"
+        ],
+        [
+          "Financiamento longo prazo",
+          "6.000,00"
+        ],
+        [
+          "Fornecedores",
+          "6.000,00"
+        ],
+        [
+          "Impostos a Recolher",
+          "3.000,00"
+        ],
+        [
+          "Lucros Acumulados",
+          "9.000,00"
+        ],
+        [
+          "Estoque de Matérias-Primas",
+          "15.000,00"
+        ],
+        [
+          "Estoque de Produtos em Elaboração",
+          "6.000,00"
+        ],
+        [
+          "Móveis e utensílios",
+          "3.000,00"
+        ],
+        [
+          "Obras de Arte",
+          "9.000,00"
+        ],
+        [
+          "Salários a pagar",
+          "27.000,00"
+        ],
+        [
+          "Veículos",
+          "7.500,00"
+        ]
+      ]
+    },
+    "afterTableText": "Com base nessas informações e após a estruturação correta do Balanço Patrimonial da Cia. Avitar, o Ativo Circulante, o Passivo Não Circulante e o Patrimônio Líquido apresentam, respectivamente, os valores:"
   },
   {
-    "number": 35,
-    "question": "Uma entidade do setor público realizou, em 31/12/2020, a avaliação de um ativo gerador de caixa. [dados da avaliação]. Com base nessas informações e no disposto na NBC TSP 09 – Redução ao valor recuperável de ativo não gerador de caixa, assinale a alternativa que apresenta o valor da perda por redução ao valor recuperável a ser reconhecida.",
+    "question": "Em novembro de 2020, a empresa Aral Ltda. foi constituída, entrou em funcionamento e realizou as seguintes operações:\nA. Constituição da empresa: capital inicial de R$ 120.000,00, sendo R$ 80.000,00 em espécie e R$ 40.000,00 em mercadorias para revenda;\nB. Aquisição de mercadorias para revenda, a prazo, no valor de R$ 10.000,00, conforme Nota Fiscal nº 0031 emitida por Maria de Jesus Ltda.;\nC. Venda de 50% das mercadorias em estoque pelo valor de R$ 44.000,00, sendo 50% à vista e o restante para pagamento em 30 dias;\nD. Recebimento de cliente de 50% do saldo de “Duplicatas a Receber” com desconto de 5%;\nE. Liquidação de 50% do saldo de “Fornecedores” com desconto de 10%;\nF. Pagamento de salários no valor de R$ 3.000,00;\nG. Apuração do Resultado do Exercício.\nConsiderando apenas as informações apresentadas, é possível afirmar que o valor da “Reserva de Lucros” será de:",
     "options": {
-      "A": "R$ 0,00",
-      "B": "R$ 50.000,00",
-      "C": "R$ 100.000,00",
-      "D": "R$ 150.000,00"
+      "A": "R$ 15.450,00",
+      "B": "R$ 15.950,00",
+      "C": "R$ 16.000,00",
+      "D": "R$ 19.000,00"
     },
-    "discipline": "Contabilidade Aplicada ao Setor Público",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "B",
-    "explanation": "Pela NBC TSP 09, um ativo gerador de caixa deve ser testado quanto à recuperabilidade comparando seu valor contábil com o valor recuperável, definido como o maior valor entre o valor justo líquido de despesas de venda e o valor em uso (fluxo de caixa futuro descontado). Quando o valor contábil do ativo supera o valor recuperável apurado na avaliação de 31/12/2020, a diferença deve ser reconhecida como perda por redução ao valor recuperável (impairment), que, com base nos dados apresentados, totaliza R$ 50.000,00."
+    "explanation": "Estoque após B = 50.000. Venda de 50% (custo 25.000) por 44.000: 22.000 à vista e 22.000 a prazo. Recebimento de 11.000 com desconto de 5% (despesa de 550). Pagamento de 5.000 a fornecedores com desconto de 10% (receita de 500).\nResultado = 44.000 − 25.000 − 550 + 500 − 3.000 = R$ 15.950,00, destinado a reservas de lucros."
   },
   {
-    "number": 36,
-    "question": "Uma entidade do setor público realizou, em 31/12/2020, a avaliação de um ativo gerador de caixa. [dados da avaliação]. Com base nessas informações e no disposto na NBC TSP 09 – Redução ao valor recuperável de ativo não gerador de caixa, assinale a alternativa que apresenta o valor da perda por redução ao valor recuperável a ser reconhecida.",
+    "question": "Em novembro de 2020, a empresa Aral Ltda. foi constituída, entrou em funcionamento e realizou as seguintes operações:\nA. Constituição da empresa: capital inicial de R$ 120.000,00, sendo R$ 80.000,00 em espécie e R$ 40.000,00 em mercadorias para revenda;\nB. Aquisição de mercadorias para revenda, a prazo, no valor de R$ 10.000,00, conforme Nota Fiscal nº 0031 emitida por Maria de Jesus Ltda.;\nC. Venda de 50% das mercadorias em estoque pelo valor de R$ 44.000,00, sendo 50% à vista e o restante para pagamento em 30 dias;\nD. Recebimento de cliente de 50% do saldo de “Duplicatas a Receber” com desconto de 5%;\nE. Liquidação de 50% do saldo de “Fornecedores” com desconto de 10%;\nF. Pagamento de salários no valor de R$ 3.000,00;\nG. Apuração do Resultado do Exercício.\nConsiderando apenas as informações apresentadas, o total do Ativo e o total do Patrimônio Líquido serão, respectivamente:",
     "options": {
-      "A": "R$ 0,00",
-      "B": "R$ 50.000,00",
-      "C": "R$ 100.000,00",
-      "D": "R$ 150.000,00"
+      "A": "R$ 125.000,00 e R$ 104.950,00",
+      "B": "R$ 135.950,00 e R$ 120.000,00",
+      "C": "R$ 140.950,00 e R$ 129.950,00",
+      "D": "R$ 140.950,00 e R$ 135.950,00"
     },
-    "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "B",
-    "explanation": "Pela NBC TSP 09, um ativo gerador de caixa deve ser testado quanto à recuperabilidade comparando seu valor contábil com o valor recuperável, definido como o maior valor entre o valor justo líquido de despesas de venda e o valor em uso (fluxo de caixa futuro descontado). Quando o valor contábil do ativo supera o valor recuperável apurado na avaliação de 31/12/2020, a diferença deve ser reconhecida como perda por redução ao valor recuperável (impairment), que, com base nos dados apresentados, totaliza R$ 50.000,00."
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "D",
+    "explanation": "Caixa = 80.000 + 22.000 + 10.450 − 4.500 − 3.000 = 104.950; duplicatas a receber = 11.000; estoque = 25.000. Ativo = R$ 140.950,00.\nPassivo: fornecedores 5.000. PL = capital 120.000 + resultado 15.950 = R$ 135.950,00."
   },
   {
-    "number": 37,
-    "question": "Uma entidade do setor público realizou, em 31/12/2020, a avaliação de um ativo gerador de caixa. [dados da avaliação]. Com base nessas informações e no disposto na NBC TSP 09 – Redução ao valor recuperável de ativo não gerador de caixa, assinale a alternativa que apresenta o valor da perda por redução ao valor recuperável a ser reconhecida.",
+    "question": "João concluiu o curso de Ciências Contábeis em julho de 2018, foi aprovado no Exame de Suficiência e fez seu registro no CRC de Minas Gerais (CRCMG) em dezembro de 2018. Durante 2019, não exerceu a profissão nem atividades privativas ou compartilhadas dos profissionais da contabilidade. Em março de 2020, recebeu carta de cobrança administrativa do CRCMG informando o débito da anuidade de 2019, propondo acordo e informando que o Conselho adotará, gradativamente, providências como inscrição em dívida ativa e Cadin, protesto extrajudicial e cobrança judicial. É correto afirmar que o CRCMG:",
     "options": {
-      "A": "R$ 0,00",
-      "B": "R$ 50.000,00",
-      "C": "R$ 100.000,00",
-      "D": "R$ 150.000,00"
+      "A": "Pode cancelar o registro de João, ficando o mesmo impedido de exercer a profissão em qualquer momento.",
+      "B": "Agiu de forma ilícita, pois não pode efetuar a cobrança de anuidade sem que João tenha exercido efetivamente a profissão.",
+      "C": "Não poderá tomar qualquer medida para o recebimento da dívida mesmo que João ignore a cobrança e não efetue a quitação do débito.",
+      "D": "Agiu de forma lícita, sendo que o débito é legítimo e João deve quitá-lo, pois a anuidade é cobrada em função do registro e não pelo efetivo exercício da profissão."
     },
-    "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "B",
-    "explanation": "Pela NBC TSP 09, um ativo gerador de caixa deve ser testado quanto à recuperabilidade comparando seu valor contábil com o valor recuperável, definido como o maior valor entre o valor justo líquido de despesas de venda e o valor em uso (fluxo de caixa futuro descontado). Quando o valor contábil do ativo supera o valor recuperável apurado na avaliação de 31/12/2020, a diferença deve ser reconhecida como perda por redução ao valor recuperável (impairment), que, com base nos dados apresentados, totaliza R$ 50.000,00."
+    "discipline": "Legislação e Ética Profissional",
+    "correctAnswer": "D",
+    "explanation": "A anuidade é devida por quem tem registro ativo no CRC, independentemente do exercício efetivo da profissão. O Conselho pode cobrá-la administrativa e judicialmente, mas a inadimplência não autoriza o cancelamento definitivo do registro com impedimento perpétuo."
   },
   {
-    "number": 38,
-    "question": "Uma entidade do setor público realizou, em 31/12/2020, a avaliação de um ativo gerador de caixa. [dados da avaliação]. Com base nessas informações e no disposto na NBC TSP 09 – Redução ao valor recuperável de ativo não gerador de caixa, assinale a alternativa que apresenta o valor da perda por redução ao valor recuperável a ser reconhecida.",
+    "question": "Márcio é contador de uma grande empresa. Ao final de todos os exercícios, além das demonstrações contábeis e relatórios obrigatórios, elabora um demonstrativo com os indicadores de liquidez, endividamento e atividade. Ao final de 2020, percebeu que o indicador de liquidez seca estava muito baixo em relação aos exercícios anteriores, em razão da redução do valor dos estoques após o lançamento de produto similar e de qualidade superior por um concorrente. Sabendo-se que a alta administração aguarda os relatórios para tomada de decisões e planejamento, qual é a atitude correta de Márcio, de acordo com a NBC PG 01 – Código de Ética Profissional do Contador?",
     "options": {
-      "A": "R$ 0,00",
-      "B": "R$ 50.000,00",
-      "C": "R$ 100.000,00",
-      "D": "R$ 150.000,00"
+      "A": "Apresentar à alta administração todas as informações e os fatos contábeis ocorridos, ainda que negativos.",
+      "B": "Não reportar o caso dos estoques em seus relatórios e retirar o indicador de liquidez seca para apresentar o esperado pela administração.",
+      "C": "Divulgar apenas a informação relevante que atenda aos interesses da alta administração e que possa influenciar suas análises e planejamento.",
+      "D": "Sendo o interesse da administração em não evidenciar dados que possam demonstrar a fragilidade da empresa, Márcio deve omitir a queda da liquidez seca."
     },
-    "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "B",
-    "explanation": "Pela NBC TSP 09, um ativo gerador de caixa deve ser testado quanto à recuperabilidade comparando seu valor contábil com o valor recuperável, definido como o maior valor entre o valor justo líquido de despesas de venda e o valor em uso (fluxo de caixa futuro descontado). Quando o valor contábil do ativo supera o valor recuperável apurado na avaliação de 31/12/2020, a diferença deve ser reconhecida como perda por redução ao valor recuperável (impairment), que, com base nos dados apresentados, totaliza R$ 50.000,00."
+    "discipline": "Legislação e Ética Profissional",
+    "correctAnswer": "A",
+    "explanation": "O contador deve informar com fidelidade e transparência todos os fatos relevantes, inclusive os desfavoráveis. Omitir ou selecionar informações para agradar a administração fere o Código de Ética."
   },
   {
-    "number": 39,
-    "question": "Uma entidade do setor público realizou, em 31/12/2020, a avaliação de um ativo gerador de caixa. [dados da avaliação]. Com base nessas informações e no disposto na NBC TSP 09 – Redução ao valor recuperável de ativo não gerador de caixa, assinale a alternativa que apresenta o valor da perda por redução ao valor recuperável a ser reconhecida.",
+    "question": "Ana e Paulo são sócios em uma empresa de serviços contábeis em um município com 60.000 habitantes. Com a pandemia, perderam clientes e a inadimplência aumentou. Resolveram adotar uma estratégia de marketing mais agressiva e divulgaram pela internet e no jornal municipal: “Escritório Ana & Paulo: o melhor da cidade! Profissionais altamente capacitados e com maior nível de excelência na cidade, o único com os melhores serviços para a geração de informações contábeis que irão auxiliar na gestão do seu negócio com preços imbatíveis. Durante este mês, qualquer empresa que se tornar cliente terá os honorários fixados em apenas 1/2 salário mínimo, além de cobrir qualquer oferta. Estamos esperando o seu contato!”\nConsiderando a NBC PG 01 – Código de Ética Profissional do Contador, é correto afirmar que Ana e Paulo:",
     "options": {
-      "A": "R$ 0,00",
-      "B": "R$ 50.000,00",
-      "C": "R$ 100.000,00",
-      "D": "R$ 150.000,00"
+      "A": "Estão corretos ao tentar elevar o seu faturamento, independentemente se uma das formas apresentada aos clientes é a redução dos honorários.",
+      "B": "Devem efetuar a comparação com outros escritórios, pois é uma maneira de desmerecer os concorrentes e se apresentar como o melhor para atender.",
+      "C": "Estão praticando a mercantilização dos serviços contábeis e o aviltamento dos honorários, pois estes devem ser calculados considerando diferentes elementos.",
+      "D": "Estão corretos em exaltar o seu trabalho e a capacitação do escritório, evidenciando que possuem melhores profissionais que os demais da cidade, para atrair clientes."
     },
-    "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "B",
-    "explanation": "Pela NBC TSP 09, um ativo gerador de caixa deve ser testado quanto à recuperabilidade comparando seu valor contábil com o valor recuperável, definido como o maior valor entre o valor justo líquido de despesas de venda e o valor em uso (fluxo de caixa futuro descontado). Quando o valor contábil do ativo supera o valor recuperável apurado na avaliação de 31/12/2020, a diferença deve ser reconhecida como perda por redução ao valor recuperável (impairment), que, com base nos dados apresentados, totaliza R$ 50.000,00."
+    "discipline": "Legislação e Ética Profissional",
+    "correctAnswer": "C",
+    "explanation": "O anúncio faz autopromoção comparativa, oferece honorários irrisórios e promete “cobrir qualquer oferta”. Isso caracteriza mercantilização da profissão e aviltamento de honorários, vedados pela NBC PG 01. Os honorários devem considerar a complexidade, o tempo, o valor do serviço e outros elementos."
   },
   {
-    "number": 40,
-    "question": "Uma entidade do setor público realizou, em 31/12/2020, a avaliação de um ativo gerador de caixa. [dados da avaliação]. Com base nessas informações e no disposto na NBC TSP 09 – Redução ao valor recuperável de ativo não gerador de caixa, assinale a alternativa que apresenta o valor da perda por redução ao valor recuperável a ser reconhecida.",
+    "question": "A contabilidade é uma ciência social aplicada, fortemente influenciada pelo ambiente em que atua. O profissional contábil aceita riscos e assume responsabilidades de agir no interesse público. Em relação a tal afirmação, o profissional contábil:",
     "options": {
-      "A": "R$ 0,00",
-      "B": "R$ 50.000,00",
-      "C": "R$ 100.000,00",
-      "D": "R$ 150.000,00"
+      "A": "Não deve agir no interesse público.",
+      "B": "Deve agir primeiramente no seu interesse individual.",
+      "C": "Não deve agir somente em virtude dos interesses do contratante.",
+      "D": "Deve agir somente de acordo com as necessidades do contratante."
     },
-    "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "B",
-    "explanation": "Pela NBC TSP 09, um ativo gerador de caixa deve ser testado quanto à recuperabilidade comparando seu valor contábil com o valor recuperável, definido como o maior valor entre o valor justo líquido de despesas de venda e o valor em uso (fluxo de caixa futuro descontado). Quando o valor contábil do ativo supera o valor recuperável apurado na avaliação de 31/12/2020, a diferença deve ser reconhecida como perda por redução ao valor recuperável (impairment), que, com base nos dados apresentados, totaliza R$ 50.000,00."
+    "discipline": "Legislação e Ética Profissional",
+    "correctAnswer": "C",
+    "explanation": "Pela NBC PG 100, a responsabilidade do profissional não é atender apenas às necessidades do cliente ou empregador: ele deve agir também no interesse público."
   },
   {
-    "number": 41,
-    "question": "Uma entidade do setor público realizou, em 31/12/2020, a avaliação de um ativo gerador de caixa. [dados da avaliação]. Com base nessas informações e no disposto na NBC TSP 09 – Redução ao valor recuperável de ativo não gerador de caixa, assinale a alternativa que apresenta o valor da perda por redução ao valor recuperável a ser reconhecida.",
+    "question": "Sobre a Resolução CFC nº 1.328/2011, que dispõe sobre a Estrutura das Normas Brasileiras de Contabilidade, assinale a afirmativa INCORRETA.",
     "options": {
-      "A": "R$ 0,00",
-      "B": "R$ 50.000,00",
-      "C": "R$ 100.000,00",
-      "D": "R$ 150.000,00"
+      "A": "Para identificar uma Norma Brasileira de Contabilidade é utilizada a sigla NBC, seguida das letras, numeração específica em cada agrupamento, seguido de hífen e denominação.",
+      "B": "Uma Norma Brasileira de Contabilidade teve parte de seu conteúdo alterado. Nesse caso, um documento chamado “Revisão NBC” deve ser editado, seguido da numeração inicial 01 e seguintes.",
+      "C": "Uma Norma específica foi elaborada com o objetivo de esclarecer matérias de natureza contábil, contendo procedimentos a serem observados, considerando os interesses da profissão e as demandas da sociedade; esta Norma denomina-se Comunicado Técnico.",
+      "D": "Entre as Normas Brasileiras de Contabilidade Técnicas têm-se as de Auditoria Governamental – NBC TAG, que são aquelas aplicadas à Auditoria Governamental convergentes com as Normas emitidas pela Organização Internacional de Entidades Fiscalizadoras Superiores (INTOSAI)."
     },
-    "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "B",
-    "explanation": "Pela NBC TSP 09, um ativo gerador de caixa deve ser testado quanto à recuperabilidade comparando seu valor contábil com o valor recuperável, definido como o maior valor entre o valor justo líquido de despesas de venda e o valor em uso (fluxo de caixa futuro descontado). Quando o valor contábil do ativo supera o valor recuperável apurado na avaliação de 31/12/2020, a diferença deve ser reconhecida como perda por redução ao valor recuperável (impairment), que, com base nos dados apresentados, totaliza R$ 50.000,00."
+    "discipline": "Princípios de Contabilidade e Normas Brasileiras de Contabilidade",
+    "correctAnswer": "D",
+    "explanation": "A, B e C reproduzem a Resolução CFC nº 1.328/2011: forma de identificação das NBC, uso do documento “Revisão NBC” para alterações e definição de Comunicado Técnico. D é a incorreta: a estrutura das NBC Técnicas não prevê a sigla “NBC TAG” (as normas de auditoria do setor público convergentes com a INTOSAI foram editadas depois como NBC TASP)."
   },
   {
-    "number": 42,
-    "question": "Uma entidade do setor público realizou, em 31/12/2020, a avaliação de um ativo gerador de caixa. [dados da avaliação]. Com base nessas informações e no disposto na NBC TSP 09 – Redução ao valor recuperável de ativo não gerador de caixa, assinale a alternativa que apresenta o valor da perda por redução ao valor recuperável a ser reconhecida.",
+    "question": "Determinada Sociedade Empresária apresentou, em maio de 2020, as seguintes operações:\n1. Integralização de Capital Social no valor de R$ 500,00 no Banco Alfa;\n2. Compra a prazo de terreno, em 3 parcelas mensais – R$ 100,00;\n3. Compra à vista de móveis e utensílios – R$ 200,00;\n4. Pagamento de 50% da dívida referente à compra do terreno;\n5. Compra de mercadorias para revenda por R$ 150,00, a prazo;\n6. Obtenção de empréstimo bancário de curto prazo de R$ 300,00, com depósito no Banco Alfa;\n7. Aumento de capital social com um veículo no valor de R$ 80,00;\n8. Compra de um caminhão por R$ 170,00 à vista;\n9. Pagamento da 1ª parcela do empréstimo, no valor de R$ 30,00;\n10. Compra de mercadorias para revenda por R$ 5,00 à vista;\n11. Pagamento de 1/3 da dívida referente ao item 5.\nDe acordo com a NBC TG – Estrutura Conceitual e a NBC TG 26 (R5), o valor total do ativo é de:",
     "options": {
-      "A": "R$ 0,00",
-      "B": "R$ 50.000,00",
-      "C": "R$ 100.000,00",
-      "D": "R$ 150.000,00"
+      "A": "R$ 920,00",
+      "B": "R$ 1.000,00",
+      "C": "R$ 1.030,00",
+      "D": "R$ 1.080,00"
     },
-    "discipline": "Contabilidade Aplicada ao Setor Público",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "B",
-    "explanation": "Pela NBC TSP 09, um ativo gerador de caixa deve ser testado quanto à recuperabilidade comparando seu valor contábil com o valor recuperável, definido como o maior valor entre o valor justo líquido de despesas de venda e o valor em uso (fluxo de caixa futuro descontado). Quando o valor contábil do ativo supera o valor recuperável apurado na avaliação de 31/12/2020, a diferença deve ser reconhecida como perda por redução ao valor recuperável (impairment), que, com base nos dados apresentados, totaliza R$ 50.000,00."
+    "explanation": "Banco = 500 − 200 − 50 + 300 − 170 − 30 − 5 − 50 = 295. Demais ativos: terreno 100 + móveis 200 + mercadorias 155 + veículo 80 + caminhão 170 = 705. Ativo total = R$ 1.000,00."
   },
   {
-    "number": 43,
-    "question": "Uma entidade do setor público realizou, em 31/12/2020, a avaliação de um ativo gerador de caixa. [dados da avaliação]. Com base nessas informações e no disposto na NBC TSP 09 – Redução ao valor recuperável de ativo não gerador de caixa, assinale a alternativa que apresenta o valor da perda por redução ao valor recuperável a ser reconhecida.",
+    "question": "Determinada Sociedade Empresária apresentou em seu Balanço Patrimonial: Disponibilidades de R$ 2.600,00, Imobilizado de R$ 6.000,00, Empréstimos a Pagar de R$ 4.770,00 e Capital Social de R$ 3.830,00. Em janeiro de 2020, foram realizadas as seguintes operações:\n1. Compra de um veículo por R$ 1.000,00, pagando 10% de entrada e o restante parcelado;\n2. Venda de um veículo por R$ 4.000,00 à vista, valor líquido da perda de 20% na operação.\nApós as operações, pode-se afirmar que essa Sociedade Empresária apresentou:",
     "options": {
-      "A": "R$ 0,00",
-      "B": "R$ 50.000,00",
-      "C": "R$ 100.000,00",
-      "D": "R$ 150.000,00"
+      "A": "Prejuízo de R$ 5.000,00.",
+      "B": "Ativo total de R$ 6.600,00.",
+      "C": "Passivo exigível de R$ 1.870,00.",
+      "D": "Patrimônio líquido de R$ 2.830,00."
     },
-    "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "B",
-    "explanation": "Pela NBC TSP 09, um ativo gerador de caixa deve ser testado quanto à recuperabilidade comparando seu valor contábil com o valor recuperável, definido como o maior valor entre o valor justo líquido de despesas de venda e o valor em uso (fluxo de caixa futuro descontado). Quando o valor contábil do ativo supera o valor recuperável apurado na avaliação de 31/12/2020, a diferença deve ser reconhecida como perda por redução ao valor recuperável (impairment), que, com base nos dados apresentados, totaliza R$ 50.000,00."
+    "discipline": "Contabilidade Geral",
+    "correctAnswer": "D",
+    "explanation": "Compra: disponibilidades −100, imobilizado +1.000, dívida +900. Venda por 4.000 com perda de 20%: custo baixado de 5.000 e prejuízo de 1.000.\nPL = 3.830 − 1.000 = R$ 2.830,00. Ativo = 6.500 + 2.000 = 8.500; passivo exigível = 4.770 + 900 = 5.670."
   },
   {
-    "number": 44,
-    "question": "Uma entidade do setor público realizou, em 31/12/2020, a avaliação de um ativo gerador de caixa. [dados da avaliação]. Com base nessas informações e no disposto na NBC TSP 09 – Redução ao valor recuperável de ativo não gerador de caixa, assinale a alternativa que apresenta o valor da perda por redução ao valor recuperável a ser reconhecida.",
+    "question": "Em uma situação hipotética, considere que a Sociedade Empresária AMPLA possui 60% de ações da Sociedade Empresária SIGA. Tais empresas apresentaram seus balanços (em R$) para fins de consolidação, conforme a seguir:",
     "options": {
-      "A": "R$ 0,00",
-      "B": "R$ 50.000,00",
-      "C": "R$ 100.000,00",
-      "D": "R$ 150.000,00"
+      "A": "R$ 144.000,00",
+      "B": "R$ 145.000,00",
+      "C": "R$ 199.000,00",
+      "D": "R$ 289.000,00"
     },
-    "discipline": "Contabilidade Aplicada ao Setor Público",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "B",
-    "explanation": "Pela NBC TSP 09, um ativo gerador de caixa deve ser testado quanto à recuperabilidade comparando seu valor contábil com o valor recuperável, definido como o maior valor entre o valor justo líquido de despesas de venda e o valor em uso (fluxo de caixa futuro descontado). Quando o valor contábil do ativo supera o valor recuperável apurado na avaliação de 31/12/2020, a diferença deve ser reconhecida como perda por redução ao valor recuperável (impairment), que, com base nos dados apresentados, totaliza R$ 50.000,00."
+    "explanation": "ANC da AMPLA = 25.000 + 54.000 + 30.000 = 109.000; ANC da SIGA = 35.000 + 55.000 = 90.000. Na consolidação elimina-se o investimento na controlada (54.000 = 60% × 90.000): 109.000 + 90.000 − 54.000 = R$ 145.000,00.",
+    "table": {
+      "headers": [
+        [
+          "Conta",
+          "AMPLA",
+          "SIGA"
+        ]
+      ],
+      "rows": [
+        [
+          "Ativo Circulante",
+          "80.000",
+          "64.000"
+        ],
+        [
+          "Caixa e equivalentes de caixa",
+          "25.000",
+          "15.000"
+        ],
+        [
+          "Duplicatas a receber",
+          "55.000",
+          "49.000"
+        ],
+        [
+          "Ativo Não Circulante",
+          "109.000",
+          "90.000"
+        ],
+        [
+          "Realizável a longo prazo – Duplicatas a receber a longo prazo",
+          "25.000",
+          "35.000"
+        ],
+        [
+          "Investimentos – Participação em controlada",
+          "54.000",
+          "–"
+        ],
+        [
+          "Imobilizado",
+          "30.000",
+          "55.000"
+        ],
+        [
+          "Máquinas e equipamentos",
+          "40.000",
+          "70.000"
+        ],
+        [
+          "(−) Depreciação acumulada",
+          "(10.000)",
+          "(15.000)"
+        ],
+        [
+          "Total do Ativo",
+          "189.000",
+          "154.000"
+        ],
+        [
+          "Passivo Circulante",
+          "30.000",
+          "14.000"
+        ],
+        [
+          "Fornecedores",
+          "12.000",
+          "13.000"
+        ],
+        [
+          "Contas a pagar",
+          "18.000",
+          "1.000"
+        ],
+        [
+          "Passivo Não Circulante – Empréstimos a longo prazo",
+          "15.000",
+          "50.000"
+        ],
+        [
+          "Patrimônio Líquido",
+          "144.000",
+          "90.000"
+        ],
+        [
+          "Capital Social",
+          "134.000",
+          "82.000"
+        ],
+        [
+          "Reserva de lucros",
+          "10.000",
+          "8.000"
+        ],
+        [
+          "Total do Passivo + PL",
+          "189.000",
+          "154.000"
+        ]
+      ]
+    },
+    "afterTableText": "Sabendo que a AMPLA não tem outros investimentos e que não houve lucro não realizado nas transações entre as duas empresas, assinale o valor do ativo não circulante consolidado."
   },
   {
-    "number": 45,
-    "question": "Uma entidade do setor público realizou, em 31/12/2020, a avaliação de um ativo gerador de caixa. [dados da avaliação]. Com base nessas informações e no disposto na NBC TSP 09 – Redução ao valor recuperável de ativo não gerador de caixa, assinale a alternativa que apresenta o valor da perda por redução ao valor recuperável a ser reconhecida.",
+    "question": "Em um litígio entre sócios por suspeita de irregularidades, foi nomeado um perito contábil para apurar uma possível fraude contábil relacionada a funcionários fantasmas na folha de pagamento, dentro de prazo estabelecido. Porém, ele foi recusado porque a empresa investigada pertencia a um inimigo ideológico. Aceita a impugnação, o perito foi afastado sem terminar o trabalho, e outro foi nomeado em seu lugar. O perito já havia recebido os valores pelo trabalho não realizado e, passados quinze dias, constatou-se a não devolução desses valores. Neste caso, é correto afirmar que o perito contábil pode incorrer na seguinte pena:",
     "options": {
-      "A": "R$ 0,00",
-      "B": "R$ 50.000,00",
-      "C": "R$ 100.000,00",
-      "D": "R$ 150.000,00"
+      "A": "Os valores serão ressarcidos pelo novo perito.",
+      "B": "Ficará isento do pagamento dos valores recebidos.",
+      "C": "Ser impedido de atuar como perito por cinco anos.",
+      "D": "Terá mais quinze dias para ressarcir os valores recebidos."
     },
-    "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "B",
-    "explanation": "Pela NBC TSP 09, um ativo gerador de caixa deve ser testado quanto à recuperabilidade comparando seu valor contábil com o valor recuperável, definido como o maior valor entre o valor justo líquido de despesas de venda e o valor em uso (fluxo de caixa futuro descontado). Quando o valor contábil do ativo supera o valor recuperável apurado na avaliação de 31/12/2020, a diferença deve ser reconhecida como perda por redução ao valor recuperável (impairment), que, com base nos dados apresentados, totaliza R$ 50.000,00."
+    "discipline": "Perícia Contábil",
+    "correctAnswer": "C",
+    "explanation": "Pelo art. 468, §§ 2º e 3º, do CPC, o perito substituído deve restituir em 15 dias os valores recebidos pelo trabalho não realizado, sob pena de ficar impedido de atuar como perito judicial pelo prazo de 5 anos."
   },
   {
-    "number": 46,
-    "question": "Uma entidade do setor público realizou, em 31/12/2020, a avaliação de um ativo gerador de caixa. [dados da avaliação]. Com base nessas informações e no disposto na NBC TSP 09 – Redução ao valor recuperável de ativo não gerador de caixa, assinale a alternativa que apresenta o valor da perda por redução ao valor recuperável a ser reconhecida.",
+    "question": "Leia o texto a seguir.\n“De tempos em tempos a humanidade passa por situações que funcionam como marcos disruptivos e, certamente, a pandemia do novo coronavírus é um deles. Essa crise sanitária sem precedentes tem funcionado como um catalisador e vem para acelerar e consolidar tendências como o trabalho remoto e a educação a distância. Neste aspecto, certas mudanças contábeis que já estavam em curso agora se antecipam e se tornam mais claras, tendo em vista que o segmento é a linha de frente das transformações sofridas pelo empreendedorismo.”\n(Disponível em: robertodiasduarte.com.br. Fragmento.)\nAcerca de alguns aspectos linguísticos observados no texto, analise as afirmativas a seguir.\nI. A expressão “educação a distância” dispensa o uso do acento grave, indicador de crase, por se tratar de uma locução verbal de modo.\nII. A substituição de “tendo em vista que” por “já que” manteria o sentido do trecho sem prejuízo para a correção gramatical.\nIII. O acréscimo de vírgula antecedendo a expressão “pelo empreendedorismo” permitiria o destaque do agente da passiva, mantendo a correção gramatical.\nIV. O termo destacado no fragmento (o pronome relativo “que”) introduz oração subordinada adjetiva, referenciando substantivo da oração principal e estabelecendo a coesão entre as orações.\nEstá correto o que se afirma apenas em",
     "options": {
-      "A": "R$ 0,00",
-      "B": "R$ 50.000,00",
-      "C": "R$ 100.000,00",
-      "D": "R$ 150.000,00"
+      "A": "I e III.",
+      "B": "II e III.",
+      "C": "II e IV.",
+      "D": "I, II e III."
     },
-    "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "B",
-    "explanation": "Pela NBC TSP 09, um ativo gerador de caixa deve ser testado quanto à recuperabilidade comparando seu valor contábil com o valor recuperável, definido como o maior valor entre o valor justo líquido de despesas de venda e o valor em uso (fluxo de caixa futuro descontado). Quando o valor contábil do ativo supera o valor recuperável apurado na avaliação de 31/12/2020, a diferença deve ser reconhecida como perda por redução ao valor recuperável (impairment), que, com base nos dados apresentados, totaliza R$ 50.000,00."
-  },
-  {
-    "number": 47,
-    "question": "Uma entidade do setor público realizou, em 31/12/2020, a avaliação de um ativo gerador de caixa. [dados da avaliação]. Com base nessas informações e no disposto na NBC TSP 09 – Redução ao valor recuperável de ativo não gerador de caixa, assinale a alternativa que apresenta o valor da perda por redução ao valor recuperável a ser reconhecida.",
-    "options": {
-      "A": "R$ 0,00",
-      "B": "R$ 50.000,00",
-      "C": "R$ 100.000,00",
-      "D": "R$ 150.000,00"
-    },
-    "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "B",
-    "explanation": "Pela NBC TSP 09, um ativo gerador de caixa deve ser testado quanto à recuperabilidade comparando seu valor contábil com o valor recuperável, definido como o maior valor entre o valor justo líquido de despesas de venda e o valor em uso (fluxo de caixa futuro descontado). Quando o valor contábil do ativo supera o valor recuperável apurado na avaliação de 31/12/2020, a diferença deve ser reconhecida como perda por redução ao valor recuperável (impairment), que, com base nos dados apresentados, totaliza R$ 50.000,00."
-  },
-  {
-    "number": 48,
-    "question": "Uma entidade do setor público realizou, em 31/12/2020, a avaliação de um ativo gerador de caixa. [dados da avaliação]. Com base nessas informações e no disposto na NBC TSP 09 – Redução ao valor recuperável de ativo não gerador de caixa, assinale a alternativa que apresenta o valor da perda por redução ao valor recuperável a ser reconhecida.",
-    "options": {
-      "A": "R$ 0,00",
-      "B": "R$ 50.000,00",
-      "C": "R$ 100.000,00",
-      "D": "R$ 150.000,00"
-    },
-    "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "B",
-    "explanation": "Pela NBC TSP 09, um ativo gerador de caixa deve ser testado quanto à recuperabilidade comparando seu valor contábil com o valor recuperável, definido como o maior valor entre o valor justo líquido de despesas de venda e o valor em uso (fluxo de caixa futuro descontado). Quando o valor contábil do ativo supera o valor recuperável apurado na avaliação de 31/12/2020, a diferença deve ser reconhecida como perda por redução ao valor recuperável (impairment), que, com base nos dados apresentados, totaliza R$ 50.000,00."
-  },
-  {
-    "number": 49,
-    "question": "Uma entidade do setor público realizou, em 31/12/2020, a avaliação de um ativo gerador de caixa. [dados da avaliação]. Com base nessas informações e no disposto na NBC TSP 09 – Redução ao valor recuperável de ativo não gerador de caixa, assinale a alternativa que apresenta o valor da perda por redução ao valor recuperável a ser reconhecida.",
-    "options": {
-      "A": "R$ 0,00",
-      "B": "R$ 50.000,00",
-      "C": "R$ 100.000,00",
-      "D": "R$ 150.000,00"
-    },
-    "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "B",
-    "explanation": "Pela NBC TSP 09, um ativo gerador de caixa deve ser testado quanto à recuperabilidade comparando seu valor contábil com o valor recuperável, definido como o maior valor entre o valor justo líquido de despesas de venda e o valor em uso (fluxo de caixa futuro descontado). Quando o valor contábil do ativo supera o valor recuperável apurado na avaliação de 31/12/2020, a diferença deve ser reconhecida como perda por redução ao valor recuperável (impairment), que, com base nos dados apresentados, totaliza R$ 50.000,00."
-  },
-  {
-    "number": 50,
-    "question": "Uma entidade do setor público realizou, em 31/12/2020, a avaliação de um ativo gerador de caixa. [dados da avaliação]. Com base nessas informações e no disposto na NBC TSP 09 – Redução ao valor recuperável de ativo não gerador de caixa, assinale a alternativa que apresenta o valor da perda por redução ao valor recuperável a ser reconhecida.",
-    "options": {
-      "A": "R$ 0,00",
-      "B": "R$ 50.000,00",
-      "C": "R$ 100.000,00",
-      "D": "R$ 150.000,00"
-    },
-    "discipline": "Contabilidade Aplicada ao Setor Público",
-    "correctAnswer": "B",
-    "explanation": "Pela NBC TSP 09, um ativo gerador de caixa deve ser testado quanto à recuperabilidade comparando seu valor contábil com o valor recuperável, definido como o maior valor entre o valor justo líquido de despesas de venda e o valor em uso (fluxo de caixa futuro descontado). Quando o valor contábil do ativo supera o valor recuperável apurado na avaliação de 31/12/2020, a diferença deve ser reconhecida como perda por redução ao valor recuperável (impairment), que, com base nos dados apresentados, totaliza R$ 50.000,00."
+    "discipline": "Língua Portuguesa Aplicada",
+    "correctAnswer": "C",
+    "explanation": "II: “tendo em vista que” e “já que” são locuções causais equivalentes. IV: o pronome relativo “que” retoma o substantivo anterior e introduz oração adjetiva, garantindo a coesão.\nI está errada: “a distância” é locução adverbial (e não verbal) de modo. III está errada: não se separa o agente da passiva do particípio “sofridas” por vírgula."
   }
 ]

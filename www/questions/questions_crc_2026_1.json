@@ -31,7 +31,7 @@
       "C": "R$ 16.320,00.",
       "D": "R$ 17.600,00."
     },
-    "discipline": "Matemática Financeira",
+    "discipline": "Matemática Financeira e Estatística",
     "correctAnswer": "C",
     "explanation": "Pela SAC, a amortização mensal é constante: R$ 240.000,00 / 30 = R$ 8.000,00. Antes do 5º pagamento já foram amortizadas 4 parcelas, restando saldo devedor de R$ 240.000,00 − 4×8.000,00 = R$ 208.000,00. Os juros do mês são 4% sobre esse saldo, ou seja, R$ 8.320,00, e o pagamento total é amortização + juros = R$ 8.000,00 + R$ 8.320,00 = R$ 16.320,00."
   },
@@ -43,7 +43,7 @@
       "C": "48%.",
       "D": "76%."
     },
-    "discipline": "Estatística Aplicada",
+    "discipline": "Matemática Financeira e Estatística",
     "correctAnswer": "A",
     "explanation": "Como 38.000 e 42.000 são simétricos em torno da média (40.000 ± 2.000), a probabilidade de 52% está centrada na média, restando 48% dividido igualmente entre as duas caudas da distribuição normal. Logo, cada cauda corresponde a 24%, sendo essa a probabilidade de faturamento inferior a R$ 38.000,00."
   },
@@ -55,7 +55,7 @@
       "C": "poderá modificar unilateralmente o contrato administrativo, respeitados os direitos do contratado.",
       "D": "não poderá modificar o contrato administrativo, salvo em caso de autorização judicial."
     },
-    "discipline": "Direito Administrativo",
+    "discipline": "Noções de Direito e Legislação Aplicada",
     "correctAnswer": "C",
     "explanation": "Pela Lei nº 14.133/2021, a Administração dispõe da prerrogativa (cláusula exorbitante) de modificar unilateralmente os contratos administrativos para melhor adequação às finalidades de interesse público, desde que respeitados os direitos do contratado, inclusive quanto ao reequilíbrio econômico-financeiro. Não se exige anuência do particular nem autorização judicial para esse tipo de alteração."
   },
@@ -67,7 +67,7 @@
       "C": "poderá aderir à ata de registro de preços a ser gerenciada pelo Município Alfa, mas não à ata de registro de preços que será gerenciada pelo Estado Beta.",
       "D": "não poderá aderir às atas de registro de preços a serem gerenciadas pelo Município Alfa e pelo Estado Beta."
     },
-    "discipline": "Direito Administrativo",
+    "discipline": "Noções de Direito e Legislação Aplicada",
     "correctAnswer": "D",
     "explanation": "Sob a Lei nº 14.133/2021, órgãos ou entidades de um ente federativo não podem aderir, como “caronas”, a atas de registro de preços gerenciadas por outro ente federativo (Estado ou Município); a adesão intergovernamental a atas de terceiros não é admitida nesse regime. Por isso, o órgão federal Charlie não poderá aderir a nenhuma das duas atas, sejam gerenciadas pelo Município Alfa ou pelo Estado Beta."
   },
@@ -79,7 +79,7 @@
       "C": "se está diante de hipótese de descontinuidade do serviço, pois a interrupção, ainda que em situação de emergência, não pode se iniciar no final de semana.",
       "D": "se está diante de hipótese de descontinuidade do serviço, pois a interrupção, ainda que em situação de emergência, pressupõe aviso prévio."
     },
-    "discipline": "Direito Administrativo",
+    "discipline": "Noções de Direito e Legislação Aplicada",
     "correctAnswer": "B",
     "explanation": "Pela Lei nº 8.987/1995, a interrupção do serviço motivada por situação de emergência dispensa o aviso prévio, não caracterizando descontinuidade indevida do serviço público, independentemente de o fato ocorrer em dia útil ou em fim de semana. A exigência de aviso prévio aplica-se a outras hipóteses (razões técnicas programadas ou inadimplência do usuário), não à emergência."
   },
@@ -91,7 +91,7 @@
       "C": "negociar a postergação da despesa para o exercício seguinte, buscando conciliar interesses empresariais e profissionais.",
       "D": "manter a escrituração conforme as normas contábeis vigentes, preservando a integridade e a objetividade profissional, mesmo diante de pressões internas."
     },
-    "discipline": "Ética Profissional",
+    "discipline": "Legislação e Ética Profissional",
     "correctAnswer": "D",
     "explanation": "O Código de Ética (NBC PG 01) exige que o contador atue com integridade e objetividade, não se curvando a pressões da administração para distorcer as demonstrações contábeis. A conduta correta é manter a escrituração fiel às normas contábeis vigentes, independentemente de pressões internas ou de eventual formalização por escrito da decisão pela administração."
   },
@@ -103,7 +103,7 @@
       "C": "a firma pode assumir funções administrativas desde que posteriormente reveja tecnicamente seu próprio trabalho.",
       "D": "a firma não deve assumir responsabilidade de gestão, pois isso gera ameaças à independência e compromete o interesse público que fundamenta a atuação do contador."
     },
-    "discipline": "Ética Profissional",
+    "discipline": "Legislação e Ética Profissional",
     "correctAnswer": "D",
     "explanation": "Assumir responsabilidades de gestão após ter atuado em trabalho de asseguração sobre as mesmas informações gera ameaças de autorrevisão e de familiaridade que comprometem a independência do auditor. Como a independência é pilar da confiança pública na profissão contábil, a firma não deve assumir função de gestão da entidade auditada, ainda que não haja impacto financeiro relevante ou disposição de revisão técnica posterior."
   },
@@ -163,7 +163,7 @@
       "C": "ambos os segmentos devem ser divulgados separadamente, pois cada um atende a, pelo menos, um dos critérios quantitativos previstos para segmentação reportável.",
       "D": "nenhum dos segmentos deve ser divulgado separadamente, pois é necessário que o segmento atenda simultaneamente aos critérios de receita, resultado e ativos."
     },
-    "discipline": "Contabilidade Societária",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "C",
     "explanation": "Pela NBC TG 22 (R2), um segmento é reportável se atender a pelo menos um dos testes quantitativos de 10% (receita, resultado ou ativos), não sendo necessário cumprir todos simultaneamente. Cervejas atende ao critério de receita (12% > 10%) e Refrigerantes atende ao critério de ativos (11% > 10%), de modo que ambos devem ser divulgados separadamente."
   },
@@ -175,7 +175,7 @@
       "C": "os ativos fiscais diferidos decorrentes de prejuízos fiscais podem ser reconhecidos com base em estimativas de lucros tributáveis futuros elaboradas pela administração, independente da avaliação de probabilidade de realização.",
       "D": "a inclusão de parágrafo, chamando a atenção no relatório do auditor, indica discordância quanto ao reconhecimento do ativo fiscal diferido e implica modificação na opinião de auditoria."
     },
-    "discipline": "Contabilidade Societária",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "B",
     "explanation": "A NBC TG 32 (R4) exige que o ativo fiscal diferido decorrente de prejuízos fiscais só seja reconhecido na medida em que for provável a existência de lucro tributável futuro suficiente para sua compensação, não bastando estimativas da administração desacompanhadas dessa avaliação de probabilidade. Além disso, o parágrafo de ênfase no relatório do auditor apenas chama atenção para uma incerteza já divulgada, sem representar discordância nem modificar a opinião, que permanece não ressalvada."
   },
@@ -187,7 +187,7 @@
       "C": "quando o livro for efetivamente entregue ao cliente, momento em que ocorre a transferência de controle do bem; como o acidente ocorreu antes da entrega, a perda do livro deve ser reconhecida pela própria companhia.",
       "D": "no momento da emissão da nota fiscal eletrônica, pois esse ato caracteriza a transferência jurídica do bem; a perda decorrente do acidente deve ser reconhecida como despesa operacional do cliente."
     },
-    "discipline": "Contabilidade Societária",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "C",
     "explanation": "Pela NBC TG 47, a receita é reconhecida quando o controle do bem é transferido ao cliente, o que, nas vendas com entrega pela própria vendedora, ocorre no momento da entrega efetiva — e não no pagamento via PIX ou na emissão da nota fiscal, que são apenas formalidades. Como o acidente ocorreu antes da entrega, a companhia ainda detinha o controle do bem e deve reconhecer a perda, e não o cliente."
   },
@@ -199,7 +199,7 @@
       "C": "O reconhecimento do ativo de direito de uso pela ABC implica a baixa do ativo imobilizado pela XYZ, para evitar duplo reconhecimento do mesmo bem.",
       "D": "A depreciação do ativo de direito de uso na arrendatária ABC tem como contrapartida o passivo de arrendamento reconhecido junto à XYZ."
     },
-    "discipline": "Contabilidade Societária",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "B",
     "explanation": "Pela NBC TG 06 (R3), a arrendatária deve definir a vida útil de depreciação do ativo de direito de uso considerando se haverá transferência de propriedade ou exercício de opção de compra ao final do contrato: se não permanecer com o bem, a depreciação deve ocorrer pelo menor prazo entre o prazo do arrendamento e a vida útil do ativo. As demais opções contrariam o modelo de contabilização de arrendamentos, que não prevê baixa cruzada do ativo pela arrendadora nem as contrapartidas descritas."
   },
@@ -211,7 +211,7 @@
       "C": "de investimento ou de financiamento.",
       "D": "de financiamento ou de equivalentes de caixa."
     },
-    "discipline": "Demonstrações Contábeis",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "B",
     "explanation": "A NBC TG 03 (R3) permite que os juros pagos sejam classificados como fluxo de caixa operacional, por integrarem a apuração do resultado, ou como fluxo de caixa de financiamento, por representarem custo de captação de recursos — cabendo à entidade escolher e aplicar a classificação de forma consistente entre os períodos."
   },
@@ -223,7 +223,7 @@
       "C": "R$ 3.500,00.",
       "D": "R$ 4.500,00."
     },
-    "discipline": "Contabilidade Societária",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "B",
     "explanation": "Apenas os R$ 20.000,00 gastos com “projeto, construção e teste de protótipos e modelos pré-produção” correspondem à fase de desenvolvimento passível de capitalização como ativo intangível; os demais gastos (obtenção de novo conhecimento e formulação/seleção de alternativas) caracterizam fase de pesquisa, sempre reconhecida como despesa, conforme a NBC TG 04 (R4). Amortizando R$ 20.000,00 pelo método linear em 10 anos, a despesa anual é R$ 20.000,00/10 = R$ 2.000,00."
   },
@@ -235,7 +235,7 @@
       "C": "R$ 37.440,00.",
       "D": "R$ 61.200,00."
     },
-    "discipline": "Contabilidade de Custos e Estoques",
+    "discipline": "Contabilidade de Custos",
     "correctAnswer": "C",
     "explanation": "Pelo custo médio ponderado móvel: após a compra de 02/07 (20 un. a R$ 3.000,00), o custo médio é R$ 3.000,00; após a venda de 10 unidades, restam 10 un. a R$ 3.000,00; a compra de 15/07 (15 un. a R$ 3.200,00) gera saldo de 25 un. e custo total de R$ 78.000,00 (R$ 30.000,00 + R$ 48.000,00), ou seja, custo médio de R$ 3.120,00. As vendas seguintes (8 e 5 unidades) saem a esse custo médio, restando 12 unidades em estoque, avaliadas em 12 × R$ 3.120,00 = R$ 37.440,00."
   },
@@ -247,7 +247,7 @@
       "C": "R$ 320.000,00.",
       "D": "R$ 475.000,00."
     },
-    "discipline": "Demonstrações Contábeis",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "A",
     "explanation": "A “Remuneração de Capitais de Terceiros” na DVA reúne os valores pagos a terceiros pelo uso de capital alheio, como juros e aluguéis, mas não a remuneração do trabalho (pessoal). Somando Despesas financeiras (R$ 35.000,00) e Aluguel (R$ 120.000,00), chega-se a R$ 155.000,00; a assistência médica e a remuneração direta de empregados compõem o grupo “Pessoal”, não o de capitais de terceiros."
   },
@@ -271,7 +271,7 @@
       "C": "o valor recuperável do ativo, no momento da avaliação, é de R$ 90.000,00.",
       "D": "a perda estimada para esse ativo é de R$ 25.000,00."
     },
-    "discipline": "Contabilidade Societária",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "C",
     "explanation": "O valor recuperável de um ativo é o maior valor entre o valor justo líquido de despesas de venda (R$ 80.000,00) e o valor em uso (R$ 90.000,00), ou seja, R$ 90.000,00. Como o valor contábil líquido do ativo antes do teste (R$ 105.000,00 − R$ 20.000,00 − R$ 10.000,00 = R$ 75.000,00) é inferior ao valor recuperável, não há nova perda a reconhecer."
   },
@@ -283,7 +283,7 @@
       "C": "Débito: Caixa R$ 250.000,00 Crédito: Receita de Vendas R$ 250.000,00",
       "D": "Débito: Caixa R$ 125.000,00 Débito: Banco R$ 125.000,00 Crédito: Receita de Vendas R$ 250.000,00"
     },
-    "discipline": "Escrituração Contábil",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "A",
     "explanation": "Com a transferência imediata do controle das mercadorias, a receita de R$ 250.000,00 deve ser integralmente reconhecida no ato da venda. O recebimento se distribui entre os meios de pagamento: R$ 125.000,00 (50%) em Caixa, R$ 62.500,00 (25%) em Banco e R$ 62.500,00 (25%) em Duplicatas a Receber (a prazo), o que corresponde exatamente à opção A."
   },
@@ -295,7 +295,7 @@
       "C": "houve uma provisão para contingências de R$ 700.000,00.",
       "D": "não houve impacto nos elementos patrimoniais."
     },
-    "discipline": "Contabilidade Societária",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "D",
     "explanation": "Como os advogados avaliaram a chance de perda da ação como apenas “possível” (e não “provável”), a NBC TG 25 (R2) não permite o reconhecimento de provisão, devendo o caso ser apenas divulgado em nota como passivo contingente. Os gastos de R$ 500.000,00 permanecem no ativo em construção (obra em andamento), de modo que não há impacto adicional nos elementos patrimoniais decorrente do processo judicial."
   },
@@ -307,7 +307,7 @@
       "C": "apenas o saldo de caixa gerado pela atividade operacional apresenta mudança.",
       "D": "apenas o saldo de caixa gerado pela atividade de financiamento apresenta mudança."
     },
-    "discipline": "Demonstrações Contábeis",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "A",
     "explanation": "Os métodos direto e indireto diferem apenas na forma de apresentar os fluxos das atividades operacionais (detalhamento de recebimentos/pagamentos versus ajuste do lucro líquido), mas resultam no mesmo valor total de caixa gerado em cada uma das três atividades (operacional, investimento e financiamento) e no mesmo saldo final de caixa."
   },
@@ -319,7 +319,7 @@
       "C": "R$ 75.800,00.",
       "D": "R$ 78.000,00."
     },
-    "discipline": "Contabilidade Societária",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "D",
     "explanation": "A Cia. X paga R$ 42.000,00 à vista para adquirir 90% da Cia. Y, o que reduz suas disponibilidades de R$ 80.000,00 para R$ 38.000,00. No balanço consolidado, esse valor se soma às disponibilidades da Cia. Y (R$ 40.000,00), pois o pagamento foi feito pela investidora diretamente, sem saída de caixa da investida, totalizando R$ 38.000,00 + R$ 40.000,00 = R$ 78.000,00 de ativo circulante consolidado."
   },
@@ -343,7 +343,7 @@
       "C": "R$ 220.000,00.",
       "D": "R$ 235.000,00."
     },
-    "discipline": "Contabilidade de Custos e Estoques",
+    "discipline": "Contabilidade de Custos",
     "correctAnswer": "A",
     "explanation": "O custo do estoque soma o valor de aquisição (R$ 200.000,00), o imposto de importação cobrado por fora (R$ 10.000,00), o seguro (R$ 6.000,00) e o transporte (R$ 4.000,00), deduzido do desconto comercial (R$ 15.000,00): 200.000 + 10.000 + 6.000 + 4.000 − 15.000 = R$ 205.000,00. O ICMS não recuperável já está embutido no preço de aquisição e, por não ser recuperável, permanece como parte do custo, sem gerar ajuste adicional."
   },
@@ -355,7 +355,7 @@
       "C": "R$ 700.000,00.",
       "D": "R$ 3.500.000,00."
     },
-    "discipline": "Contabilidade Societária",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "C",
     "explanation": "O resultado de equivalência patrimonial corresponde à participação da investidora no lucro líquido total da investida, independentemente de sua destinação (reservas ou dividendos). Assim, Alfa reconhece 70% × R$ 1.000.000,00 = R$ 700.000,00, sem qualquer distinção entre a parcela retida e a distribuída."
   },
@@ -367,7 +367,7 @@
       "C": "normal no curso das operações da entidade, devendo ser apropriada ao resultado como custo, diluído entre as unidades produzidas.",
       "D": "despesa (perdas por sinistro/enchente), com a correspondente baixa no saldo de estoques, em função da inutilização dos bens e da ausência de expectativa de recuperação econômica."
     },
-    "discipline": "Contabilidade de Custos e Estoques",
+    "discipline": "Contabilidade de Custos",
     "correctAnswer": "D",
     "explanation": "Como a inutilização de estoques em razão de enchente é um evento anormal, sem expectativa de recuperação econômica, a perda deve ser reconhecida como despesa (perda por sinistro), com a correspondente baixa do saldo de estoques — e não como CMV nem diluída como custo normal de produção, por não se tratar de perda inerente ao processo produtivo."
   },
@@ -379,7 +379,7 @@
       "C": "R$ 420.000,00.",
       "D": "R$ 450.000,00."
     },
-    "discipline": "Contabilidade Societária",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "A",
     "explanation": "Ao ser reclassificado de volta ao imobilizado, o ativo deve ser mensurado pelo menor valor entre (i) seu valor contábil antes da classificação como mantido para venda, ajustado pela depreciação que teria sido reconhecida se não tivesse sido classificado dessa forma (R$ 400.000,00 − R$ 20.000,00 de depreciação de um ano = R$ 380.000,00), e (ii) seu valor recuperável na data da reclassificação (maior entre R$ 405.000,00 de valor justo líquido de despesas de venda e R$ 420.000,00 de valor em uso, ou seja, R$ 420.000,00). O menor entre R$ 380.000,00 e R$ 420.000,00 é R$ 380.000,00."
   },
@@ -391,7 +391,7 @@
       "C": "I, II e III.",
       "D": "I e III, apenas."
     },
-    "discipline": "Contabilidade Societária",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "D",
     "explanation": "A afirmativa I está correta: presume-se influência significativa com 20% ou mais do poder de voto, salvo prova em contrário. A afirmativa III também está correta, pois a representação no Conselho de Administração é uma das evidências típicas de influência significativa, independentemente do percentual de participação. Já a afirmativa II está incorreta, pois mesmo abaixo de 20% pode haver influência significativa evidenciada por outros meios (representação na administração, participação em decisões de políticas, transações materiais, dependência técnica, entre outros)."
   },
@@ -403,7 +403,7 @@
       "C": "Débito: Clientes R$ 95.000,00 Débito: Juros a Apropriar R$ 5.000,00 Crédito: Receita de Serviços R$ 100.000,00",
       "D": "Débito: Clientes R$ 100.000,00 Crédito: Receita de Serviços R$ 95.000,00 Crédito: Juros a Apropriar R$ 5.000,00"
     },
-    "discipline": "Contabilidade Societária",
+    "discipline": "Contabilidade Geral",
     "correctAnswer": "D",
     "explanation": "Pela NBC TG 12 (R1), o valor a prazo deve ser reconhecido pelo valor nominal em Clientes, mas a receita é registrada por seu valor presente, sendo a diferença (juros embutidos) segregada em Juros a Apropriar, a serem reconhecidos como receita financeira ao longo do prazo. Por isso, debita-se Clientes por R$ 100.000,00 e credita-se Receita de Serviços por R$ 95.000,00 e Juros a Apropriar por R$ 5.000,00."
   },
@@ -540,7 +540,7 @@
       "C": "R$ 1.200.000,00.",
       "D": "R$ 1.600.000,00."
     },
-    "discipline": "Análise das Demonstrações Contábeis",
+    "discipline": "Contabilidade Gerencial",
     "correctAnswer": "A",
     "explanation": "Da liquidez seca = (Ativo Circulante − Estoques)/Passivo Circulante = 0,50, tem-se (1.000.000 − 400.000)/PC = 0,50, logo PC = R$ 1.200.000,00. O Patrimônio Líquido é obtido por diferença: Ativo Total − Passivo Circulante − Passivo Não Circulante = 1.800.000 − 1.200.000 − 400.000 = R$ 200.000,00."
   },
@@ -552,7 +552,7 @@
       "C": "150 dias.",
       "D": "160 dias."
     },
-    "discipline": "Análise das Demonstrações Contábeis",
+    "discipline": "Contabilidade Gerencial",
     "correctAnswer": "C",
     "explanation": "O ciclo operacional corresponde à soma do prazo de fabricação/armazenagem/venda (70 dias) com o prazo médio de recebimento das vendas (80 dias), totalizando 150 dias — o prazo de pagamento aos fornecedores (20 dias) não integra o ciclo operacional, mas sim o ciclo financeiro (de caixa)."
   },
@@ -588,7 +588,7 @@
       "C": "o valor do empenho excedia o montante da despesa realizada.",
       "D": "o valor empenhado era insuficiente para atender à despesa a ser realizada."
     },
-    "discipline": "Contabilidade Pública",
+    "discipline": "Contabilidade Aplicada ao Setor Público",
     "correctAnswer": "C",
     "explanation": "A anulação parcial de um empenho ocorre quando o valor originalmente empenhado se mostra superior ao montante efetivamente necessário para liquidar a despesa (por exemplo, por diferença de preço ou quantidade), sendo o excedente cancelado. Se o valor fosse insuficiente, a solução seria o reforço do empenho, e não a anulação."
   },
@@ -600,7 +600,7 @@
       "C": "II e III.",
       "D": "II e IV."
     },
-    "discipline": "Contabilidade Pública",
+    "discipline": "Contabilidade Aplicada ao Setor Público",
     "correctAnswer": "D",
     "explanation": "Conforme o MCASP, o ativo de concessão não deve ser reconhecido pelo concedente quando este não controla nem regula os serviços prestados com o ativo (afirmativa II correta), e tais ativos, uma vez reconhecidos, estão sujeitos a depreciação, reavaliação e redução ao valor recuperável, como os demais itens do imobilizado (afirmativa IV correta). As afirmativas I e III estão incorretas, pois a mensuração inicial não segue a regra de “menor valor” aplicável a testes de recuperabilidade, e os ativos de concessão devem ser classificados e segregados conforme sua natureza (imobilizado ou intangível)."
   },
@@ -612,7 +612,7 @@
       "C": "legalidade.",
       "D": "anualidade."
     },
-    "discipline": "Contabilidade Pública",
+    "discipline": "Contabilidade Aplicada ao Setor Público",
     "correctAnswer": "C",
     "explanation": "Incluir na LOA receita de tributo cuja instituição ainda depende de aprovação legislativa viola o princípio da legalidade, segundo o qual nenhum tributo pode ser exigido, e portanto nenhuma receita tributária pode ser prevista com segurança, sem lei que o institua e regulamente. Isso difere dos princípios da universalidade (abranger todas as receitas e despesas), exclusividade (vedar matérias estranhas ao orçamento) e anualidade (vigência anual do orçamento)."
   },
@@ -624,7 +624,7 @@
       "C": "1–II; 2–I; 3–III.",
       "D": "1–II; 2–III; 3–I."
     },
-    "discipline": "Administração e Ética Profissional",
+    "discipline": "Legislação e Ética Profissional",
     "correctAnswer": "D",
     "explanation": "O planejamento estratégico corresponde à definição de diretrizes gerais e objetivos de longo prazo (II), feita pelo contador responsável; o planejamento tático desdobra essas diretrizes em metas e ações setoriais (III), realizado pelos gestores; e o planejamento operacional refere-se à execução das rotinas diárias (I), realizada pela equipe. Essa correspondência (1-II, 2-III, 3-I) reflete a hierarquia de planejamento aplicada ao exercício da profissão contábil."
   },
@@ -636,7 +636,7 @@
       "C": "fazer uma denúncia anônima para a Polícia Federal.",
       "D": "relatar ao Conselho de Administração."
     },
-    "discipline": "Auditoria",
+    "discipline": "Auditoria Contábil",
     "correctAnswer": "D",
     "explanation": "Ao identificar fraude que envolve funcionário em posição relevante nos controles internos e afeta a integridade das demonstrações contábeis, a norma de auditoria correspondente (NBC TA 240) determina que o auditor comunique o assunto tempestivamente ao nível apropriado da administração e aos responsáveis pela governança da entidade, como o Conselho de Administração, especialmente quando a fraude compromete a confiança na alta administração ou em empregados com funções importantes de controle interno."
   },
@@ -648,7 +648,7 @@
       "C": "probabilidade de falha nos procedimentos ou controles, levando a conclusões incorretas sobre as demonstrações contábeis.",
       "D": "possibilidade de o auditor emitir uma opinião inadequada sobre demonstrações contábeis que contenham distorções relevantes não detectadas."
     },
-    "discipline": "Auditoria",
+    "discipline": "Auditoria Contábil",
     "correctAnswer": "D",
     "explanation": "O risco de auditoria é definido pelas normas de auditoria (NBC TA 200/315) como a possibilidade de o auditor emitir uma opinião inadequada quando as demonstrações contábeis contêm distorções relevantes, mesmo após a aplicação apropriada dos procedimentos de auditoria. Ele resulta da combinação do risco de distorção relevante (inerente e de controle) com o risco de detecção, e não se confunde com simples julgamento técnico ou erro contábil não intencional."
   },
@@ -660,7 +660,7 @@
       "C": "R$ 6.780,00.",
       "D": "R$ 7.600,00."
     },
-    "discipline": "Legislação Trabalhista",
+    "discipline": "Noções de Direito e Legislação Aplicada",
     "correctAnswer": "D",
     "explanation": "Ao longo dos 25 meses trabalhados (01/03/2021 a 31/03/2023), o direito a férias acumulado proporcionalmente é de 25 × (30/12) = 62,5 dias. Descontando os 15 dias já gozados, restam 47,5 dias a indenizar, que, ao valor diário de R$ 3.600,00/30 = R$ 120,00, totalizam R$ 5.700,00; acrescido do adicional de 1/3 (R$ 1.900,00), o valor devido é R$ 5.700,00 + R$ 1.900,00 = R$ 7.600,00."
   },

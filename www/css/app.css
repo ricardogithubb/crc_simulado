@@ -437,3 +437,26 @@
                 margin-bottom: 0;
             }
         }
+
+/* Tabelas das questões: compactas para caber melhor em celulares */
+#question-table-container table {
+    font-size: 0.8rem;
+}
+#question-table-container th,
+#question-table-container td {
+    padding: 0.25rem 0.3rem;
+}
+.table-scroll-hint {
+    position: sticky;
+    left: 0;
+    font-size: 0.8rem;
+    color: #2980b9;
+    margin-bottom: 4px;
+}
+
+/* Alternativas (ex.: lançamentos contábeis), texto após tabela e explicação respeitam quebras de linha */
+.option-text,
+#after-table-text,
+#explanation-text {
+    white-space: pre-line;
+}
